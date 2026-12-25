@@ -23,6 +23,9 @@ class Manga {
         string getTitre() const;
         int getChapitres() const;
         double getScore() const;
+        void setTitre(string t);
+        void setChapitres(int c);
+        void setScore(double s);
 
 };
 

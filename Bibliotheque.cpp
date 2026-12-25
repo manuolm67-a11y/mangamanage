@@ -140,7 +140,8 @@ void Bibliotheque::rechercher_par_titre(string title) {
 
     bool trouve = false;
 
-    for (int i = 0; i < liste.size(); i++) {
+    for (int 
+        i = 0; i < liste.size(); i++) {
         if (en_minuscul(liste[i].getTitre()) == en_minuscul(title)) {
             trouve = true;
 
@@ -168,8 +169,230 @@ void Bibliotheque::trier_par_score() {
         }
     }
 }
+
+
     
-    
+
+void Bibliotheque::afficher_top5() {
+
+    vector<Manga> copie = liste;
+
+    // Trier du meilleur score au moins bon
+    for (int i = 0; i < copie.size(); i++) {
+
+        for (int j = i + 1; j < copie.size(); j++) {
+
+            if (copie[i].getScore() < copie[j].getScore()) {
+
+                swap(copie[i], copie[j]);
+
+            }
+
+        }
+
+    }
+
+    int limite = 5;
+
+    if (copie.size() < 5) {
+        limite = copie.size();
+    }
+
+    cout << "===== TOP 5 DES MANGAS =====" << endl;
+
+    for (int i = 0; i < limite; i++) {
+
+        cout << i + 1 << ". "
+             << copie[i].getTitre()
+             << " | Score : "
+             << copie[i].getScore() << endl;
+
+    }
+
+}
+void Bibliotheque::consulter_details() {
+
+    int id;
+    bool trouve = false;
+
+    cout << "Entrez l'ID du manga : ";
+    cin >> id;
+
+    for (int i = 0; i < liste.size(); i++) {
+
+        if (liste[i].getID() == id) {
+
+            trouve = true;
+
+            cout << "\n===== DETAILS DU MANGA =====" << endl;
+
+            cout << "ID : " << liste[i].getID() << endl;
+
+            cout << "Titre : " << liste[i].getTitre() << endl;
+
+            if (liste[i].getChapitres() == -1) {
+                cout << "Chapitres : Inconnu" << endl;
+            }
+            else {
+                cout << "Chapitres : "
+                     << liste[i].getChapitres() << endl;
+            }
+
+            cout << "Score : " << liste[i].getScore() << endl;
+
+            break;
+        }
+    }
+
+    if (trouve == false) {
+        cout << "Manga introuvable !" << endl;
+    }
+
+}
+void Bibliotheque::modifierManga() {
+
+    int id;
+    bool trouve = false;
+
+    cout << "Entrez l'ID du manga à modifier : ";
+    cin >> id;
+
+    for (int i = 0; i < liste.size(); i++) {
+
+        if (liste[i].getID() == id) {
+
+            trouve = true;
+
+            string titre;
+            int chapitres;
+            double score;
+
+            cin.ignore(numeric_limits<streamsize>::max(), '\n');
+
+            cout << "Nouveau titre : ";
+            getline(cin, titre);
+
+            cout << "Nouveau nombre de chapitres : ";
+            cin >> chapitres;
+
+            cout << "Nouveau score : ";
+            cin >> score;
+
+            liste[i].setTitre(titre);
+
+            liste[i].setChapitres(chapitres);
+
+            liste[i].setScore(score);
+
+            cout << "Manga modifie avec succes !" << endl;
+
+            break;
+        }
+    }
+
+    if (trouve == false) {
+        cout << "Manga introuvable !" << endl;
+    }
+
+}
+
+void Bibliotheque::supprimerManga() {
+
+    int id;
+    bool trouve = false;
+
+    cout << "Entrez l'ID du manga à supprimer : ";
+    cin >> id;
+
+    for (int i = 0; i < liste.size(); i++) {
+
+        if (liste[i].getID() == id) {
+
+            trouve = true;
+
+            liste.erase(liste.begin() + i);
+
+            cout << "Manga supprime avec succes !" << endl;
+
+            break;
+        }
+    }
+
+    if (trouve == false) {
+        cout << "Manga introuvable !" << endl;
+    }
+
+}
+void Bibliotheque::afficher_sans_score() {
+
+    cout << "\n------ LISTE DES MANGAS SANS SCORES ------" << endl;
+
+    for (int i = 0; i < liste.size(); i++) {
+
+        cout << "ID : " << liste[i].getID() << endl;
+        cout << "Titre : " << liste[i].getTitre() << endl;
+        cout << "Chapitres : " << liste[i].getChapitres() << endl;
+
+        cout << "-----------------------------" << endl;
+    }
+}
+void Bibliotheque::trier_par_titre() {
+
+    vector<Manga> copie = liste;
+
+    for (int i = 0; i < copie.size(); i++) {
+
+        for (int j = i + 1; j < copie.size(); j++) {
+
+            if (copie[i].getTitre() > copie[j].getTitre()) {
+
+                swap(copie[i], copie[j]);
+
+            }
+        }
+    }
+
+    cout << "\n------ MANGAS PAR ORDRE ALPHABETIQUE ------" << endl;
+
+    for (int i = 0; i < copie.size(); i++) {
+
+        cout << i + 1 << ". " << copie[i].getTitre() << endl;
+
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

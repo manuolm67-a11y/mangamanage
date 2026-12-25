@@ -25,3 +25,14 @@ int Manga::getChapitres() const {  // retourne  les chapitres
 double Manga::getScore() const {  // retourne  le score
     return score;
 }
+void Manga::setTitre(string t) {
+    titre = t;
+}
+
+void Manga::setChapitres(int c) {
+    chapitres = c;
+}
+
+void Manga::setScore(double s) {
+    score = s;
+}
