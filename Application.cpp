@@ -17,7 +17,6 @@ void parametres(Bibliotheque& b) {
 
         cout << "\n------ PARAMETRES ------" << endl;
         cout << "1 : Afficher les mangas sans leurs scores" << endl;
-        cout << "2 : Afficher les titres par ordre alphabetique" << endl;
         cout << "0 : Retour au menu principal" << endl;
 
         cout << "Votre choix : ";
@@ -27,10 +26,6 @@ void parametres(Bibliotheque& b) {
 
             case 1:
                 b.afficher_sans_score();
-                break;
-
-            case 2:
-                b.trier_par_titre();
                 break;
 
             case 0:
@@ -61,10 +56,11 @@ int main()
         cout << "1 : Afficher tous les mangas" << endl;
         cout << "2 : Rechercher un manga" << endl;
         cout << "3 : Top 5 des mangas" << endl;
-        cout << "4 : Trier par Score " << endl;
+        cout << "4 : Trier les mangas" << endl;
         cout << "5 : Consulter les details" << endl;
         cout << "6 : Ajouter / Modifier / Supprimer" << endl;
         cout << "7 : Parametres" << endl;
+        cout << "8 : Filtrer par score" << endl;
         cout << "0 : Quitter" << endl;
 
         cout << "Entrer votre choix : ";
@@ -79,25 +75,82 @@ int main()
             case 2:
             {
                 string title;
+                int id;
+                int choixRecherche;
+                do{
+                    cout << "Rechercher par : " << endl;
+                    cout << "1 : Titre" << endl;
+                    cout << "2 : ID" << endl;   
+                    cout << "0 : Retour au menu principal" << endl;
+                    cout << "Votre choix : ";   
+                    cin >> choixRecherche;
+                    switch (choixRecherche)
+                    {
+                    case 1:
+                        cout << "Entrez le titre du manga : ";
+                        cin.ignore();
+                        getline(cin, title);
+                        b.rechercher_par_titre(title);
+                        break;
+                    case 2:
+                        cout << "Entrez l'ID du manga : ";
+                        cin >> id;
+                        b.rechercher_par_id(id);
+                        break;
+                    case 0:
+                        cout << "Retour au menu principal" << endl;
+                        break;
+                    
+                    default:
+                        cout << "Choix invalide" << endl;
+                        break;
+                    }
 
-                cout << "Entrez le titre du manga : ";
 
-                cin.ignore(numeric_limits<streamsize>::max(), '\n');
-                getline(cin, title);
 
-                b.rechercher_par_titre(title);
-                break;
+                }while (choixRecherche != 0);
+
+                
             }
 
             case 3:
                 b.afficher_top5();
                 break;
 
-            case 4:
-                b.trier_par_score();
-                b.afficher_all_Mangas();
-                break;
+            case 4:{
+                int choixTri;
+                do {
+                    cout << "Entrez le critère de tri :" << endl;
+                    cout << "1 : Par score" << endl;
+                    cout << "2 : Par ID" << endl;
+                    cout << "3 : Par nombre de chapitres" << endl;
+                    cout << "4 : Par titre" << endl;
+                    cout << "0 : Retour au menu principal" << endl;
+                    cin >> choixTri;
 
+                    switch (choixTri) {
+                        case 1:
+                            b.trier_par_score();
+                            break;
+                        case 2:
+                            b.trier_par_id();
+                            break;
+                        case 3:
+                            b.trier_par_chapitres();
+                            break;
+                        case 4:
+                            b.trier_par_titre();
+                            break;
+                        case 0:
+                            cout << "Retour au menu principal" << endl;
+                            break;    
+                        default:
+                            cout << "Choix invalide" << endl;
+                            break;
+                    }
+                }while (choixTri != 0);
+                break;
+            }
             case 5:
                 b.consulter_details();
                 break;
@@ -149,6 +202,15 @@ int main()
             case 7:
                 parametres(b);
                 break;
+             
+            case 8:
+            {
+                double scoreMin;
+                cout << "Entrez le score minimal : ";
+                cin >> scoreMin;
+                b.filtrer_par_score(scoreMin);
+                break;
+            }    
 
             case 0:
                 cout << "Vous avez choisi de quitter le menu " << endl;

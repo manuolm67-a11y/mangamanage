@@ -23,6 +23,7 @@ class Bibliotheque {
         void ajouterManga();
 
         void rechercher_par_titre(string title);
+        void rechercher_par_id(int id);
 
 
         void afficher_top5();
@@ -34,9 +35,17 @@ class Bibliotheque {
         void supprimerManga();
 
         void trier_par_score();
-        void afficher_sans_score();
+
         void trier_par_titre();
+
+        void trier_par_id();
+        
+         void trier_par_chapitres();
+
+        void afficher_sans_score();
+        
        
+        void filtrer_par_score(double scoreMin);     
 
         const vector<Manga>& getListe() const; // getter : permet l'acces a la  liste sans copier ni modifier
 };
