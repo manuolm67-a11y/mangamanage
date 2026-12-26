@@ -1,4 +1,3 @@
-
 {
   "data": [
     {
@@ -27,7 +26,32 @@
         "trailer": "",
         "audio": ""
       },
-      "characters": []
+      "characters": [
+        {
+          "id": 1,
+          "name": "Guts",
+          "age": null,
+          "height_cm": null,
+          "role": "Protagoniste",
+          "description": "",
+          "abilities": [
+            "Maniement d'une épée géante"
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "name": "Griffith",
+          "age": null,
+          "height_cm": null,
+          "role": "Antagoniste",
+          "description": "",
+          "abilities": [
+            "Stratégie"
+          ],
+          "image": ""
+        }
+      ]
     },
     {
       "mal_id": 1706,
@@ -54,7 +78,32 @@
         "trailer": "",
         "audio": ""
       },
-      "characters": []
+      "characters": [
+        {
+          "id": 23,
+          "name": "Johnny Joestar",
+          "age": null,
+          "height_cm": null,
+          "role": "Protagoniste",
+          "description": "",
+          "abilities": [
+            "Stand Tusk"
+          ],
+          "image": ""
+        },
+        {
+          "id": 24,
+          "name": "Gyro Zeppeli",
+          "age": null,
+          "height_cm": null,
+          "role": "Partenaire de Johnny",
+          "description": "",
+          "abilities": [
+            "Maniement des boules d'acier"
+          ],
+          "image": ""
+        }
+      ]
     },
     {
       "mal_id": 656,
@@ -77,7 +126,32 @@
         "trailer": "",
         "audio": ""
       },
-      "characters": []
+      "characters": [
+        {
+          "id": 27,
+          "name": "Musashi Miyamoto",
+          "age": null,
+          "height_cm": null,
+          "role": "Protagoniste",
+          "description": "",
+          "abilities": [
+            "Art du sabre"
+          ],
+          "image": ""
+        },
+        {
+          "id": 28,
+          "name": "Kojirou Sasaki",
+          "age": null,
+          "height_cm": null,
+          "role": "Épéiste rival",
+          "description": "",
+          "abilities": [
+            "Art du sabre"
+          ],
+          "image": ""
+        }
+      ]
     },
     {
       "mal_id": 13,
@@ -100,7 +174,32 @@
         "trailer": "",
         "audio": ""
       },
-      "characters": []
+      "characters": [
+        {
+          "id": 3,
+          "name": "Monkey D. Luffy",
+          "age": null,
+          "height_cm": null,
+          "role": "Protagoniste",
+          "description": "",
+          "abilities": [
+            "Corps élastique"
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "name": "Roronoa Zoro",
+          "age": null,
+          "height_cm": null,
+          "role": "Épéiste de l'équipage",
+          "description": "",
+          "abilities": [
+            "Combat à trois sabres"
+          ],
+          "image": ""
+        }
+      ]
     },
     {
       "mal_id": 1,
@@ -123,7 +222,32 @@
         "trailer": "",
         "audio": ""
       },
-      "characters": []
+      "characters": [
+        {
+          "id": 25,
+          "name": "Kenzou Tenma",
+          "age": null,
+          "height_cm": null,
+          "role": "Protagoniste",
+          "description": "",
+          "abilities": [
+            "Neurochirurgie"
+          ],
+          "image": ""
+        },
+        {
+          "id": 26,
+          "name": "Johan Liebert",
+          "age": null,
+          "height_cm": null,
+          "role": "Antagoniste",
+          "description": "",
+          "abilities": [
+            "Manipulation"
+          ],
+          "image": ""
+        }
+      ]
     },
     {
       "mal_id": 51,
@@ -145,7 +269,32 @@
         "trailer": "",
         "audio": ""
       },
-      "characters": []
+      "characters": [
+        {
+          "id": 19,
+          "name": "Hanamichi Sakuragi",
+          "age": null,
+          "height_cm": null,
+          "role": "Protagoniste",
+          "description": "",
+          "abilities": [
+            "Rebond"
+          ],
+          "image": ""
+        },
+        {
+          "id": 20,
+          "name": "Kaede Rukawa",
+          "age": null,
+          "height_cm": null,
+          "role": "Rival",
+          "description": "",
+          "abilities": [
+            "Attaque"
+          ],
+          "image": ""
+        }
+      ]
     },
     {
       "mal_id": 642,
@@ -176,7 +325,32 @@
         "trailer": "",
         "audio": ""
       },
-      "characters": []
+      "characters": [
+        {
+          "id": 21,
+          "name": "Thorfinn",
+          "age": null,
+          "height_cm": null,
+          "role": "Protagoniste",
+          "description": "",
+          "abilities": [
+            "Combat à deux dagues"
+          ],
+          "image": ""
+        },
+        {
+          "id": 22,
+          "name": "Askeladd",
+          "age": null,
+          "height_cm": null,
+          "role": "Chef des mercenaires",
+          "description": "",
+          "abilities": [
+            "Stratégie"
+          ],
+          "image": ""
+        }
+      ]
     },
     {
       "mal_id": 25,
@@ -207,7 +381,32 @@
         "trailer": "",
         "audio": ""
       },
-      "characters": []
+      "characters": [
+        {
+          "id": 9,
+          "name": "Edward Elric",
+          "age": null,
+          "height_cm": null,
+          "role": "Protagoniste",
+          "description": "",
+          "abilities": [
+            "Alchimie"
+          ],
+          "image": ""
+        },
+        {
+          "id": 10,
+          "name": "Alphonse Elric",
+          "age": null,
+          "height_cm": null,
+          "role": "Frère d'Edward",
+          "description": "",
+          "abilities": [
+            "Alchimie"
+          ],
+          "image": ""
+        }
+      ]
     },
     {
       "mal_id": 4632,
@@ -498,7 +697,32 @@
         "trailer": "",
         "audio": ""
       },
-      "characters": []
+      "characters": [
+        {
+          "id": 29,
+          "name": "Yuuji Itadori",
+          "age": null,
+          "height_cm": null,
+          "role": "Protagoniste",
+          "description": "",
+          "abilities": [
+            "Force physique"
+          ],
+          "image": ""
+        },
+        {
+          "id": 30,
+          "name": "Satoru Gojou",
+          "age": null,
+          "height_cm": null,
+          "role": "Professeur",
+          "description": "",
+          "abilities": [
+            "Infini"
+          ],
+          "image": ""
+        }
+      ]
     },
     {
       "mal_id": 116778,
@@ -521,7 +745,32 @@
         "trailer": "",
         "audio": ""
       },
-      "characters": []
+      "characters": [
+        {
+          "id": 31,
+          "name": "Denji",
+          "age": null,
+          "height_cm": null,
+          "role": "Protagoniste",
+          "description": "",
+          "abilities": [
+            "Transformation en tronçonneuse"
+          ],
+          "image": ""
+        },
+        {
+          "id": 32,
+          "name": "Power",
+          "age": null,
+          "height_cm": null,
+          "role": "Partenaire de Denji",
+          "description": "",
+          "abilities": [
+            "Manipulation du sang"
+          ],
+          "image": ""
+        }
+      ]
     },
     {
       "mal_id": 126287,
@@ -548,7 +797,32 @@
         "trailer": "",
         "audio": ""
       },
-      "characters": []
+      "characters": [
+        {
+          "id": 33,
+          "name": "Frieren",
+          "age": null,
+          "height_cm": null,
+          "role": "Protagoniste",
+          "description": "",
+          "abilities": [
+            "Magie"
+          ],
+          "image": ""
+        },
+        {
+          "id": 34,
+          "name": "Fern",
+          "age": null,
+          "height_cm": null,
+          "role": "Apprentie de Frieren",
+          "description": "",
+          "abilities": [
+            "Magie"
+          ],
+          "image": ""
+        }
+      ]
     },
     {
       "mal_id": 90125,
@@ -597,7 +871,32 @@
         "trailer": "",
         "audio": ""
       },
-      "characters": []
+      "characters": [
+        {
+          "id": 15,
+          "name": "Eren Yeager",
+          "age": null,
+          "height_cm": null,
+          "role": "Protagoniste",
+          "description": "",
+          "abilities": [
+            "Transformation en Titan"
+          ],
+          "image": ""
+        },
+        {
+          "id": 16,
+          "name": "Mikasa Ackerman",
+          "age": null,
+          "height_cm": null,
+          "role": "Amie d'Eren",
+          "description": "",
+          "abilities": [
+            "Combat"
+          ],
+          "image": ""
+        }
+      ]
     },
     {
       "mal_id": 21,
@@ -619,7 +918,32 @@
         "trailer": "",
         "audio": ""
       },
-      "characters": []
+      "characters": [
+        {
+          "id": 7,
+          "name": "Light Yagami",
+          "age": null,
+          "height_cm": null,
+          "role": "Protagoniste",
+          "description": "",
+          "abilities": [
+            "Intelligence stratégique"
+          ],
+          "image": ""
+        },
+        {
+          "id": 8,
+          "name": "L",
+          "age": null,
+          "height_cm": null,
+          "role": "Détective",
+          "description": "",
+          "abilities": [
+            "Déduction"
+          ],
+          "image": ""
+        }
+      ]
     },
     {
       "mal_id": 26,
@@ -644,7 +968,32 @@
         "trailer": "",
         "audio": ""
       },
-      "characters": []
+      "characters": [
+        {
+          "id": 11,
+          "name": "Gon Freecss",
+          "age": null,
+          "height_cm": null,
+          "role": "Protagoniste",
+          "description": "",
+          "abilities": [
+            "Nen"
+          ],
+          "image": ""
+        },
+        {
+          "id": 12,
+          "name": "Killua Zoldyck",
+          "age": null,
+          "height_cm": null,
+          "role": "Ami de Gon",
+          "description": "",
+          "abilities": [
+            "Électricité grâce au Nen"
+          ],
+          "image": ""
+        }
+      ]
     },
     {
       "mal_id": 44347,
@@ -670,7 +1019,32 @@
         "trailer": "",
         "audio": ""
       },
-      "characters": []
+      "characters": [
+        {
+          "id": 35,
+          "name": "Saitama",
+          "age": null,
+          "height_cm": null,
+          "role": "Protagoniste",
+          "description": "",
+          "abilities": [
+            "Force surhumaine"
+          ],
+          "image": ""
+        },
+        {
+          "id": 36,
+          "name": "Genos",
+          "age": null,
+          "height_cm": null,
+          "role": "Disciple de Saitama",
+          "description": "",
+          "abilities": [
+            "Armes de cyborg"
+          ],
+          "image": ""
+        }
+      ]
     },
     {
       "mal_id": 33327,
@@ -695,7 +1069,32 @@
         "trailer": "",
         "audio": ""
       },
-      "characters": []
+      "characters": [
+        {
+          "id": 37,
+          "name": "Ken Kaneki",
+          "age": null,
+          "height_cm": null,
+          "role": "Protagoniste",
+          "description": "",
+          "abilities": [
+            "Kagune"
+          ],
+          "image": ""
+        },
+        {
+          "id": 38,
+          "name": "Touka Kirishima",
+          "age": null,
+          "height_cm": null,
+          "role": "Goule alliée",
+          "description": "",
+          "abilities": [
+            "Kagune"
+          ],
+          "image": ""
+        }
+      ]
     },
     {
       "mal_id": 35243,
@@ -721,7 +1120,32 @@
         "trailer": "",
         "audio": ""
       },
-      "characters": []
+      "characters": [
+        {
+          "id": 39,
+          "name": "Shouyou Hinata",
+          "age": null,
+          "height_cm": null,
+          "role": "Protagoniste",
+          "description": "",
+          "abilities": [
+            "Détente verticale"
+          ],
+          "image": ""
+        },
+        {
+          "id": 40,
+          "name": "Tobio Kageyama",
+          "age": null,
+          "height_cm": null,
+          "role": "Passeur",
+          "description": "",
+          "abilities": [
+            "Passes précises"
+          ],
+          "image": ""
+        }
+      ]
     },
     {
       "mal_id": 11,
@@ -744,7 +1168,32 @@
         "trailer": "",
         "audio": ""
       },
-      "characters": []
+      "characters": [
+        {
+          "id": 5,
+          "name": "Naruto Uzumaki",
+          "age": null,
+          "height_cm": null,
+          "role": "Protagoniste",
+          "description": "",
+          "abilities": [
+            "Multiclonage"
+          ],
+          "image": ""
+        },
+        {
+          "id": 6,
+          "name": "Sasuke Uchiha",
+          "age": null,
+          "height_cm": null,
+          "role": "Rival",
+          "description": "",
+          "abilities": [
+            "Sharingan"
+          ],
+          "image": ""
+        }
+      ]
     },
     {
       "mal_id": 12,
@@ -795,7 +1244,32 @@
         "trailer": "",
         "audio": ""
       },
-      "characters": []
+      "characters": [
+        {
+          "id": 13,
+          "name": "Son Goku",
+          "age": null,
+          "height_cm": null,
+          "role": "Protagoniste",
+          "description": "",
+          "abilities": [
+            "Kamehameha"
+          ],
+          "image": ""
+        },
+        {
+          "id": 14,
+          "name": "Bulma",
+          "age": null,
+          "height_cm": null,
+          "role": "Amie de Goku",
+          "description": "",
+          "abilities": [
+            "Invention"
+          ],
+          "image": ""
+        }
+      ]
     },
     {
       "mal_id": 75989,
@@ -840,7 +1314,32 @@
         "trailer": "",
         "audio": ""
       },
-      "characters": []
+      "characters": [
+        {
+          "id": 17,
+          "name": "Tanjirou Kamado",
+          "age": null,
+          "height_cm": null,
+          "role": "Protagoniste",
+          "description": "",
+          "abilities": [
+            "Odorat très développé"
+          ],
+          "image": ""
+        },
+        {
+          "id": 18,
+          "name": "Nezuko Kamado",
+          "age": null,
+          "height_cm": null,
+          "role": "Sœur de Tanjirou",
+          "description": "",
+          "abilities": [
+            "Pouvoirs de démon"
+          ],
+          "image": ""
+        }
+      ]
     },
     {
       "mal_id": 86337,

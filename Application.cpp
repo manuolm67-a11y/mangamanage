@@ -61,6 +61,7 @@ int main()
         cout << "6 : Ajouter / Modifier / Supprimer" << endl;
         cout << "7 : Parametres" << endl;
         cout << "8 : Filtrer par score" << endl;
+        cout << "9 : Consulter les personnages" << endl;
         cout << "0 : Quitter" << endl;
 
         cout << "Entrer votre choix : ";
@@ -210,7 +211,32 @@ int main()
                 cin >> scoreMin;
                 b.filtrer_par_score(scoreMin);
                 break;
-            }    
+            }  
+            case 9:
+            {
+                cout << "\n------ PERSONNAGES ------" << endl;
+                for (const Manga& manga : b.getListe())
+                {
+                    cout << "\nManga : " << manga.getTitre() << endl;
+                    const vector<Personnage>& personnages = manga.getPersonnages();
+
+                    if (personnages.empty())
+                    {
+                        cout << "Aucun personnage disponible." << endl;
+                    }
+                    else
+                    {
+                        for (const Personnage& personnage : personnages)
+                        {
+                            cout << "- " << personnage.nom;
+                            if (!personnage.role.empty())
+                                cout << " (" << personnage.role << ")";
+                            cout << endl;
+                        }
+                    }
+                }
+                break;
+            }
 
             case 0:
                 cout << "Vous avez choisi de quitter le menu " << endl;
