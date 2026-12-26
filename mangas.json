@@ -1,105 +1,2473 @@
 
 {
   "data": [
-    {"mal_id": 2, "title": "Berserk", "chapters": null, "score": 9.47},
-    {"mal_id": 1706, "title": "JoJo Part 7: Steel Ball Run", "chapters": 96, "score": 9.32},
-    {"mal_id": 656, "title": "Vagabond", "chapters": 327, "score": 9.26},
-    {"mal_id": 13, "title": "One Piece", "chapters": null, "score": 9.22},
-    {"mal_id": 1, "title": "Monster", "chapters": 162, "score": 9.15},
-    {"mal_id": 51, "title": "Slam Dunk", "chapters": 276, "score": 9.08},
-    {"mal_id": 642, "title": "Vinland Saga", "chapters": null, "score": 9.06},
-    {"mal_id": 25, "title": "Fullmetal Alchemist", "chapters": 116, "score": 9.03},
-    {"mal_id": 4632, "title": "Oyasumi Punpun", "chapters": 147, "score": 9.01},
-    {"mal_id": 70345, "title": "Grand Blue", "chapters": null, "score": 9.03},
-    {"mal_id": 16765, "title": "Kingdom", "chapters": null, "score": 9.00},
-    {"mal_id": 3, "title": "20th Century Boys", "chapters": 249, "score": 8.95},
-    {"mal_id": 336, "title": "GTO: Great Teacher Onizuka", "chapters": 208, "score": 8.88},
-    {"mal_id": 657, "title": "Real", "chapters": null, "score": 8.96},
-    {"mal_id": 1224, "title": "3-gatsu no Lion", "chapters": null, "score": 8.92},
-    {"mal_id": 104, "title": "Yotsuba to!", "chapters": null, "score": 8.89},
-    {"mal_id": 1474, "title": "Ashita no Joe", "chapters": 171, "score": 8.94},
-    {"mal_id": 44489, "title": "Houseki no Kuni", "chapters": 108, "score": 8.96},
-    {"mal_id": 119161, "title": "Kaoru Hana wa Rin to Saku", "chapters": null, "score": 8.88},
-    {"mal_id": 113138, "title": "Jujutsu Kaisen", "chapters": 271, "score": 8.52},
-    {"mal_id": 116778, "title": "Chainsaw Man", "chapters": null, "score": 8.71},
-    {"mal_id": 126287, "title": "Sousou no Frieren", "chapters": null, "score": 8.84},
-    {"mal_id": 90125, "title": "Kaguya-sama: Love is War", "chapters": 281, "score": 8.91},
-    {"mal_id": 23390, "title": "Shingeki no Kyojin", "chapters": 139, "score": 8.55},
-    {"mal_id": 21, "title": "Death Note", "chapters": 108, "score": 8.69},
-    {"mal_id": 26, "title": "Hunter x Hunter", "chapters": null, "score": 8.75},
-    {"mal_id": 44347, "title": "One Punch-Man", "chapters": null, "score": 8.74},
-    {"mal_id": 33327, "title": "Tokyo Ghoul", "chapters": 144, "score": 8.54},
-    {"mal_id": 35243, "title": "Haikyuu!!", "chapters": 402, "score": 8.86},
-    {"mal_id": 11, "title": "Naruto", "chapters": 700, "score": 8.08},
-    {"mal_id": 12, "title": "Bleach", "chapters": 705, "score": 7.93},
-    {"mal_id": 42, "title": "Dragon Ball", "chapters": 520, "score": 8.42},
-    {"mal_id": 75989, "title": "Boku no Hero Academia", "chapters": 431, "score": 7.96},
-    {"mal_id": 96792, "title": "Kimetsu no Yaiba", "chapters": 207, "score": 8.21},
-    {"mal_id": 86337, "title": "Black Clover", "chapters": null, "score": 8.09},
-    {"mal_id": 100448, "title": "Tokyo Revengers", "chapters": 279, "score": 7.78},
-    {"mal_id": 100128, "title": "The Promised Neverland", "chapters": 181, "score": 8.19},
-    {"mal_id": 103897, "title": "Dr. Stone", "chapters": 232, "score": 8.27},
-    {"mal_id": 119161, "title": "Spy x Family", "chapters": null, "score": 8.54},
-    {"mal_id": 126479, "title": "Oshi no Ko", "chapters": 166, "score": 8.48},
-    {"mal_id": 135496, "title": "Dandadan", "chapters": null, "score": 8.63},
-    {"mal_id": 124719, "title": "Kaiju No. 8", "chapters": null, "score": 7.95},
-    {"mal_id": 114745, "title": "Blue Lock", "chapters": null, "score": 8.58},
-    {"mal_id": 121496, "title": "Solo Leveling", "chapters": 201, "score": 8.66},
-    {"mal_id": 117195, "title": "Wind Breaker", "chapters": null, "score": 8.12},
-    {"mal_id": 128595, "title": "Sakamoto Days", "chapters": null, "score": 8.51},
-    {"mal_id": 131586, "title": "Gachiakuta", "chapters": null, "score": 8.35},
-    {"mal_id": 162479, "title": "Kagurabachi", "chapters": null, "score": 8.45},
-    {"mal_id": 7, "title": "Hajime no Ippo", "chapters": null, "score": 8.76},
-    {"mal_id": 145, "title": "Beck", "chapters": 103, "score": 8.68},
-    {"mal_id": 10, "title": "Nana", "chapters": null, "score": 8.82},
-    {"mal_id": 102, "title": "Fruits Basket", "chapters": 136, "score": 8.62},
-    {"mal_id": 142, "title": "Akira", "chapters": 120, "score": 8.72},
-    {"mal_id": 401, "title": "Kiseijuu (Parasyte)", "chapters": 64, "score": 8.59},
-    {"mal_id": 481, "title": "Planetes", "chapters": 27, "score": 8.49},
-    {"mal_id": 664, "title": "Akatsuki no Yona", "chapters": null, "score": 8.83},
-    {"mal_id": 24294, "title": "Ao Haru Ride", "chapters": 53, "score": 8.16},
-    {"mal_id": 2921, "title": "Kaichou wa Maid-sama!", "chapters": 94, "score": 8.47},
-    {"mal_id": 3649, "title": "Kimi ni Todoke", "chapters": 125, "score": 8.39},
-    {"mal_id": 1303, "title": "The Climber (Kokou no Hito)", "chapters": 170, "score": 8.93},
-    {"mal_id": 9115, "title": "Ketika (Onanie Master Kurosawa)", "chapters": 31, "score": 8.57},
-    {"mal_id": 418, "title": "Mushishi", "chapters": 50, "score": 8.79},
-    {"mal_id": 4, "title": "Yokohama Kaidashi Kikou", "chapters": 142, "score": 8.74},
-    {"mal_id": 60, "title": "Claymore", "chapters": 159, "score": 8.38},
-    {"mal_id": 14893, "title": "Monogatari Series: First Season", "chapters": null, "score": 8.85},
-    {"mal_id": 28, "title": "Gintama", "chapters": 709, "score": 8.65},
-    {"mal_id": 44, "title": "Rurouni Kenshin", "chapters": 259, "score": 8.31},
-    {"mal_id": 53, "title": "Yu Yu Hakusho", "chapters": 175, "score": 8.36},
-    {"mal_id": 988, "title": "Inuyasha", "chapters": 558, "score": 8.04},
-    {"mal_id": 74, "title": "Fairy Tail", "chapters": 545, "score": 7.57},
-    {"mal_id": 442, "title": "Gantz", "chapters": 383, "score": 8.14},
-    {"mal_id": 6444, "title": "Bakuman.", "chapters": 176, "score": 8.53},
-    {"mal_id": 11592, "title": "Noragami", "chapters": 109, "score": 8.33},
-    {"mal_id": 55215, "title": "ReLIFE", "chapters": 238, "score": 8.61},
-    {"mal_id": 56805, "title": "Koe no Katachi", "chapters": 64, "score": 8.86},
-    {"mal_id": 98720, "title": "Jumyou wo Kaitotte Moratta", "chapters": 18, "score": 8.78},
-    {"mal_id": 78523, "title": "Dungeon Meshi", "chapters": 97, "score": 8.89},
-    {"mal_id": 85135, "title": "Made in Abyss", "chapters": null, "score": 8.77},
-    {"mal_id": 91941, "title": "Tongari Boushi no Atelier", "chapters": null, "score": 8.76},
-    {"mal_id": 104565, "title": "Beastars", "chapters": 196, "score": 8.32},
-    {"mal_id": 99007, "title": "Golden Kamuy", "chapters": 314, "score": 8.81},
-    {"mal_id": 114793, "title": "Blue Period", "chapters": null, "score": 8.48},
-    {"mal_id": 107237, "title": "20th Century Boys: Uchuujin", "chapters": 16, "score": 8.20},
-    {"mal_id": 100664, "title": "Komi-san wa Comyushou desu", "chapters": null, "score": 7.98},
-    {"mal_id": 106625, "title": "Ijiranaide Nagatoro-san", "chapters": 154, "score": 7.76},
-    {"mal_id": 112268, "title": "Sono Bisque Doll wa Koi wo Suru", "chapters": null, "score": 8.25},
-    {"mal_id": 103851, "title": "Horimiya", "chapters": 142, "score": 8.44},
-    {"mal_id": 89357, "title": "Wotaku ni Koi wa Muzukashii", "chapters": 86, "score": 8.34},
-    {"mal_id": 908, "title": "Soul Eater", "chapters": 117, "score": 8.13},
-    {"mal_id": 91154, "title": "Fire Force (Enen no Shouboutai)", "chapters": 304, "score": 7.89},
-    {"mal_id": 110737, "title": "Mashle", "chapters": 162, "score": 7.85},
-    {"mal_id": 127907, "title": "Undead Unluck", "chapters": null, "score": 8.18},
-    {"mal_id": 108556, "title": "Hell's Paradise (Jigokuraku)", "chapters": 127, "score": 8.32},
-    {"mal_id": 115710, "title": "Record of Ragnarok", "chapters": null, "score": 8.22},
-    {"mal_id": 104493, "title": "Kengan Ashura", "chapters": 237, "score": 8.37},
-    {"mal_id": 24692, "title": "Baki the Grappler", "chapters": 371, "score": 7.84},
-    {"mal_id": 1155, "title": "D.Gray-man", "chapters": null, "score": 8.28},
-    {"mal_id": 175, "title": "Katekyo Hitman Reborn!", "chapters": 409, "score": 8.24},
-    {"mal_id": 14790, "title": "Magi: The Labyrinth of Magic", "chapters": 369, "score": 8.35},
-    {"mal_id": 39883, "title": "Ansatsu Kyoushitsu", "chapters": 187, "score": 8.38}
+    {
+      "mal_id": 2,
+      "title": "Berserk",
+      "chapters": null,
+      "score": 9.47,
+      "title_original": "ベルセルク",
+      "title_alternatives": [
+        "Berserk: The Prototype"
+      ],
+      "author": "Miura, Kentarou",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Award Winning",
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "date": "1989-08-25T00:00:00+00:00",
+      "status": "Publishing",
+      "synopsis": "Guts, a former mercenary now known as the Black Swordsman, is out for revenge. After a tumultuous childhood, he finally finds someone he respects and believes he can trust, only to have everything fall apart when this person takes away everything important to Guts for the purpose of fulfilling his own desires. Now marked for death, Guts becomes condemned to a fate in which he is relentlessly pursued by demonic beings.\n\nSetting out on a dreadful quest riddled with misfortune, Guts, armed with a massive sword and monstrous strength, will let nothing stop him, not even death itself, until he is finally able to take the head of the one who stripped him—and his loved one—of their humanity.\n\n[Written by MAL Rewrite]\n\nIncluded one-shot:\nVolume 14: Berserk: The Prototype",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/157897.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 1706,
+      "title": "JoJo no Kimyou na Bouken Part 7: Steel Ball Run",
+      "chapters": 96,
+      "score": 9.32,
+      "title_original": "ジョジョの奇妙な冒険 Part7 STEEL BALL RUN",
+      "title_alternatives": [
+        "JoJo's Bizarre Adventure Part 7: Steel Ball Run",
+        "SBR"
+      ],
+      "author": "Araki, Hirohiko",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mystery",
+        "Supernatural"
+      ],
+      "date": "2004-01-19T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "In the American Old West, the world's greatest race is about to begin. Thousands line up in San Diego to travel over six thousand kilometers for a chance to win the grand prize of fifty million dollars. With the era of the horse reaching its end, contestants are allowed to use any kind of vehicle they wish. Competitors will have to endure grueling conditions, traveling up to a hundred kilometers a day through uncharted wastelands. The Steel Ball Run is truly a one-of-a-kind event.\n\nThe youthful Johnny Joestar, a crippled former horse racer, has come to San Diego to watch the start of the race. There he encounters Gyro Zeppeli, a racer with two steel balls at his waist instead of a gun. Johnny witnesses Gyro using one of his steel balls to unleash a fantastical power, compelling a man to fire his gun at himself during a duel. In the midst of the action, Johnny happens to touch the steel ball and feels a power surging through his legs, allowing him to stand up for the first time in two years. Vowing to find the secret of the steel balls, Johnny decides to compete in the race, and so begins his bizarre adventure across America on the Steel Ball Run.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/179882.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 656,
+      "title": "Vagabond",
+      "chapters": 327,
+      "score": 9.26,
+      "title_original": "バガボンド",
+      "title_alternatives": [],
+      "author": "Inoue, Takehiko",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Award Winning"
+      ],
+      "date": "1998-09-03T00:00:00+00:00",
+      "status": "On Hiatus",
+      "synopsis": "In 16th-century Japan, Shinmen Takezou is a wild, rough young man in both his appearance and his actions. His aggressive nature has won him the collective reproach and fear of his village, leading him and his best friend, Matahachi Honiden, to run away in search of something grander than provincial life. The pair enlist in the Toyotomi army, yearning for glory—but when the Toyotomi suffer a crushing defeat at the hands of the Tokugawa Clan at the Battle of Sekigahara, the friends barely make it out alive.\n\nAfter the two are separated, Shinmen returns home on a self-appointed mission to notify the Hon'iden family of Matahachi's survival. He instead finds himself a wanted criminal, framed for his friend's supposed murder based on his history of violence. Upon being captured, he is strung up on a tree and left to die. An itinerant monk, the distinguished Takuan Soho, takes pity on the \"devil child,\" secretly freeing Shinmen and christening him with a new name to avoid pursuit by the authorities: Musashi Miyamoto.\n\nVagabond is the fictitious retelling of the life of one of Japan's most renowned swordsmen, the \"Sword Saint\" Musashi Miyamoto—his rise from a swordsman with no desire other than to become \"Invincible Under the Heavens\" to an enlightened warrior who slowly learns of the importance of close friends, self-reflection, and life itself.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/259070.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 13,
+      "title": "One Piece",
+      "chapters": null,
+      "score": 9.22,
+      "title_original": "ONE PIECE",
+      "title_alternatives": [],
+      "author": "Oda, Eiichiro",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "date": "1997-07-22T00:00:00+00:00",
+      "status": "Publishing",
+      "synopsis": "Gol D. Roger, a man referred to as the King of the Pirates, is set to be executed by the World Government. But just before his demise, he confirms the existence of a great treasure, One Piece, located somewhere within the vast ocean known as the Grand Line. Announcing that One Piece can be claimed by anyone worthy enough to reach it, the King of the Pirates is executed and the Great Age of Pirates begins.\n\nTwenty-two years later, a young man by the name of Monkey D. Luffy is ready to embark on his own adventure, searching for One Piece and striving to become the new King of the Pirates. Armed with just a straw hat, a small boat, and an elastic body, he sets out on a fantastic journey to gather his own crew and a worthy ship that will take them across the Grand Line to claim the greatest status on the high seas.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/253146.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 1,
+      "title": "Monster",
+      "chapters": 162,
+      "score": 9.15,
+      "title_original": "MONSTER",
+      "title_alternatives": [],
+      "author": "Urasawa, Naoki",
+      "genres": [
+        "Award Winning",
+        "Drama",
+        "Mystery"
+      ],
+      "date": "1994-12-05T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Kenzou Tenma, a renowned Japanese neurosurgeon working in post-war Germany, faces a difficult choice: to operate on Johan Liebert, an orphan boy on the verge of death, or on the mayor of Düsseldorf. In the end, Tenma decides to gamble his reputation by saving Johan, effectively leaving the mayor for dead.\n\nAs a consequence of his actions, hospital director Heinemann strips Tenma of his position, and Heinemann's daughter Eva breaks off their engagement. Disgraced and shunned by his colleagues, Tenma loses all hope of a successful career—that is, until the mysterious killing of Heinemann gives him another chance.\n\nNine years later, Tenma is the head of the surgical department and close to becoming the director himself. Although all seems well for him at first, he soon becomes entangled in a chain of gruesome murders that have taken place throughout Germany. The culprit is a monster—the same one that Tenma saved on that fateful day nine years ago.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/258224.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 51,
+      "title": "Slam Dunk",
+      "chapters": 276,
+      "score": 9.08,
+      "title_original": "SLAM DUNK",
+      "title_alternatives": [],
+      "author": "Inoue, Takehiko",
+      "genres": [
+        "Award Winning",
+        "Sports"
+      ],
+      "date": "1990-09-18T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Hanamichi Sakuragi, a tall, boisterous teenager with flame-red hair and physical strength beyond his years, is eager to put an end to his rejection streak of 50 and finally score a girlfriend as he begins his first year of Shohoku High. However, his reputation for delinquency and destructiveness precedes him, and most of his fellow students subsequently avoid him like the plague. As his first day of school ends, he is left with two strong thoughts: \"I hate basketball\" and \"I need a girlfriend.\"\n\nHaruko Akagi, ignorant of Hanamichi's history of misbehavior, notices his immense height and unwittingly approaches him, asking whether or not he likes basketball. Overcome by the fact that a girl is speaking to him, the red-haired giant blurts out a yes despite his true feelings. At the gym, Haruko asks if he can do a slam dunk. Though a complete novice, Hanamachi palms the ball and makes the leap...but overshoots, slamming his head into the backboard. Amazed by his near-inhuman physical abilities, Haruko quickly notifies the school's basketball captain of his feat. With this, Hanamichi is unexpectedly thrust into a world of competition for a girl he barely knows, but he soon discovers that there is perhaps more to basketball than he once thought.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/258749.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 642,
+      "title": "Vinland Saga",
+      "chapters": null,
+      "score": 9.06,
+      "title_original": "ヴィンランド・サガ",
+      "title_alternatives": [
+        "Sayounara ga Chikai node",
+        "For Our Farewell Is Near",
+        "Because Goodbyes Are Coming Soon",
+        "\"Assasin's Creed Valhalla\" Collab Bangai-hen",
+        "Assassin's Creed x Vinland Saga",
+        "Assassin's Creed Valhalla x Vinland Saga"
+      ],
+      "author": "Yukimura, Makoto",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Award Winning",
+        "Drama"
+      ],
+      "date": "2005-04-13T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Thorfinn, son of one of the Vikings' greatest warriors, is among the finest fighters in the merry band of mercenaries run by the cunning Askeladd, an impressive feat for a person his age. However, Thorfinn is not part of the group for the plunder it entails—instead, for having caused his family great tragedy, the boy has vowed to kill Askeladd in a fair duel. Not yet skilled enough to defeat him, but unable to abandon his vengeance, Thorfinn spends his boyhood with the mercenary crew, honing his skills on the battlefield among the war-loving Danes, where killing is just another pleasure of life.\n\nOne day, when Askeladd receives word that Danish prince Canute has been taken hostage, he hatches an ambitious plot—one that will decide the next King of England and drastically alter the lives of Thorfinn, Canute, and himself. Set in 11th-century Europe, Vinland Saga tells a bloody epic in an era where violence, madness, and injustice are inescapable, providing a paradise for the battle-crazed and utter hell for the rest who live in it.\n\n[Written by MAL Rewrite]\n\nIncluded one-shots:\nVolume 23: Sayounara ga Chikai node (For Our Farewell Is Near)\nVolume 25: \"Assassin's Creed Valhalla\" Collab Bangai-hen (Assassin's Creed x Vinland Saga)",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/188925.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 25,
+      "title": "Fullmetal Alchemist",
+      "chapters": 116,
+      "score": 9.03,
+      "title_original": "鋼の錬金術師",
+      "title_alternatives": [
+        "Full Metal Alchemist",
+        "Hagane no Renkinjutsushi",
+        "FMA",
+        "HagaRen",
+        "Fullmetal Alchemist Gaiden"
+      ],
+      "author": "Arakawa, Hiromu",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Award Winning",
+        "Drama",
+        "Fantasy"
+      ],
+      "date": "2001-07-12T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Alchemists are knowledgeable and naturally talented individuals who can manipulate and modify matter due to their art. Yet despite the wide range of possibilities, alchemy is not as all-powerful as most would believe. Human transmutation is strictly forbidden, and whoever attempts it risks severe consequences. Even so, siblings Edward and Alphonse Elric decide to ignore this great taboo and bring their mother back to life. Unfortunately, not only do they fail in resurrecting her, they also pay an extremely high price for their arrogance: Edward loses his left leg and Alphonse his entire body. Furthermore, Edward also gives up his right arm in order to seal his brother's soul into a suit of armor.\n\nYears later, the young alchemists travel across the country looking for the Philosopher's Stone, in the hopes of recovering their old bodies with its power. However, their quest for the fated stone also leads them to unravel far darker secrets than they could ever imagine.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/243675.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 4632,
+      "title": "Oyasumi Punpun",
+      "chapters": 147,
+      "score": 9.01,
+      "title_original": "おやすみプンプン",
+      "title_alternatives": [],
+      "author": "Asano, Inio",
+      "genres": [
+        "Drama",
+        "Slice of Life"
+      ],
+      "date": "2007-03-15T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Punpun Onodera is a normal 11-year-old boy living in Japan. Hopelessly idealistic and romantic, Punpun begins to see his life take a subtle—though nonetheless startling—turn to the adult when he meets the new girl in his class, Aiko Tanaka. It is then that the quiet boy learns just how fickle maintaining a relationship can be, and the surmounting difficulties of transitioning from a naive boyhood to a convoluted adulthood. When his father assaults his mother one night, Punpun realizes another thing: those whom he looked up to were not as impressive as he once thought.\n\nAs his problems increase, Punpun's once shy demeanor turns into voluntary reclusiveness. Rather than curing him of his problems and conflicting emotions, this merely intensifies them, sending him down the dark path of maturity in this grim coming-of-age saga.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/266834.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 70345,
+      "title": "Grand Blue",
+      "chapters": null,
+      "score": 9.03,
+      "title_original": "ぐらんぶる",
+      "title_alternatives": [],
+      "author": "Inoue, Kenji",
+      "genres": [
+        "Comedy"
+      ],
+      "date": "2014-04-07T00:00:00+00:00",
+      "status": "Publishing",
+      "synopsis": "Among the seaside town of Izu's ocean waves and rays of shining sun, Iori Kitahara is just beginning his freshman year at Izu University. As he moves into his uncle's scuba diving shop, Grand Blue, he eagerly anticipates his dream college life, filled with beautiful girls and good friends.\n\nBut things don't exactly go according to plan. Upon entering the shop, he encounters a group of rowdy, naked upperclassmen, who immediately coerce him into participating in their alcoholic activities. Though unwilling at first, Iori quickly gives in and becomes the heart and soul of the party. Unfortunately, this earns him the scorn of his cousin, Chisa Kotegawa, who walks in at precisely the wrong time. Undeterred, Iori still vows to realize his ideal college life, but will things go according to plan this time, or will his situation take yet another dive?\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/166124.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 16765,
+      "title": "Kingdom",
+      "chapters": null,
+      "score": 9.0,
+      "title_original": "キングダム",
+      "title_alternatives": [],
+      "author": "Hara, Yasuhisa",
+      "genres": [
+        "Action",
+        "Award Winning"
+      ],
+      "date": "2006-01-26T00:00:00+00:00",
+      "status": "Publishing",
+      "synopsis": "During the Warring States period in China, Xin and Piao are two brother-like youngsters who dream of becoming Great Generals, despite their low status as orphaned slaves. One day, they encounter a man of nobility, who gives Piao an opportunity to undertake an important duty within the state of Qin's royal palace. Parting ways, Xin and Piao promise each other to one day become the greatest generals in the world. However, after a fierce coup d'état occurs in the palace, Xin meets with a dying Piao, whose last words spur him into action and lead him to encounter the young and soon-to-be king of Qin, Zheng Ying.\n\nAlthough initially on bad terms, Xin and Zheng become comrades and start on a path filled with trials and bloodshed. Zheng's objective is to bring all the warring states under Qin, and Xin seeks to climb to the very top of the army ranks. Against a backdrop of constant tactical battle between states and great political unrest, both outside and within the palace, the two endeavor towards their monumental ambitions that will change history forever.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/171872.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 3,
+      "title": "20th Century Boys",
+      "chapters": 249,
+      "score": 8.95,
+      "title_original": "20世紀少年",
+      "title_alternatives": [
+        "20 Seiki Shounen",
+        "Nijuu Seiki Shounen",
+        "Nijuusseiki Shounen",
+        "20thCB"
+      ],
+      "author": "Urasawa, Naoki",
+      "genres": [
+        "Award Winning",
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "date": "1999-09-27T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "As the 20th century approaches its end, people all over the world are anxious that the world is changing. And probably not for the better.\n\nKenji Endou is a normal convenience store manager who is just trying to get by. But when he learns that one of his old friends going by the name \"Donkey\" has suddenly committed suicide and that a new cult led by a figure known as \"Friend\" is becoming more notorious, Kenji starts to feel that something is not right. With a few key clues left behind by his deceased friend, Kenji realizes that this cult is much more than he ever thought it would be—not only is this mysterious organization directly targeting him and his childhood friends, but the whole world also faces a grave danger that only the friends have the key to stop.\n\nKenji's simple life of barely making ends meet is flipped upside down when he reunites with his childhood friends, and together they must figure out the truth of how their past is connected to the cult, as the turn of the century could mean the possible end of the world.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/5/260006.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 336,
+      "title": "GTO: Great Teacher Onizuka",
+      "chapters": 208,
+      "score": 8.88,
+      "title_original": "GTO",
+      "title_alternatives": [
+        "GTO: Tomoko's Big Adventures"
+      ],
+      "author": "Fujisawa, Tooru",
+      "genres": [
+        "Action",
+        "Award Winning",
+        "Comedy",
+        "Drama",
+        "Ecchi"
+      ],
+      "date": "1996-12-11T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "22-year-old Eikichi Onizuka: pervert, former gang member... and teacher?\n\nGreat Teacher Onizuka follows the incredible, though often ridiculous, antics of the titular teacher as he attempts to outwit and win over the cunning Class 3-4 that is determined to have him removed from the school. However, other obstacles present themselves throughout—including the frustrated, balding vice principal, Hiroshi Uchiyamada; old enemies from his biker days; and his own idiotic teaching methods. But Eikichi fights it all whilst trying to help his students, romance fellow teacher Azusa Fuyutsuki, and earn his self-proclaimed title.\n\n[Written by MAL Rewrite]\n\nAlso contains the gaiden \"GTO: Great Toroko Oppai♡\" (Tomoko's Big Adventures).",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/172982.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 657,
+      "title": "Real",
+      "chapters": null,
+      "score": 8.96,
+      "title_original": "リアル",
+      "title_alternatives": [],
+      "author": "Inoue, Takehiko",
+      "genres": [
+        "Award Winning",
+        "Drama",
+        "Sports"
+      ],
+      "date": "1999-10-28T00:00:00+00:00",
+      "status": "Publishing",
+      "synopsis": "Tomomi Nomiya, former captain of his high school's basketball team turned delinquent, decides to drop out of school after he is crushed by the guilt of ruining a young girl's life in a traffic accident. As he dedicates his free time to helping her, he stumbles upon Kiyoharu Togawa, a former sprinter who has lost the use of his right leg and now plays wheelchair basketball as an alternate outlet.\n\nAfter challenging Kiyoharu to a one-on-one game, Tomomi is completely defeated. Inspired by this encounter, he realizes that he can't let his love for basketball die so easily and decides that he will do what he can to help others while striving to become a professional player. Meanwhile, Hisanobu Takahashi, Tomomi's replacement as the high school's team captain, gets into an accident and finds himself permanently paralyzed below the waist. Real tells the touching tale of these three young men as they struggle to overcome their disabilities and inner conflicts in order to achieve their dreams while igniting a passion that will bring them together.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/115969.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 1224,
+      "title": "3-gatsu no Lion",
+      "chapters": null,
+      "score": 8.92,
+      "title_original": "3月のライオン",
+      "title_alternatives": [
+        "Sangatsu no Lion",
+        "Lion of March"
+      ],
+      "author": "Umino, Chica",
+      "genres": [
+        "Award Winning",
+        "Drama"
+      ],
+      "date": "2007-07-13T00:00:00+00:00",
+      "status": "Publishing",
+      "synopsis": "Rei Kiriyama is an extraordinary shogi player. Among the few elites to have gone professional as a middle school student, he is considered a genius. But what lies behind his prodigious facade is a teenage boy who suffers immense pressure from both his family and from the high expectations from the shogi community. Rei moves out to live a more independent life away from his family, but his unorganized lifestyle and unsociable personality show no signs of improvement.\n\nHowever, in a twist of fate that will prove to be a turning point in his life, Rei encounters the Kawamoto sisters—the motherly Akari, the passionate Hinata, and the energetic Momo—who take great care of him. 3-gatsu no Lion tells the story of Rei as he reshapes his melancholic life and picks up the courage to begin facing the problems he evaded during his past.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/52283.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 104,
+      "title": "Yotsuba to!",
+      "chapters": null,
+      "score": 8.89,
+      "title_original": "よつばと!",
+      "title_alternatives": [
+        "Yotsuba and!"
+      ],
+      "author": "Azuma, Kiyohiko",
+      "genres": [
+        "Award Winning",
+        "Comedy",
+        "Slice of Life"
+      ],
+      "date": "2003-01-21T00:00:00+00:00",
+      "status": "Publishing",
+      "synopsis": "While most people find the world mundane, five-year-old Yotsuba Koiwai sees it as a treasure trove of amazing bustle and wonderful places to explore. When she and her adoptive father, Yousuke, move to a new city, the energetic young girl naturally sets out to investigate the neighborhood on her own.\n\nAfter a few incidents at the local park, the Koiwais become acquainted with their neighbors, the Ayase family. Their three daughters—mischievous college student Asagi, responsible high school student Fuuka, and kindhearted grade school student Ena—eventually all take a liking to Yotsuba and join in on her antics, despite their sheer ridicule.\n\nFrom learning how to use a swing to figuring out how to stop global warming with air conditioners, Yotsuba's ability to infallibly find fun in everything, both amazes and annoys the people around her. Along with Yousuke, the Ayases, and friends she makes along the way, Yotsuba embarks on daily adventures, each one a step in her quest to enjoy the simple things in life.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/5/259524.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 1303,
+      "title": "Ashita no Joe",
+      "chapters": 171,
+      "score": 8.94,
+      "title_original": "あしたのジョー",
+      "title_alternatives": [
+        "Rocky Joe",
+        "Tomorrow's Joe"
+      ],
+      "author": "Kajiwara, Ikki",
+      "genres": [
+        "Drama",
+        "Slice of Life",
+        "Sports"
+      ],
+      "date": "1968-01-01T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Joe Yabuki has learned how to toughen up and stop trusting others after a troubling youth spent bouncing between orphanages and fending off bullies. After finally escaping the cycle of violent temporary homes, Joe adopts a delinquent lifestyle in the streets of San'ya, a slum in Tokyo. He makes his way through the world with his fists, picking fights with anyone he pleases.\n\nDanpei Tange, a washed-up and alcoholic former boxing coach, notices Joe's animalistic combat ability and attempts to mentor the wild teenager. Despite developing an explosive relationship, the two form a close bond and rely on each other to look after the other homeless children in San'ya.\n\nUnable to abandon his destructive habits, Joe is arrested for petty crimes. In jail, he meets and fights with lifelong friends and rivals, including the boxing prodigy Tooru Rikiishi. Continuously challenging Rikiishi to fights, Joe is knocked out time after time due to his savage brawling style failing in the face of Rikiishi's controlled boxing technique. But eventually, Joe stuns his rival with a knockout blow, earning Rikiishi's respect and the promise that they will one day meet again inside the professional ring.\n\nFinding a reason to live within boxing, Joe takes life head-on with a new purpose. As he rises through Japan's amateur and professional boxing scenes, he contends with painful loss and increasing injury. Joe's passion for fighting is all-consuming, and he grapples with the idea that a life without boxing may not be one worth living.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/268827.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 44489,
+      "title": "Houseki no Kuni",
+      "chapters": 108,
+      "score": 8.96,
+      "title_original": "宝石の国",
+      "title_alternatives": [],
+      "author": "Ichikawa, Haruko",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy"
+      ],
+      "date": "2012-10-25T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Long ago, Earth was struck by six meteorites, creating six moons and leaving a lone island in their wake. Those who could not make it to the island sank to the bottom of the ocean, where, over time, they slowly turned to crystal. As countless millennia passed, 28 of these crystallized lifeforms, known as the Lustrous, rose from the depths and resided on the island. Led by the wise Kongou-sensei, they must defend themselves against the seemingly infinite number of Lunarians, inhabitants of the moons who seek to harvest their valuable bodies for crafting weapons and jewelry. \n\nHouseki no Kuni centers around Phosphophyllite, a young gem about to turn three hundred years old. Clumsy, extremely fragile, and having no visible talent, they are one of the weakest gems around, unable to help in the fight against the Lunarians in any meaningful way. But as the battle with the otherworldly invaders rages on, they soon learn that power comes at a cost that no one should have to pay.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/115443.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 144267,
+      "title": "Kaoru Hana wa Rin to Saku",
+      "chapters": null,
+      "score": 8.88,
+      "title_original": "薫る花は凛と咲く",
+      "title_alternatives": [
+        "The Fragrant Flowers Bloom with Dignity"
+      ],
+      "author": "Mikami, Saka",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "date": "2021-10-21T00:00:00+00:00",
+      "status": "Publishing",
+      "synopsis": "Despite being adjacent to one another, Chidori Public High School and the all-girls Kikyo Private Academy seem to exist in two different worlds. While the latter boasts an immaculate reputation and favors students from wealthy backgrounds, the former is a nest for dim-witted delinquents. Everyone at Kikyo harbors a deep hatred for their Chidori neighbors.\n\nSixteen-year-old Rintarou Tsumugi is a student at Chidori whose intimidating face leads people to avoid him. Rintarou pays no mind to this, as he is content with his group of friends. However, there is something he has not told them yet: sometimes, he helps out at his family's cake shop.\n\nOne day at work, Rintarou sees a customer at a table, but she runs off before he can talk to her. The next day, he receives an apology from the girl, Kaoruko Waguri, who explains that she did not run away because of his appearance and that she believes Rintarou is a kind-hearted person. Although he is not used to Kaoruko's bright personality, Rintarou looks forward to forming a friendship with her. There is just one obstacle that stands in his way: Kaoruko is a Kikyo student!\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/5/256607.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 113138,
+      "title": "Jujutsu Kaisen",
+      "chapters": 271,
+      "score": 8.52,
+      "title_original": "呪術廻戦",
+      "title_alternatives": [
+        "Sorcery Fight"
+      ],
+      "author": "Akutami, Gege",
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "date": "2018-03-05T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Hidden in plain sight, an age-old conflict rages on. Supernatural monsters known as Curses terrorize humanity from the shadows, and powerful humans known as Jujutsu sorcerers use mystical arts to exterminate them. When high school student Yuuji Itadori finds a dried-up finger of the legendary Curse Sukuna Ryoumen, he suddenly finds himself joining this bloody conflict.\n\nAttacked by a Curse attracted to the finger's power, Yuuji makes a reckless decision to protect himself, gaining the power to combat Curses in the process but also unwittingly unleashing the malicious Sukuna into the world once more. Though Yuuji can control and confine Sukuna to his own body, the Jujutsu world classifies Yuuji as a dangerous, high-level Curse who must be exterminated.\n\nDetained and sentenced to death, Yuuji meets Satoru Gojou—a teacher at Jujutsu High School—who explains that despite his imminent execution, there is an alternative for him. Being a rare vessel to Sukuna, if Yuuji were to die, then Sukuna would perish too. Therefore, if Yuuji were to consume the many other remnants of Sukuna, then Yuuji's subsequent execution would truly eradicate the malicious demon. Taking up this chance to make the world safer and live his life for a little longer, Yuuji enrolls in Tokyo Prefectural Jujutsu High School, jumping headfirst into a harsh and unforgiving battlefield.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/210341.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 116778,
+      "title": "Chainsaw Man",
+      "chapters": null,
+      "score": 8.71,
+      "title_original": "チェンソーマン",
+      "title_alternatives": [],
+      "author": "Fujimoto, Tatsuki",
+      "genres": [
+        "Action",
+        "Award Winning",
+        "Fantasy"
+      ],
+      "date": "2018-12-03T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Denji has a simple dream—to live a happy and peaceful life, spending time with a girl he likes. This is a far cry from reality, however, as Denji is forced by the yakuza into killing devils in order to pay off his crushing debts. Using his pet devil Pochita as a weapon, he is ready to do anything for a bit of cash.\n\nUnfortunately, he has outlived his usefulness and is murdered by a devil in contract with the yakuza. However, in an unexpected turn of events, Pochita merges with Denji's dead body and grants him the powers of a chainsaw devil. Now able to transform parts of his body into chainsaws, a revived Denji uses his new abilities to quickly and brutally dispatch his enemies. Catching the eye of the official devil hunters who arrive at the scene, he is offered work at the Public Safety Bureau as one of them. Now with the means to face even the toughest of enemies, Denji will stop at nothing to achieve his simple teenage dreams.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/216464.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 126287,
+      "title": "Sousou no Frieren",
+      "chapters": null,
+      "score": 8.84,
+      "title_original": "葬送のフリーレン",
+      "title_alternatives": [
+        "Frieren at the Funeral",
+        "Frieren the Slayer"
+      ],
+      "author": "Yamada, Kanehito",
+      "genres": [
+        "Adventure",
+        "Award Winning",
+        "Drama",
+        "Fantasy"
+      ],
+      "date": "2020-04-28T00:00:00+00:00",
+      "status": "On Hiatus",
+      "synopsis": "The Demon King has been defeated, and the victorious hero party returns home before disbanding. The four—mage Frieren, hero Himmel, priest Heiter, and warrior Eisen—reminisce about their decade-long journey as the moment to bid each other farewell arrives. But the passing of time is different for elves, thus Frieren witnesses her companions slowly pass away one by one.\n\nBefore his death, Heiter manages to foist a young human apprentice called Fern onto Frieren. Driven by the elf's passion for collecting a myriad of magic spells, the pair embarks on a seemingly aimless journey, revisiting the places that the heroes of yore had visited. Along their travels, Frieren slowly confronts her regrets of missed opportunities to form deeper bonds with her now-deceased comrades.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/232121.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 90125,
+      "title": "Kaguya-sama: Love is War",
+      "chapters": 281,
+      "score": 8.91,
+      "title_original": "かぐや様は告らせたい～天才たちの恋愛頭脳戦～",
+      "title_alternatives": [
+        "Kaguya Wants to be Confessed To: The Geniuses' War of Love and Brains"
+      ],
+      "author": "Akasaka, Aka",
+      "genres": [
+        "Award Winning",
+        "Comedy",
+        "Romance"
+      ],
+      "date": "2015-05-19T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Considered a genius due to having the highest grades in the country, Miyuki Shirogane leads the prestigious Shuchiin Academy's student council as its president, working alongside the beautiful and wealthy vice president Kaguya Shinomiya. The two are often regarded as the perfect couple by students despite them not being in any sort of romantic relationship.\n\nHowever, the truth is that after spending so much time together, the two have developed feelings for one another; unfortunately, neither is willing to confess, as doing so would be a sign of weakness. With their pride as elite students on the line, Miyuki and Kaguya embark on a quest to do whatever is necessary to get a confession out of the other. Through their daily antics, the battle of love begins!\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/188896.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 23390,
+      "title": "Shingeki no Kyojin",
+      "chapters": 139,
+      "score": 8.55,
+      "title_original": "進撃の巨人",
+      "title_alternatives": [],
+      "author": "Isayama, Hajime",
+      "genres": [
+        "Action",
+        "Award Winning",
+        "Drama",
+        "Suspense"
+      ],
+      "date": "2009-09-09T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Hundreds of years ago, horrifying creatures which resembled humans appeared. These mindless, towering giants, called Titans, proved to be an existential threat, as they preyed on whatever humans they could find in order to satisfy a seemingly unending appetite. Unable to effectively combat the Titans, mankind was forced to barricade themselves within large walls surrounding what may very well be humanity's last safe haven in the world.\n\nIn the present day, life within the walls has finally found peace, since the residents have not dealt with Titans for many years. Eren Yeager, Mikasa Ackerman, and Armin Arlert are three young children who dream of experiencing all that the world has to offer, having grown up hearing stories of the wonders beyond the walls. But when the state of tranquility is suddenly shattered by the attack of a massive 60-meter Titan, they quickly learn just how cruel the world can be. On that day, Eren makes a promise to himself that he will do whatever it takes to eradicate every single Titan off the face of the Earth, with the hope that one day, humanity will once again be able to live outside the walls without fear.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/37846.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 21,
+      "title": "Death Note",
+      "chapters": 108,
+      "score": 8.69,
+      "title_original": "DEATH NOTE",
+      "title_alternatives": [],
+      "author": "Obata, Takeshi",
+      "genres": [
+        "Supernatural",
+        "Suspense"
+      ],
+      "date": "2003-12-01T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Ryuk, a god of death, drops his Death Note into the human world for personal pleasure. In Japan, prodigious high school student Light Yagami stumbles upon it. Inside the notebook, he finds a chilling message: those whose names are written in it shall die. Its nonsensical nature amuses Light; but when he tests its power by writing the name of a criminal in it, they suddenly meet their demise.\n\nRealizing the Death Note's vast potential, Light commences a series of nefarious murders under the pseudonym \"Kira,\" vowing to cleanse the world of corrupt individuals and create a perfect society where crime ceases to exist. However, the police quickly catch on, and they enlist the help of L—a mastermind detective—to uncover the culprit.\n\nDeath Note tells the thrilling tale of Light and L as they clash in a great battle-of-minds, one that will determine the future of the world.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/258245.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 26,
+      "title": "Hunter x Hunter",
+      "chapters": null,
+      "score": 8.75,
+      "title_original": "HUNTER×HUNTER",
+      "title_alternatives": [
+        "HxH"
+      ],
+      "author": "Togashi, Yoshihiro",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "date": "1998-03-03T00:00:00+00:00",
+      "status": "Publishing",
+      "synopsis": "\"Secret treasure hoards, undiscovered wealth... mystical places, unexplored frontiers... 'The mysterious unknown.' There's magic in such words for those captivated by its spell. They are called 'Hunters'!\"\n\nGon Freecss wants to become a Hunter so he can find his father, a man who abandoned him to pursue a life of adventure. But it's not that simple: only one in one hundred thousand can pass the Hunter Exam, and that is just the first obstacle on his journey. During the Hunter Exam, Gon befriends many other potential Hunters, such as the mysterious Killua; the revenge-driven Kurapika; and Leorio, who aims to become a doctor. There's a world of adventure and peril awaiting, and those who embrace it with open arms can become the greatest Hunters of them all!\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/253119.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 44347,
+      "title": "One Punch-Man",
+      "chapters": null,
+      "score": 8.74,
+      "title_original": "ワンパンマン",
+      "title_alternatives": [
+        "Onepunchman",
+        "Onepanman",
+        "OPM"
+      ],
+      "author": "Murata, Yusuke",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "date": "2012-06-14T00:00:00+00:00",
+      "status": "Publishing",
+      "synopsis": "After rigorously training for three years, the ordinary Saitama has gained immense strength which allows him to take out anyone and anything with just one punch. He decides to put his new skill to good use by becoming a hero. However, he quickly becomes bored with easily defeating monsters, and wants someone to give him a challenge to bring back the spark of being a hero.\n\nUpon bearing witness to Saitama's amazing power, Genos, a cyborg, is determined to become Saitama's apprentice. During this time, Saitama realizes he is neither getting the recognition that he deserves nor known by the people due to him not being a part of the Hero Association. Wanting to boost his reputation, Saitama decides to have Genos register with him, in exchange for taking him in as a pupil. Together, the two begin working their way up toward becoming true heroes, hoping to find strong enemies and earn respect in the process.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/80661.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 33327,
+      "title": "Tokyo Ghoul",
+      "chapters": 144,
+      "score": 8.54,
+      "title_original": "東京喰種トーキョーグール",
+      "title_alternatives": [
+        "Toukyou Kushu"
+      ],
+      "author": "Ishida, Sui",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Horror"
+      ],
+      "date": "2011-09-08T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Lurking within the shadows of Tokyo are frightening beings known as ghouls, who satisfy their hunger by feeding on humans once night falls. An organization known as the Commission of Counter Ghoul (CCG) has been established in response to the constant attacks on citizens and as a means of purging these creatures. However, the problem lies in identifying ghouls as they disguise themselves as humans, living amongst the masses so that hunting prey will be easier. Ken Kaneki, an unsuspecting university freshman, finds himself caught in a world between humans and ghouls when his date turns out to be a ghoul after his flesh.\n\nBarely surviving this encounter after being taken to a hospital, he discovers that he has turned into a half-ghoul as a result of the surgery he received. Unable to satisfy his intense craving for human meat through conventional means, Kaneki is taken in by friendly ghouls who run a coffee shop in order to help him with his transition. As he begins what he thinks will be a peaceful new life, little does he know that he is about to find himself at the center of a war between his new comrades and the forces of the CCG, and that his new existence has caught the attention of ghouls all over Tokyo.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/114037.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 35243,
+      "title": "Haikyuu!!",
+      "chapters": 402,
+      "score": 8.86,
+      "title_original": "ハイキュー!!",
+      "title_alternatives": [
+        "High Kyuu!!",
+        "HQ!!",
+        "Nisekyuu!!"
+      ],
+      "author": "Furudate, Haruichi",
+      "genres": [
+        "Award Winning",
+        "Sports"
+      ],
+      "date": "2012-02-20T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "The whistle blows. The ball is up. A dig. A set. A spike.\n\nVolleyball. A sport where two teams face off, separated by a formidable, wall-like net.\n\nThe \"Little Giant,\" standing at only 170 centimeters, overcomes the towering net and the wall of blockers. The awe-inspired Shouyou Hinata looks on at the ace's crow-like figure. Determined to reach great heights like the Little Giant, small-statured Hinata finally manages to form a team in his last year of junior high school, and enters his first volleyball tournament. However, his team is utterly defeated in their first game against the powerhouse school Kitagawa Daiichi, led by the genius, but oppressive setter dubbed the \"King of the Court,\" Tobio Kageyama.\n\nHinata enrolls into Karasuno High School seeking to take revenge against Kageyama in an official high school match and to follow in the Little Giant's footsteps—but his plans are ruined when he opens the gymnasium door to find Kageyama as one of his teammates.\n\nNow, Hinata must establish himself on the team and work alongside the problematic Kageyama to overcome his shortcomings and to fulfill his dream of making it to the top of the high school volleyball world.\n\n[Written by MAL Rewrite]\n\nIncluded one-shot:\nVolume 14: Nisekyuu!!",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/258225.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 11,
+      "title": "Naruto",
+      "chapters": 700,
+      "score": 8.08,
+      "title_original": "NARUTO―ナルト―",
+      "title_alternatives": [],
+      "author": "Kishimoto, Masashi",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "date": "1999-09-21T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Whenever Naruto Uzumaki proclaims that he will someday become the Hokage—a title bestowed upon the best ninja in the Village Hidden in the Leaves—no one takes him seriously. Since birth, Naruto has been shunned and ridiculed by his fellow villagers. But their contempt isn't because Naruto is loud-mouthed, mischievous, or because of his ineptitude in the ninja arts, but because there is a demon inside him. Prior to Naruto's birth, the powerful and deadly Nine-Tailed Fox attacked the village. In order to stop the rampage, the Fourth Hokage sacrificed his life to seal the demon inside the body of the newborn Naruto.\n\nAnd so when he is assigned to Team 7—along with his new teammates Sasuke Uchiha and Sakura Haruno, under the mentorship of veteran ninja Kakashi Hatake—Naruto is forced to work together with other people for the first time in his life. Through undergoing vigorous training and taking on challenging missions, Naruto must learn what it means to work in a team and carve his own route toward becoming a full-fledged ninja recognized by his village.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/249658.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 12,
+      "title": "Bleach",
+      "chapters": 705,
+      "score": 7.93,
+      "title_original": "BLEACH",
+      "title_alternatives": [],
+      "author": "Kubo, Tite",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Award Winning",
+        "Supernatural"
+      ],
+      "date": "2001-08-07T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "For as long as he can remember, high school student Ichigo Kurosaki has been able to see the spirits of the dead, but that has not stopped him from leading an ordinary life. One day, Ichigo returns home to find an intruder in his room who introduces herself as Rukia Kuchiki, a Soul Reaper tasked with helping souls pass over. Suddenly, the two are jolted from their conversation when a Hollow—an evil spirit known for consuming souls—attacks. As Ichigo makes a brash attempt to stop the Hollow, Rukia steps in and shields him from a counterattack. Injured and unable to keep fighting, Rukia suggests a risky plan—transfer half of her Soul Reaper powers to Ichigo. He accepts and, to Rukia's surprise, ends up absorbing her powers entirely, allowing him to easily dispatch the Hollow.\n\nNow a Soul Reaper himself, Ichigo must take up Rukia's duties of exterminating Hollows and protecting spirits, both living and dead. Along with his friends Orihime Inoue and Yasutora Sado—who later discover spiritual abilities of their own—Ichigo soon learns that the consequences of becoming a Soul Reaper and dealing with the world of spirits are far greater than he ever imagined.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/180031.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 42,
+      "title": "Dragon Ball",
+      "chapters": 520,
+      "score": 8.42,
+      "title_original": "ドラゴンボール",
+      "title_alternatives": [
+        "Dragonball",
+        "Dragon Ball Z",
+        "Dragonball Z"
+      ],
+      "author": "Toriyama, Akira",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "date": "1984-11-20T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Bulma, a headstrong 16-year-old girl, is on a quest to find the mythical Dragon Balls—seven scattered magic orbs that grant the finder a single wish. She has but one desire in mind: a perfect boyfriend. On her journey, Bulma stumbles upon Gokuu Son, a powerful orphan who has only ever known one human besides her. Gokuu possesses one of the Dragon Balls, it being a memento from his late grandfather. In exchange for it, Bulma invites Gokuu to be a companion in her travels.\n\nBy Bulma's side, Gokuu discovers a world completely alien to him. Powerful enemies embark on their own pursuits of the Dragon Balls, pushing Gokuu beyond his limits in order to protect Bulma and their growing circle of allies. However, Gokuu has secrets unbeknownst to even himself; the incredible strength within him stems from a mysterious source, one that threatens the many people he grows to hold dear.\n\nAs his prowess in martial arts flourishes, Gokuu attracts stronger opponents whose villainous plans could collapse beneath his might. He undertakes the endless venture of combat training to defend his loved ones and the fate of the planet itself.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/267793.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 75989,
+      "title": "Boku no Hero Academia",
+      "chapters": 431,
+      "score": 7.96,
+      "title_original": "僕のヒーローアカデミア",
+      "title_alternatives": [],
+      "author": "Horikoshi, Kouhei",
+      "genres": [
+        "Action"
+      ],
+      "date": "2014-07-07T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "One day, a four-year-old boy came to a sudden realization: the world is not fair. Eighty percent of the world's population wield special abilities, known as \"quirks,\" which have given many the power to make their childhood dreams of becoming a superhero a reality. Unfortunately, Izuku Midoriya was one of the few born without a quirk, suffering from discrimination because of it. Yet, he refuses to give up on his dream of becoming a hero; determined to do the impossible, Izuku sets his sights on the elite hero training academy, UA High.\n\nHowever, everything changes after a chance meeting with the number one hero and Izuku's idol, All Might. Discovering that his dream is not a dead end, the powerless boy undergoes special training, working harder than ever before. Eventually, this leads to him inheriting All Might's power, and with his newfound abilities, gets into his school of choice, beginning his grueling journey to become the successor of the best hero on the planet.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/209370.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 96792,
+      "title": "Kimetsu no Yaiba",
+      "chapters": 207,
+      "score": 8.21,
+      "title_original": "鬼滅の刃",
+      "title_alternatives": [
+        "Blade of Demon Destruction"
+      ],
+      "author": "Gotouge, Koyoharu",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "date": "2016-02-15T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Tanjirou Kamado lives with his impoverished family on a remote mountain. As the oldest sibling, he took upon the responsibility of ensuring his family's livelihood after the death of his father. On a cold winter day, he goes down to the local village in order to sell some charcoal. As dusk falls, he is forced to spend the night in the house of a curious man who cautions him of strange creatures that roam the night: malevolent demons who crave human flesh.\n\nWhen he finally makes his way home, Tanjirou's worst nightmare comes true. His entire family has been brutally slaughtered with the sole exception of his sister Nezuko, who has turned into a flesh-eating demon. Engulfed in hatred and despair, Tanjirou desperately tries to stop Nezuko from attacking other people, setting out on a journey to avenge his family and find a way to turn his beloved sister back into a human.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/179023.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 86337,
+      "title": "Black Clover",
+      "chapters": null,
+      "score": 8.09,
+      "title_original": "ブラッククローバー",
+      "title_alternatives": [],
+      "author": "Tabata, Yuuki",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "date": "2015-02-16T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "In a world full of magic, Asta—an orphan who is overly loud and energetic—possesses none whatsoever. Despite this, he dreams of becoming the Wizard King, a title bestowed upon the strongest mage in the Clover Kingdom. Possessing the same aspiration, Asta's childhood friend and rival, Yuno, has been blessed with the ability to control powerful wind magic. Even with this overwhelming gap between them, hoping to somehow awaken his magical abilities and catch up to Yuno, Asta trains his body relentlessly every day.\n\nIn the Clover Kingdom, once a person turns 15 years old, it is time for them to receive their Grimoire, an item allowing its wielder to use their magic to its full capacity. At the ceremony, Yuno obtains a Grimoire with a legendary four-leaf clover, indicating the exceptional strength of its wielder, while Asta pointlessly waits for his. Feeling dejected, yet unwilling to give up, Asta sees Yuno caught by a mage who is trying to steal Yuno's special Grimoire. Despite being completely overpowered by Yuno's captor, Asta's will to keep fighting rewards him with his very own Grimoire—one with an unheard-of black five-leaf clover.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/166254.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 104565,
+      "title": "Tokyo Revengers",
+      "chapters": 279,
+      "score": 7.78,
+      "title_original": "東京卍リベンジャーズ",
+      "title_alternatives": [
+        "Tokyo Manji Revengers"
+      ],
+      "author": "Wakui, Ken",
+      "genres": [
+        "Action",
+        "Award Winning"
+      ],
+      "date": "2017-03-01T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Takemichi Hanagaki's life is at an all-time low. Just when he thought it could not get worse, he finds out that Hinata Tachibana, his ex-girlfriend, was murdered by the Tokyo Manji Gang: a group of vicious criminals that has been disturbing society's peace for quite some time.\n\nWondering where it all went wrong, Takemichi suddenly finds himself traveling through time, ending up 12 years in the past—when he was still in a relationship with Hinata. Realizing he has a chance to save her, Takemichi resolves to infiltrate the Tokyo Manji Gang and climb the ranks in order to rewrite the future and save Hinata from her tragic fate.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/196272.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 100128,
+      "title": "The Promised Neverland",
+      "chapters": 181,
+      "score": 8.19,
+      "title_original": "約束のネバーランド",
+      "title_alternatives": [],
+      "author": "Demizu, Posuka",
+      "genres": [
+        "Award Winning",
+        "Mystery",
+        "Suspense"
+      ],
+      "date": "2016-08-01T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "At Grace Field House, life could not be better for the orphans! Though they have no parents, together with the other kids and a kind \"Mama\" who cares for them, they form one big happy family. No child is ever overlooked, especially since they are all adopted by the age of 12. Their daily lives involve rigorous tests, but afterward, they are allowed to play outside.\n\nThere is only one rule they must obey: do not leave the orphanage. But one day, two top-scoring orphans, Emma and Norman, venture past the gate and unearth the harrowing secret behind their entire existence. Utilizing their quick-wittedness, the children must work together to somehow change their predetermined fate.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/186922.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 103897,
+      "title": "Dr. Stone",
+      "chapters": 232,
+      "score": 8.27,
+      "title_original": "Dr.STONE",
+      "title_alternatives": [
+        "Dr. Stone: Terraforming",
+        "Dr. Stone: 4D Science",
+        "Dr. Stone Special One-shot, Dr. Stone Epilogue"
+      ],
+      "author": "Inagaki, Riichiro",
+      "genres": [
+        "Adventure",
+        "Award Winning",
+        "Suspense"
+      ],
+      "date": "2017-03-06T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "When a mysterious light suddenly engulfs Earth, humanity is left petrified, frozen in stone. Thousands of years later, the world is teeming with vegetation, and forests have taken the places of cities that once stood proudly. One of the very first to emerge from their stone prison is Taiju Ooki, who finds that his good friend, a brilliant young scientist named Senkuu, has been preparing for his awakening. While Taiju wishes to save the girl he loves, Senkuu is determined to figure out the cause behind the strange phenomenon and restore the world to its former glory.\n\nBut when they free the infamously powerful Tsukasa Shishiou in order to gain an upper hand against the dangers in an unfamiliar world, they realize that their new comrade has other plans. Tsukasa sees their predicament as a chance to start over; free from the corruption and destruction wrought by technology, he will stop at nothing to achieve his goals. With both sides unable to see eye to eye, Senkuu and his devotion to science will clash with Tsukasa and his primal nature in what will truly be a battle of the ages.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/197883.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 119161,
+      "title": "Spy x Family",
+      "chapters": null,
+      "score": 8.54,
+      "title_original": "SPY×FAMILY",
+      "title_alternatives": [],
+      "author": "Endou, Tatsuya",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "date": "2019-03-25T00:00:00+00:00",
+      "status": "Publishing",
+      "synopsis": "For the agent known as \"Twilight,\" no order is too tall if it is for the sake of peace. Operating as Westalis' master spy, Twilight works tirelessly to prevent extremists from sparking a war with neighboring country Ostania. For his latest mission, he must investigate Ostanian politician Donovan Desmond by infiltrating his son's school: the prestigious Eden Academy. Thus, the agent faces the most difficult task of his career: get married, have a child, and play family.\n\nTwilight, or \"Loid Forger,\" quickly adopts the unassuming orphan Anya to play the role of a six-year-old daughter and prospective Eden Academy student. For a wife, he comes across Yor Briar, an absent-minded office worker who needs a pretend partner of her own to impress her friends. However, Loid is not the only one with a hidden nature. Yor moonlights as the lethal assassin \"Thorn Princess.\" For her, marrying Loid creates the perfect cover. Meanwhile, Anya is not the ordinary girl she appears to be; she is an esper, the product of secret experiments that allow her to read minds. Although she uncovers their true identities, Anya is thrilled that her new parents are cool secret agents! She would never tell them, of course. That would ruin the fun.\n\nUnder the guise of \"The Forgers,\" the spy, the assassin, and the esper must act as a family while carrying out their own agendas. Although these liars and misfits are only playing parts, they soon find that family is about far more than blood relations.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/219741.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 126146,
+      "title": "[Oshi no Ko]",
+      "chapters": 166,
+      "score": 8.48,
+      "title_original": "【推しの子】",
+      "title_alternatives": [
+        "\"Oshi no Ko\"",
+        "【Oshi no Ko】",
+        "My Star",
+        "Oshi no Ko: Interlude"
+      ],
+      "author": "Akasaka, Aka",
+      "genres": [
+        "Drama"
+      ],
+      "date": "2020-04-23T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Sixteen-year-old Ai Hoshino is a talented and beautiful idol who is adored by her fans. She is the personification of a pure, young maiden. But all that glitters is not gold.\n\nGorou Amemiya is a countryside gynecologist and a big fan of Ai. So when the pregnant idol shows up at his hospital, he is beyond bewildered. Gorou promises her a safe delivery. Little does he know, an encounter with a mysterious figure would result in his untimely death—or so he thought.\n\nOpening his eyes in the lap of his beloved idol, Gorou finds that he has been reborn as Aquamarine Hoshino—Ai's newborn son! With his world turned upside down, Gorou soon learns that the world of showbiz is paved with thorns, where talent does not always beget success. Will he manage to protect Ai's smile that he loves so much with the help of an eccentric and unexpected ally?\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/233991.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 135496,
+      "title": "Dandadan",
+      "chapters": null,
+      "score": 8.63,
+      "title_original": "ダンダダン",
+      "title_alternatives": [],
+      "author": "Tatsu, Yukinobu",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Supernatural"
+      ],
+      "date": "2021-04-06T00:00:00+00:00",
+      "status": "Publishing",
+      "synopsis": "After being aggressively rejected, Momo Ayase finds herself sulking when she stumbles across a boy being bullied. Saved by her rash kindness, the occult-obsessed boy attempts to speak to her about supernatural interests he believes they share. Rejecting his claims, Ayase proclaimed that she instead is a believer in ghosts, starting an argument between the two over which is real.\n\nIn a bet to determine who is correct, the two decide to separately visit locations associated with both the occult and the supernatural—Ayase visiting the former and the boy visiting the latter. When the two reach their respective places, it turns out that neither was wrong and that both the occult and ghosts do exist.\n\nThis marks the beginning of Ayase and the boy's adventure, as they attempt to fix the surreal, supernatural, and occult elements around them to return to a normal life.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/248746.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 127907,
+      "title": "Kaiju No. 8",
+      "chapters": null,
+      "score": 7.95,
+      "title_original": "怪獣8号",
+      "title_alternatives": [
+        "8Kaijuu",
+        "Monster #8"
+      ],
+      "author": "Matsumoto, Naoya",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "date": "2020-07-03T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Grotesque, Godzilla-like monsters called \"kaijuu\" have been appearing around Japan for many years. To combat these beasts, an elite military unit known as the Defense Corps risks their lives daily to protect civilians. Once a creature is killed, \"sweepers\"—working under the Professional Kaijuu Cleaner Corporation—are left to dispose of its remains.\n\nKafka Hibino, a 32-year-old man, is unsatisfied with his job as a sweeper. From a young age, he has aspired to join the Defense Corps and kill kaijuus for a living. After a few failed attempts, however, he gave up on his dreams and resigned himself to the mediocrity that provided a decent paycheck. Nevertheless, when an ambitious, 18-year-old recruit named Reno Ichikawa joins his cleaning team, Kafka is once again reminded of his desire to join the military.\n\nFollowing a chain of unfortunate events and an interaction with the junior sweeper, Kafka encounters a parasite-type kaijuu that forces its way in through his mouth—turning him into a humanoid monster. With his newfound powers, Kafka aims to give his lifelong dream a final try.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/252929.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 114745,
+      "title": "Blue Lock",
+      "chapters": null,
+      "score": 8.58,
+      "title_original": "ブルーロック",
+      "title_alternatives": [],
+      "author": "Kaneshiro, Muneyuki",
+      "genres": [
+        "Award Winning",
+        "Sports"
+      ],
+      "date": "2018-08-01T00:00:00+00:00",
+      "status": "Publishing",
+      "synopsis": "After reflecting on the current state of Japanese soccer, the Japanese Football Association decides to hire the enigmatic and eccentric coach Jinpachi Ego to achieve their dream of winning the World Cup. Believing that Japan has lacked an egoistic striker hungry for goals, Jinpachi initiates the Blue Lock—a prison-like facility where three hundred talented strikers from high schools all over Japan are isolated and pitted against each other. The sole survivor of Blue Lock will earn the right to become the national team's striker, and those who are defeated shall be banned from joining the team forever. \n\nSelected to join this risky project is Yoichi Isagi, a striker who failed to bring his high school soccer team to the national tournament. After choosing to pass to a teammate who missed instead of scoring on his own, he could not help but wonder if the results would have been different had he been more selfish. Using this golden opportunity given by the Blue Lock Project, Yoichi aims to clear his doubts and chase his ultimate desire—to become the greatest striker in the world and lead Japan to World Cup glory.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/5/213340.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 121496,
+      "title": "Solo Leveling",
+      "chapters": 201,
+      "score": 8.66,
+      "title_original": "나 혼자만 레벨업",
+      "title_alternatives": [
+        "Na Honjaman Level Up",
+        "I Level Up Alone"
+      ],
+      "author": "Chugong",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "date": "2018-03-04T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Ten years ago, \"the Gate\" appeared and connected the real world with the realm of magic and monsters. To combat these vile beasts, ordinary people received superhuman powers and became known as \"Hunters.\" Twenty-year-old Sung Jin-Woo is one such Hunter, but he is known as the \"World's Weakest,\" owing to his pathetic power compared to even a measly E-Rank. Still, he hunts monsters tirelessly in low-rank Gates to pay for his mother's medical bills. \n\nHowever, this miserable lifestyle changes when Jin-Woo—believing himself to be the only one left to die in a mission gone terribly wrong—awakens in a hospital three days later to find a mysterious screen floating in front of him. This \"Quest Log\" demands that Jin-Woo completes an unrealistic and intense training program, or face an appropriate penalty. Initially reluctant to comply because of the quest's rigor, Jin-Woo soon finds that it may just transform him into one of the world's most fearsome Hunters. \n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/222295.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 103237,
+      "title": "Wind Breaker",
+      "chapters": null,
+      "score": 8.12,
+      "title_original": "윈드 브레이커",
+      "title_alternatives": [],
+      "author": "Jo, Yongseok",
+      "genres": [
+        "Drama",
+        "Sports"
+      ],
+      "date": "2013-12-15T00:00:00+00:00",
+      "status": "Discontinued",
+      "synopsis": "Burdened with expectations since childhood, second-year high schooler Jo \"Jay\" Ja-Hyun feels obligated to aim for the top through his studies. Despite obtaining the title of student president at Taeyang High, he continues to study diligently, giving him little time to befriend others. However, possessing an exceptional talent for biking with a technique that astonishes other experienced bikers, there is more to him than meets the eye.\n\nOne afternoon, while Jay is skidding his bike at high speed, he catches the interest of his classmate, Yoon Minu. Amazed by his unparalleled biking skill, Minu is quick to recruit him to his biking crew, but Jay coldly rejects the offer. With a determination to show Jay the fun of riding with others, Minu proposes a simple deal—to race against a member of his team, promising to leave him alone if he wins.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/189563.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 131334,
+      "title": "Sakamoto Days",
+      "chapters": null,
+      "score": 8.51,
+      "title_original": "SAKAMOTO DAYS",
+      "title_alternatives": [],
+      "author": "Suzuki, Yuuto",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "date": "2020-11-21T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Tarou Sakamoto was considered the greatest hitman of all time. Feared by many, he stood at the top of the underground world until he met and fell in love with a woman. As a result, Sakamoto abandoned his life of crime and now works as a convenience store clerk.\n\nLeaving his shady past behind proves more difficult than Sakamoto initially imagined. Many of his former rivals and partners do not believe that he has truly left the business and show up in hopes of taking him out. Barred from killing, Sakamoto must find creative ways to subdue his enemies and prevent them from bringing harm to his family, his store, and the small town he resides in.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/242919.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 144180,
+      "title": "Gachiakuta",
+      "chapters": null,
+      "score": 8.35,
+      "title_original": "ガチアクタ",
+      "title_alternatives": [],
+      "author": "Urana, Kei",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "date": "2022-02-16T00:00:00+00:00",
+      "status": "Publishing",
+      "synopsis": "Living in the slums of a wealthy town, Rudo and his foster father Regto try to coexist with the rest of the town's residents, but Rudo despises the wastefulness of the upper class. Ignoring the warnings from those around him, Rudo regularly rummages through the town's garbage in search of anything useful or valuable to save from the \"Abyss\"—a massive hole where anything considered trash is dumped, including people. Rudo's biological father was one such person, having been thrown into the Abyss after he was accused of murder.\n\nOne day, after running into a mysterious figure on the way home, Rudo returns to find Regto's dying body on the floor. He is immediately found at the scene by the authorities and is charged with murder. No one believes his claims of innocence, and he is thrown into the Abyss. Instead of dying, however, he finds himself in a strange, foul-smelling place surrounded by monsters made out of trash.\n\nWhen Rudo is attacked by said monsters, he is saved by a man named Enjin, who reveals himself to be a \"Cleaner\"—someone who uses special weapons called Vital Instruments to combat these creatures. In order to get his revenge on the one who killed Regto, Rudo reluctantly becomes a Cleaner to fight his way back up and out of the Abyss.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/259583.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 162479,
+      "title": "Kagurabachi",
+      "chapters": null,
+      "score": 8.45,
+      "title_original": "カグラバチ",
+      "title_alternatives": [],
+      "author": "Hokazono, Takeru",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "date": "2023-09-18T00:00:00+00:00",
+      "status": "Publishing",
+      "synopsis": "Eighteen years ago, during the Seitei War, Kunishige Rokuhira was the most renowned man in Japan. As a master swordsmith, he forged six enchanted blades, each imbued with a special power that secured the nation's victory. After the war, Kunishige retired to the mountains with his son, Chihiro, who began diligently learning the craft. Nearing his 15th birthday, the level-headed Chihiro resolved to one day succeed his father. However, his plans were derailed when he witnessed a group of powerful sorcerers kill his father and steal the sacred blades.\n\nThree years after the incident, Chihiro lives on with hatred in his heart and an intense desire for revenge. Wielding the Enten, the seventh and final enchanted blade Kunishige created in secret, Chihiro cuts down evildoers associated with the Hishaku—the organization he believes to be responsible for his father's death. Chihiro has yet to unlock the Enten's full potential or perfect his swordsmanship, but he will stop at nothing to retrieve the stolen katanas, avenge his father, and honor the legacy he left behind.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/296327.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 7,
+      "title": "Hajime no Ippo",
+      "chapters": null,
+      "score": 8.76,
+      "title_original": "はじめの一歩",
+      "title_alternatives": [
+        "The Fighting!",
+        "Fighting Spirit",
+        "The Fighting! Ippo",
+        "Hajime no Ippo Gaiden: Naniwa Tiger"
+      ],
+      "author": "Morikawa, George",
+      "genres": [
+        "Award Winning",
+        "Sports"
+      ],
+      "date": "1989-09-27T00:00:00+00:00",
+      "status": "Publishing",
+      "synopsis": "Makunouchi Ippo is a 16-year-old high school student who helps his mother run the family business. His hefty workload impedes his social life, making him an easy target for bullies. One day, while being beaten up by a group of high school students, Ippo is saved by a boxer named Mamoru Takamura, and is brought to the Kamogawa Boxing Gym.\n\nThis afterschool bullying session turns his life around for the better, as Ippo discovers his latent talent for boxing and decides to practice the sport professionally. However, Mamoru doubts Ippo's determination and assigns him a task deemed impossible to complete; but the resolute Ippo trains tirelessly to fulfill his mission. Along the way, he finds out what it means to attain true strength while making new friends and fighting formidable foes.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/250313.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 145,
+      "title": "Beck",
+      "chapters": 103,
+      "score": 8.68,
+      "title_original": "BECK",
+      "title_alternatives": [],
+      "author": "Sakuishi, Harold",
+      "genres": [
+        "Award Winning",
+        "Drama",
+        "Romance"
+      ],
+      "date": "2000-02-17T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Yukio \"Koyuki\" Tanaka wasted away his middle school days listening to Japanese pop music and apathetically trudging through life—until a casual run-in with the enigmatic guitarist Ryuusuke \"Ray\" Minami. Through this encounter, Koyuki realizes what he has been missing all this time as Ray introduces him to western rock music and jumpstarts his desire to play guitar.\n\nAlthough various struggles plague his path to rock fame, Koyuki refuses to abandon the passion that gave his life purpose, balancing it together with school, work, and friends. Beck tells the story of the love and trial that accompanies pursuing a professional career in music as Koyuki and Ray work toward realizing the guitarist's dream of the ultimate band.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/253274.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 28,
+      "title": "Nana",
+      "chapters": null,
+      "score": 8.82,
+      "title_original": "NANA",
+      "title_alternatives": [],
+      "author": "Yazawa, Ai",
+      "genres": [
+        "Award Winning",
+        "Drama",
+        "Romance"
+      ],
+      "date": "2000-05-26T00:00:00+00:00",
+      "status": "On Hiatus",
+      "synopsis": "Nana Komatsu is a naive, unmotivated girl who spends her high school days chasing one crush after the other. Despite continually facing failure in her quest for love, her spirits have never dampened. At the age of 20, she finds herself on a train to Tokyo with hopes of reuniting with her current boyfriend.\n\nNana Osaki, on the other hand, is feisty and prideful. After joining a local band during her high school days, she falls in love with music and one of the band members. However, when faced with the choice between her relationship and her musical career, she chooses the latter and separates from her boyfriend. On her 20th birthday, she boards the same train to Tokyo, like her namesake, where she aims to become a top vocalist.\n\nThe two girls with the same name but very different aspirations find themselves sitting together on their journey to the city, and, as fate would have it, eventually share the same apartment. A deep and unique bond is then forged, where they will support each other in this saga of love, music, friendship, and heartbreak.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/262324.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 102,
+      "title": "Fruits Basket",
+      "chapters": 136,
+      "score": 8.62,
+      "title_original": "フルーツバスケット",
+      "title_alternatives": [
+        "FuruBa"
+      ],
+      "author": "Takaya, Natsuki",
+      "genres": [
+        "Award Winning",
+        "Drama",
+        "Romance",
+        "Supernatural"
+      ],
+      "date": "1998-07-18T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Tooru Honda is an orphan with nowhere to go but a tent in the woods, until the Souma family takes her in. However, the Souma family is no ordinary family, and they hide a grave secret: when they are hugged by someone of the opposite gender, they turn into animals from the Chinese zodiac!\n\nNow, Tooru must help Kyou and Yuki Souma hide their curse from their classmates, as well as her friends Arisa Uotani and Saki Hanajima. As she is drawn further into the mysterious world of the Soumas, she meets more of the family, forging friendships along the way.\n\nBut this curse has caused much suffering; it has broken many Soumas. Despite this, Tooru may just be able to heal their hearts and soothe their souls.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/269697.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 664,
+      "title": "Akira",
+      "chapters": 120,
+      "score": 8.72,
+      "title_original": "AKIRA",
+      "title_alternatives": [],
+      "author": "Otomo, Katsuhiro",
+      "genres": [
+        "Action",
+        "Award Winning",
+        "Sci-Fi"
+      ],
+      "date": "1982-12-06T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "1988: It is World War III. Tokyo is decimated by a mysterious black explosion, unmatched in magnitude.\n\n2019: Fast forward 31 years. Neo-Tokyo, hastily built on the ruins of old Tokyo, is a sprawling cityscape of neon extravaganza. It is a fusion of towering skyscrapers and cutting-edge technology that is permeated through and through with an explosive, hyper-violent cocktail of biker gangs, poverty, and revolutionaries. In this derelict metropolis live Tetsuo Shima and Shoutarou Kaneda, two bikers who are the best of friends and the fiercest of rivals, despite being affiliated with the same gang. Desperate to prove himself as Kaneda's equal, Tetsuo unwittingly pulls a stunt that culminates in the awakening of a cryptic existence that threatens to change both the face of Neo-Tokyo and the lives of those who call the city their home—the awakening of a government secret simply known as Akira. \n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/271629.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 401,
+      "title": "Kiseijuu (Parasyte)",
+      "chapters": 64,
+      "score": 8.59,
+      "title_original": "寄生獣",
+      "title_alternatives": [
+        "Parasite",
+        "Parasitic Beasts"
+      ],
+      "author": "Iwaaki, Hitoshi",
+      "genres": [
+        "Action",
+        "Award Winning",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "date": "1989-07-04T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "\"Parasites\" are tennis ball sized creatures, whose numbers and origins are unknown. They invade and take over the human mind in order to survive. Shinichi Izumi is a 16-year-old high school student who lives with his parents in a quiet neighborhood. One night, a Parasite invades Shinichi's body in an attempt to take control of it. However, it fails to complete the takeover process and ultimately ends up inhabiting only his right arm. \n\nThus, both Shinichi and the Parasite—who calls himself Migi—retain their individual minds. Now in a peculiar \"human and alien\" relationship, Migi proposes that they cooperate to survive. Shinichi has no choice but to agree, and he must now cling to his morality as he and Migi face off against other bloodthirsty Parasites.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/188928.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 481,
+      "title": "Planetes",
+      "chapters": 27,
+      "score": 8.49,
+      "title_original": "プラネテス ΠΛΑΝΗΤΕΣ",
+      "title_alternatives": [],
+      "author": "Yukimura, Makoto",
+      "genres": [
+        "Award Winning",
+        "Drama",
+        "Sci-Fi",
+        "Slice of Life"
+      ],
+      "date": "1999-01-14T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Haunted by a space flight accident that claimed the life of his beloved wife, Yuri finds himself six years later as part of a team of debris cleaners on a vessel called the Toy Box charged with clearing space junk from space flight paths. The team consists of Hachimaki, a hot shot debris-man with a sailor's affinity for the orbital ocean; Fee, a chain-smoking tomboy beauty with an abrasive edge; and Pops, a veteran orbital mechanic whose avuncular presence soothes the stress of the job.\n\n(Source: TokyoPop)",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/170572.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 21525,
+      "title": "Akatsuki no Yona",
+      "chapters": null,
+      "score": 8.83,
+      "title_original": "暁のヨナ",
+      "title_alternatives": [
+        "Yona: The Girl Standing in the Blush of Dawn"
+      ],
+      "author": "Kusanagi, Mizuho",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "date": "2009-08-05T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Once upon a time, the kingdom of Kouka was ruled by a red dragon in human form. By his side, four warriors imbued with dragon blood helped him lead the kingdom to prosperity. Time passed, and this tale became a legend to tell children.\n\nAs the sole princess of Kouka, Yona lives a life of lavish ease. In love with her cousin, Su-won, and protected by her bodyguard, Son Hak, she wants for nothing and remains sheltered from the harrowing reality outside the castle walls. Contrary to this peaceful illusion, Kouka is about to undergo a political upheaval. After her beloved Su-won stages a bloody coup and murders her father, Yona is forced to flee with only Hak by her side.\n\nThough surrounded by enemies on all sides, the banished princess still yearns to save her kingdom. Her solution comes from an exiled priest, who tells her that her only hope is to find the four legendary dragon warriors. Guided by this seemingly fictitious myth, Yona sets out to find these warriors, determined to restore her kingdom.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/269202.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 24294,
+      "title": "Ao Haru Ride",
+      "chapters": 53,
+      "score": 8.16,
+      "title_original": "アオハライド AO―HARU―RIDE",
+      "title_alternatives": [
+        "Blue Spring Ride",
+        "Aoharaido",
+        "Strobe Edge",
+        "Sono Omokage wo Shitteru"
+      ],
+      "author": "Sakisaka, Io",
+      "genres": [
+        "Romance"
+      ],
+      "date": "2011-01-13T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "While most girls desire popularity among boys, Futaba Yoshioka wants the exact opposite. After attracting many admirers back in middle school which resulted in her being shunned by her female classmates, she decided that high school will be her chance to revamp her image. Therefore, she starts acting unfeminine and indifferent to boys, allowing her to make some \"friends\" along the way. \n\nLittle does Futaba know, her life will take another drastic turn when her first love, Kou Mabuchi, returns after his sudden disappearance years ago in middle school. Despite his extended absence, the fond memories they shared together still linger in her mind, and she wishes to return to those days. But she realizes that the sweet, gentle boy of the past has completely vanished, and in his place stands someone cold and pessimistic. While he admits that her feelings for him back then were mutual, he warns that they can never go back to the past, as everything, including him, has changed. \n\nAo Haru Ride follows Futaba as she searches for true love and friendship, all while trying her best to stay true to herself. \n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/256907.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 2921,
+      "title": "Kaichou wa Maid-sama!",
+      "chapters": 94,
+      "score": 8.47,
+      "title_original": "会長はメイド様!",
+      "title_alternatives": [
+        "Class President Is a Maid!",
+        "Toumei na Sekai",
+        "Transparent World"
+      ],
+      "author": "Fujiwara, Hiro",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "date": "2005-12-24T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Seika High School was an all-boys school, but it has since turned co-ed. Misaki Ayuzawa is the first female student council president of the school, eventually earning the nickname of the \"Demon President\" due to her mastery of Aikido and imposed iron rule.\n\nHowever, Misaki harbors an embarrassing secret—she has to work at a maid café to support her family. If anybody from her school was to find out, her reputation would be utterly destroyed. And after Takumi Usui—the most popular boy at school—discovers her secret, that might just happen. Kaichou wa Maid-sama! follows their story as they spend more time together and eventually begin to understand each other's secrets.\n\n[Written by MAL Rewrite]\n\nIncluded one-shot:\nVolume 1: Toumei na Sekai (Transparent World)",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/267328.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 3378,
+      "title": "Kimi ni Todoke",
+      "chapters": 125,
+      "score": 8.39,
+      "title_original": "君に届け",
+      "title_alternatives": [
+        "Reaching You",
+        "Mayuge no Kakudo wa 45° de",
+        "45 Degree Eyebrows",
+        "45° Eyebrows"
+      ],
+      "author": "Shiina, Karuho",
+      "genres": [
+        "Award Winning",
+        "Romance",
+        "Slice of Life"
+      ],
+      "date": "2005-08-11T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Sawako Kuronuma is a 15-year-old student often mistaken for the horrific, vengeful spirit Sadako Yamamura from The Ring. The uncanny resemblance leads to Sawako being called \"Sadako\" instead. Due to her aloof and gloomy appearance, her peers have grown afraid, and they keep their distance from her. But despite such treatment, she harbors an innocent and diligent heart.\n\nGiven her honest desire to make friends, Sawako holds a profound admiration for Shouta Kazehaya, the most popular boy in her class. Through his refreshing personality and smooth interpersonal interactions, Kazehaya naturally draws in people. Wishing to be more like him, Sawako begins to spend more time with Kazehaya. While attempting to turn over a new leaf, Sawako finds herself encouraged to explore new things that she never dared before, with Kazehaya right beside her.\n\n[Written by MAL Rewrite]\n\nIncluded one-shot:\nVolume 22: Mayuge no Kakudo wa 45° de (45° Eyebrows)",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/168283.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 7375,
+      "title": "The Climber (Kokou no Hito)",
+      "chapters": 170,
+      "score": 8.93,
+      "title_original": "孤高の人",
+      "title_alternatives": [],
+      "author": "Sakamoto, Shinichi",
+      "genres": [
+        "Award Winning",
+        "Drama",
+        "Sports"
+      ],
+      "date": "2007-11-01T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Through pain and arduous effort, one can reach the top of the world. Standing where no man has ever set foot before, there is an exhilarating feeling of success. This is what Mori Buntarou trains, works, and lives for.\n\nHis climb to the top starts when he transfers to a new high school. Despite his lonesome and solitary nature, Mori's classmates persuade him to climb the school building. Without a harness or hesitation, he begins his scale to reach the top. Edging past the point of no return, he halts when he is faced with a final intimidating obstacle—a horizontal overhang. Adrenaline courses through him, and Mori jumps for the final hold at the summit.\n\nFrom there, he casts his eyes upon something that he normally would not have seen—another peak, another goal. With an awakened passion and newfound purpose in life, Mori explores the breathtaking sport of rock climbing.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/324690.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 8967,
+      "title": "Onani Master Kurosawa",
+      "chapters": 31,
+      "score": 8.57,
+      "title_original": "オナニーマスター黒沢",
+      "title_alternatives": [
+        "Masturbation Master Kurosawa"
+      ],
+      "author": "Yokota, Takuma",
+      "genres": [
+        "Drama"
+      ],
+      "date": "2007-09-01T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Fourteen-year-old Kakeru Kurosawa is an antisocial junior high school student who looks down on his classmates—but beneath his superiority complex is a hopeless young teenager who uses masturbation as a pastime. Using erotic thoughts of his female classmates as stimulus, he locks himself daily in a seldom-used girl's bathroom at school to do his dirty deed.\n\nOne day during class, Kurosawa witnesses the popular girls bullying the timid Aya Kitahara. Although not one to be riled over such matters, he decides to deliver retribution with his own hands. In a daring move, he steals the uniforms of the bullies and dispenses his \"white justice\" over them.\n\nAlthough satisfied with his exploits, Kurosawa's troubles are only just beginning. While going about his daily routine, he is suddenly confronted by Kitahara, who identifies him as the culprit behind the uniform incident, and blackmails him into terrorizing the other girls in the class the same way he dealt with her bullies. Left with little choice, Kurosawa agrees, and thus begins a coming-of-age story that deals with consequences, bullying, and people's ability to change.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/212092.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 418,
+      "title": "Mushishi",
+      "chapters": 50,
+      "score": 8.79,
+      "title_original": "蟲師",
+      "title_alternatives": [
+        "Mushi-shi"
+      ],
+      "author": "Urushibara, Yuki",
+      "genres": [
+        "Award Winning",
+        "Fantasy",
+        "Mystery",
+        "Supernatural"
+      ],
+      "date": "1999-10-08T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Mushi: the most basic forms of life in the world. They exist without any goals or purposes aside from simply \"being.\" They are beyond the shackles of the words good and evil. Mushi can exist in countless forms and are capable of mimicking things from the natural world such as plants, diseases, and even phenomena like rainbows.\n\nThis is, however, just a vague definition of these entities that inhabit the vibrant world, as to even call them a form of life would be an oversimplification. Detailed information on mushi is scarce because the majority of humans are unaware of their existence. So what are mushi and why do they exist? This is the question that a Mushishi, Ginko, ponders constantly. Mushishi are those who research mushi in hopes of understanding their place in the world's hierarchy of life.\n\nGinko relentlessly chases rumors of occurrences that could be tied to mushi, all for the sake of finding an answer. It could, after all, lead to the meaning of life itself.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/159514.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 4,
+      "title": "Yokohama Kaidashi Kikou",
+      "chapters": 142,
+      "score": 8.74,
+      "title_original": "ヨコハマ買い出し紀行",
+      "title_alternatives": [
+        "Yokohama Shopping Log",
+        "Yokohama Shopping Trip",
+        "Touge",
+        "Yokohama Bean-Shopping Trip"
+      ],
+      "author": "Ashinano, Hitoshi",
+      "genres": [
+        "Award Winning",
+        "Sci-Fi",
+        "Slice of Life"
+      ],
+      "date": "1994-04-25T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "In a post-apocalyptic world where an environmental disaster led to the eruption of Mt. Fuji and the inundation of Yokohama, the age of humans is in its twilight. Alpha Hatsuseno is an android and the namesake of a small cafe outside Yokohama. As her owner is away on a trip indefinitely, she has been left responsible for running the cafe. Although she rarely gets any customers, Alpha remains outgoing and cheerful.\n\nWhile Alpha awaits her owner's homecoming, she explores the vicinity with her scooter and camera. Throughout her journeys, she meets new people and other androids, making memories along the way.\n\nYokohama Kaidashi Kikou is a beautiful, laid-back story centered around Alpha's daily activities, emphasizing the passing of time in everyday life.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/171813.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 583,
+      "title": "Claymore",
+      "chapters": 159,
+      "score": 8.38,
+      "title_original": "CLAYMORE",
+      "title_alternatives": [],
+      "author": "Yagi, Norihiro",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Horror"
+      ],
+      "date": "2001-06-06T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "It is the Middle Ages, and the remnants of mankind are plagued by paranoia and death. Spoken in fearful whispers, the word \"Yoma\" cuts a clear image into the minds of all: monstrous beings with an insatiable hunger for human flesh. But fear of their gruesome appetite is dwarfed by that of their ability to shapeshift and steal the memories of their last meal. Forever vulnerable to attack, humans live in unease, even among family.\n\nThere are few means to kill a Yoma. The Organization, informally known as \"Claymore,\" is humanity's only line of defense, dispatching half-human, half-Yoma female warriors to purify villages of Yoma. A lonely and dangerous existence, death for these warriors comes with each new assignment. What time is found between trying battles and long, arduous travels is spent in ever-intensifying struggle to resist their Yoma blood and maintain their humanity. Villagers, knowing of this, pay for their security reluctantly and have only loathsome regard for their protectors.\n\nClaymore follows the stoic and low-ranking member Clare in her daunting trek as she searches for personal vengeance. Along the way, she encounters many unexpected things about the world, from the camaraderie and hope held fast by her sisters-in-arms to the sinister truth behind the Claymore Organization.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/255378.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 14893,
+      "title": "Monogatari Series: First Season",
+      "chapters": null,
+      "score": 8.85,
+      "title_original": "〈物語〉シリーズ ファーストシーズン",
+      "title_alternatives": [
+        "Bakemonogatari",
+        "Monster Tale",
+        "Kizumonogatari",
+        "Wound Tale",
+        "Nisemonogatari",
+        "Fake Tale",
+        "Nekomonogatari: Kuro",
+        "Nekomonogatari: Black"
+      ],
+      "author": "NISIO, ISIN",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Mystery",
+        "Romance",
+        "Supernatural"
+      ],
+      "date": "2006-11-01T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "This is a story, a \"ghostory\" of sorts, about scars that bond, monsters that haunt, and fakes that deceive.\n\nThe story of Koyomi Araragi begins through a fateful encounter with the all-powerful, blonde-haired, \"hot-blooded, iron-blooded, and cold-blooded\" vampire, later introduced as Shinobu Oshino. Their tragic rendezvous results in the end of Araragi's life as a human and his subsequent rebirth as a vampire—a monster. However, this encounter is only the start of his meddlings with the supernatural. Koyomi's noble personality ultimately sees him getting further involved in the lives of others with supernatural afflictions. This is his desperate attempt at returning to a normal human life, in a paranormal world filled with nothing but tragedy, suffering, and inhumanity.\n\n[Written by MAL Rewrite]\n\nThis entry includes the first season of the Monogatari Series.",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/279887.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 44,
+      "title": "Gintama",
+      "chapters": 709,
+      "score": 8.65,
+      "title_original": "銀魂",
+      "title_alternatives": [
+        "Dandelion",
+        "Shiro Kuro",
+        "Black and White",
+        "Shirokuro",
+        "13",
+        "Thirteen",
+        "Bankara-san ga Tooru",
+        "Here Comes Mr. Uncivilised",
+        "Silver Soul"
+      ],
+      "author": "Sorachi, Hideaki",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "date": "2003-12-08T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "During the Edo period, Japan is suddenly invaded by alien creatures known as the Amanto. Despite the samurai's attempts to combat the extraterrestrial menace, the Shogun soon realizes that their efforts are futile and decides to surrender. This marks the beginning of an uneasy agreement between the Shogunate and Amanto, one that results in a countrywide sword ban and the disappearance of the samurai spirit.\n\nHowever, there exists one eccentric individual who wields a wooden sword and refuses to let his samurai status die. Now that his kind is no longer needed, Gintoki Sakata performs various odd jobs around town in order to make ends meet. Joined by his self-proclaimed disciple Shinpachi Shimura, the fearsome alien Kagura, and a giant dog named Sadaharu, they run the business known as Yorozuya, often getting caught up in all sorts of crazy and hilarious shenanigans.\n\n[Written by MAL Rewrite]\n\nIncluded one-shots:\nVolume 1: Dandelion\nVolume 2: Shirokuro (Black and White)\nVolume 24: 13\nVolume 38: Bankara-san ga Tooru",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/267795.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 22,
+      "title": "Rurouni Kenshin: Meiji Kenkaku Romantan",
+      "chapters": 259,
+      "score": 8.31,
+      "title_original": "るろうに剣心 -明治剣客浪漫譚-",
+      "title_alternatives": [
+        "Samurai X",
+        "Sengoku no Mikazuki",
+        "Crescent Moon in the Warring States",
+        "Crescent Moon Over a Country At War",
+        "Meteor Strike"
+      ],
+      "author": "Watsuki, Nobuhiro",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "date": "1994-04-12T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Ten years have passed since the end of Bakumatsu, an era of war that saw the uprising of citizens against the Tokugawa shogunate. The revolutionaries wanted to create a time of peace, and a thriving country free from oppression. The new age of Meiji has come, but peace has not yet been achieved. Swords are banned but people are still murdered in the streets. Orphans of war veterans are left with nowhere to go, while the government seems content to just line their pockets with money.\n\nOne wandering samurai, Kenshin Himura, still works to make sure the values he fought for are worth the lives spent to bring about the new era. Once known as Hitokiri Battousai, he was feared as the most ruthless killer of all the revolutionaries. Now haunted by guilt, Kenshin has sworn never to kill again in atonement for the lives he took, and he may never know peace until killing is a thing of the past.\n\nNow in the 11th year of Meiji, Kenshin stumbles upon Kaoru Kamiya, owner and head instructor of a small dojo being threatened to close its doors. The police force is powerless to stop the string of murders done in the name of her dojo by a man claiming to be the famous Battousai. Kenshin's wanderings pause for now as he joins Kaoru to clear both their names. But how long can he stay before his past catches up to him?\n\n[Written by MAL Rewrite]\n\nIncluded one-shot:\nVolume 28: Meteor Strike",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/127583.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 53,
+      "title": "Yu Yu Hakusho",
+      "chapters": 175,
+      "score": 8.36,
+      "title_original": "幽☆遊☆白書",
+      "title_alternatives": [
+        "Yuu Yuu Hakusho",
+        "YuYu Hakusho",
+        "Two Shots"
+      ],
+      "author": "Togashi, Yoshihiro",
+      "genres": [
+        "Action",
+        "Award Winning",
+        "Comedy",
+        "Drama",
+        "Supernatural"
+      ],
+      "date": "1990-11-20T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Fourteen-year-old thug Yuusuke Urameshi spends his days skipping school and causing trouble for the adults in his life. Yuusuke regularly engages in street brawls against rival Kazuma Kuwabara and ridicules his childhood friend Keiko Yukimura. Filled with self-loathing and the burden of an alcoholic mother, Yuusuke sacrifices it all in a split-second decision—he tackles a small child out of the way of an oncoming car, losing his life in the process.\n\nSpirit guide Botan intervenes, allowing Yuusuke to see how the people in his life react to his death; he is moved by the emotional ruin his loss causes his mother, Keiko, and even Kuwabara. Additionally, due to his death's heroic nature, he receives an opportunity to return to life from the Spirit World ruler's son, Koenma.\n\nKoenma hires Yuusuke as a \"Spirit Detective\" and tasks him with solving a series of increasingly challenging paranormal mysteries. Battling and befriending demons such as the beautiful Kurama and hostile Hiei, Yuusuke further develops and utilizes his skills as a fighter. But as dark forces move in the Underworld, Yuusuke struggles alongside his companions to defend everything he took for granted.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/250027.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 676,
+      "title": "Inuyasha",
+      "chapters": 558,
+      "score": 8.04,
+      "title_original": "犬夜叉",
+      "title_alternatives": [
+        "Inu-Yasha",
+        "Inu Yasha"
+      ],
+      "author": "Takahashi, Rumiko",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Award Winning",
+        "Fantasy",
+        "Romance"
+      ],
+      "date": "1996-11-13T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Kagome Higurashi's ordinary life comes to an abrupt halt when a demon drags her deep into a well, transporting her five hundred years into the past. In this era, Kagome quickly learns two things: demons walk amongst humans and she has unknowingly brought a dangerous object from her world—a marble-sized sphere known as the Shikon Jewel. This unusual orb brings tremendous power to any demon who has it in their possession, and Kagome is an easy target for anyone determined enough to steal it.\n\nWhile in a fight with a demon, a hasty attempt to fend it off causes Kagome to accidentally shatter the jewel, sending countless pieces of it all over feudal Japan. She soon learns the grave consequences of her actions when she must work with the half-demon Inuyasha to collect all the pieces of the jewel before they fall into the wrong hands.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/262295.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 598,
+      "title": "Fairy Tail",
+      "chapters": 545,
+      "score": 7.57,
+      "title_original": "FAIRY TAIL",
+      "title_alternatives": [],
+      "author": "Mashima, Hiro",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Award Winning",
+        "Fantasy"
+      ],
+      "date": "2006-08-02T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "In the mystical realm of Earth Land, magic exists at the core of everyday life for its inhabitants, from transportation to utilities and everything in between. However, even with all its benefits, magic can also be used for great evil; therefore, to prevent dark forces from upsetting the natural order of things, there exists a system of magical guilds in the Kingdom of Fiore. Under the command of their respective guild masters, these guilds are made up of witches and wizards who take on various job requests to earn fame and fortune. One particular guild stands high above the rest in both strength and spirit, and its name is Fairy Tail.\n\nIn his quest to find his dragon foster father—Igneel—Natsu Dragneel, a fiery and reckless mage, and his partner Happy run into a young celestial mage by the name of Lucy Heartfilia, who reveals that it is her dream to become a full-fledged wizard and join the Fairy Tail guild. After rescuing her from an abduction attempt, Natsu offers her a home in Fairy Tail. Now a member of the guild, Lucy teams up with Natsu and befriends fellow wizards Gray Fullbuster and Erza \"Titania\" Scarlet. Together, this motley crew set out on their many adventures, gaining many faithful allies and deadly foes along the way.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/198604.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 564,
+      "title": "Gantz",
+      "chapters": 383,
+      "score": 8.14,
+      "title_original": "GANTZ",
+      "title_alternatives": [
+        "Gantz/Osaka"
+      ],
+      "author": "Oku, Hiroya",
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror",
+        "Sci-Fi",
+        "Supernatural"
+      ],
+      "date": "2000-07-13T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Lonely high school student Kei Kurono isolates himself out of a growing cynicism toward his fellow man and the cruelty they are capable of enacting. One day, while waiting to take the subway to school, Kei's classmate Masaru Katou leaps onto the tracks in an effort to save a drunk man. Driven by an uncharacteristic desire to rescue someone else, Kei follows Katou down into danger. While successful in saving him, the two boys are killed by the train.\n\nKei wakes up beside Katou in an apartment full of strangers and furnished by a giant black orb with a glass-like outer surface. After finding out that everyone in the room has recently died, words appear on the black ball tasking them with killing a strange creature. The ball equips Kei and the others with power suits and mysterious guns before sending them off to collect this bizarre bounty.\n\nAlthough Kei discovers the mission to be far more deadly than originally suspected, he manages to survive. He is teleported back to the apartment where he and the other survivors are rewarded point values according to their actions in battle by the black sphere, which a fellow survivor says is called \"Gantz.\" Despite his death earlier that day, Kei is granted the ability to return to his daily life with one condition: he can be uprooted from his day at any time and summoned back to the apartment, where Gantz will task him and other recently deceased with the assassination of another target. \n\nWhile Katou dreads the inevitable return to Gantz, Kei finds himself living for the sole purpose of carrying out these missions. Thriving in the heat of battle and learning to care about himself and his comrades, Kei faces escalating monstrous threats that begin to bleed out into his normal life outside of Gantz.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/278020.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 9711,
+      "title": "Bakuman.",
+      "chapters": 176,
+      "score": 8.53,
+      "title_original": "BAKUMAN。 バクマン。",
+      "title_alternatives": [],
+      "author": "Obata, Takeshi",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "date": "2008-08-11T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Despite being a talented artist, middle school student Moritaka Mashiro is unsure about his future, accepting that he will simply lead a normal life. After seeing one of Mashiro's drawings in class, Akito Takagi—an aspiring writer—insists that they write a manga together. But Mashiro is hesitant—his uncle, a mangaka, had died from overworking just a few years prior. However, when Mashiro hears that his crush, Miho Azuki, aims to be a voice actress, he becomes determined to create a manga that can be adapted into an anime for her to star in. Reciprocating Mashiro's feelings, she agrees to get married once they have both achieved their dreams.\n\nBakuman. chronicles Mashiro and Takagi's successes and struggles in their attempts to be serialized in Weekly Shounen Jump and become famous mangakas. Will their gamble pay off, or will they join the countless number of failures?\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/208974.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 24692,
+      "title": "Noragami",
+      "chapters": 109,
+      "score": 8.33,
+      "title_original": "ノラガミ",
+      "title_alternatives": [
+        "Stray Gods"
+      ],
+      "author": "Adachitoka",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "date": "2010-12-06T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "As a relatively unknown minor deity without any worshippers, Delivery God Yato takes on odd jobs for only five yen, with the goal of amassing a fortune large enough to buy himself a shrine. But in addition to obscurity, he has another problem: his Shinki, or weapon partner, has decided to resign, tired of being with a homeless god. Left with no weapon, Yato takes on more jobs, hoping to find a new partner soon.\n\nWhile out putting up fliers for a missing cat, Yato sees said cat and chases after him, right into the path of an oncoming vehicle. Hiyori Iki, a nearby girl, rushes to push Yato out of the way and ends up hurting herself. After waking up in the hospital, she discovers the incident has knocked her soul loose from her body. Realizing his actions caused this, Yato promises to help return Hiyori to normal—for five yen of course. But in order to return her to normal, he requires a new Shinki, which he finds in the rebellious spirit Yukine.\n\nNoragami tells the story of a girl walking the line between two worlds and a stray deity's quest for a place to call his own.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/161911.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 78523,
+      "title": "ReLIFE",
+      "chapters": 238,
+      "score": 8.61,
+      "title_original": "ReLIFE",
+      "title_alternatives": [],
+      "author": "Yayoi, Sou",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "date": "2013-10-12T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "When the responsibilities of being an adult and the ugly side of corporate bullying betrays one's childhood dreams, many would wish to return to their innocent childhood to relive their life and make the right decisions. Dumbfounded by the offer presented to him, 27-year-old Arata Kaizaki hopes to turn his life around through a once-in-a-lifetime opportunity.\n\nReturning home from his part-time job, Arata is persuaded by Ryou Yoake, an employee of ReLife Research Institute, into participating in an experiment which will help him overcome his difficulties and re-enter corporate life. As part of the ReLife experiment, Arata's physique is reverted to that of a 17-year-old, and all he must do is relive his high school life for one year. Waiting for him at the end of the experiment is a job offer that he has been struggling to get ever since he left his first company.\n\nWith few other options, he decides to go along with this plan. However, with adult-like tendencies and many years since his last formal education, Arata steps into an unexpectedly challenging territory—a normal day of high school.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/171573.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 56805,
+      "title": "Koe no Katachi",
+      "chapters": 64,
+      "score": 8.86,
+      "title_original": "聲の形",
+      "title_alternatives": [
+        "The Shape of Voice"
+      ],
+      "author": "Ooima, Yoshitoki",
+      "genres": [
+        "Award Winning",
+        "Drama"
+      ],
+      "date": "2013-08-07T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Shouya Ishida, a mischievous elementary school student, finds himself troubled by deaf transfer student Shouko Nishimiya. Despite her genuine attempts to befriend her new classmates, Shouko only proves herself to be an annoyance for Shouya and his friends, provoking them to ridicule her at any possible chance. Soon enough, their taunts turn into constant assault—yet the teachers heartlessly remain apathetic to the situation.\n\nShouya's misdeeds are finally stopped when Shouko transfers to another school. Denying their involvement, the entire class puts the blame on Shouya. As the new victim of bullying, Shouya gradually becomes meek and reclusive, being treated with contempt and disregard for years to come.\n\nNow a high school student, Shouya meets Shouko again for the first time in five years. Still tormented by his past actions, Shouya is determined to make amends for his mistakes and confront his trauma—even if he must face arduous obstacles along the way.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/120529.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 100448,
+      "title": "Jumyou wo Kaitotte Moratta. Ichinen ni Tsuki, Ichimanen de.",
+      "chapters": 18,
+      "score": 8.78,
+      "title_original": "寿命を買い取ってもらった。一年につき、一万円で。",
+      "title_alternatives": [
+        "Mikkakan no Koufuku",
+        "I Sold My Life for Ten Thousand Yen per Year."
+      ],
+      "author": "Taguchi, Shouichi",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Supernatural"
+      ],
+      "date": "2016-08-10T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Helpless and struggling for cash, 20-year-old Kusunoki sells the last of his possessions to buy food. Noticing his poverty, an old shop owner directs him to a store that supposedly purchases lifespan, time, and health. While not completely believing the man's words, Kusunoki nevertheless finds himself at the address out of desperation and curiosity.\n\nKusunoki is crushed when he finds out the true monetary value of his lifespan—totaling a meager three hundred thousand yen. Deciding to sell the next 30 years of his life for ten thousand yen per year, Kusunoki is left with only three months to live. After heading home with the money, he is greeted by an unexpected visitor: the same store clerk he sold his lifespan to. She introduces herself as Miyagi, the one tasked with the job of observing him until the last three days of his life.\n\nJumyou wo Kaitotte Moratta. Ichinen ni Tsuki, Ichimanen de. follows the remaining three months of Kusunoki's life as he confronts lingering regrets from the past and discovers what truly gives life value.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/5/260043.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 85781,
+      "title": "Dungeon Meshi",
+      "chapters": 97,
+      "score": 8.89,
+      "title_original": "ダンジョン飯",
+      "title_alternatives": [
+        "Dungeon Food"
+      ],
+      "author": "Kui, Ryouko",
+      "genres": [
+        "Adventure",
+        "Award Winning",
+        "Comedy",
+        "Fantasy",
+        "Gourmet"
+      ],
+      "date": "2014-02-15T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "After the Golden Kingdom is sunk underground by an insane magician, its king emerges, promising all of his treasure to any who defeat the magician, before crumbling to dust. Guilds are spurred on by this promise, traversing the labyrinthine dungeon in search of the magician. Laios Touden, the leader of one such guild, encounters a dragon that wipes out his party and devours his sister, Falin. Despite having lost the entirety of their supplies and belongings, Laios along with Marcille Donato, an elven healer, and Chilchuck Tims, a halfling thief, immediately reenter the dungeon, determined to save Falin.\n\nTime being of the essence, Laios suggests the taboo of eating the monsters of the dungeon as a means of gathering supplies. Upon the preparation of their first meal in the dungeon, they are stopped by an on-looking dwarf named Senshi. An enthusiast of monster cooking, he helps them prepare their monster ingredients for safe consumption. After learning of Laios' circumstances, Senshi expresses his desire to cook a dragon and joins their guild, thus beginning their food-filled foray into the dungeon together.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/148949.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 91941,
+      "title": "Made in Abyss",
+      "chapters": null,
+      "score": 8.77,
+      "title_original": "メイドインアビス",
+      "title_alternatives": [],
+      "author": "Tsukushi, Akihito",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "date": "2012-10-20T00:00:00+00:00",
+      "status": "Publishing",
+      "synopsis": "The Abyss, a hole of unprecedented depth—one young girl and a robot brave its dangers to find the truth.\n\nThe town of Orth is a special one, as it is built around the edges of the massive Abyss, a wonder which has never been fully explored. Those who venture too far down never return, but those brave enough to traverse its territories are known as \"Cave Raiders\" and are heralded as legends. Within this town lives a young girl called Riko, the child of one of the most famous Cave Raiders of all time who disappeared on an expedition many years ago.\n\nOne day, Riko's life changes when she meets a strange robot called Reg, who seems to appear from within the Abyss. Believing this to be a sign from her mother stuck at the bottom of the Abyss, Riko descends into its depths with Reg, ready to confront all the dangers within it.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/161645.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 100035,
+      "title": "Tongari Boushi no Atelier",
+      "chapters": null,
+      "score": 8.76,
+      "title_original": "とんがり帽子のアトリエ",
+      "title_alternatives": [
+        "Atelier of Witch Hat"
+      ],
+      "author": "Shirahama, Kamome",
+      "genres": [
+        "Fantasy"
+      ],
+      "date": "2016-07-22T00:00:00+00:00",
+      "status": "Publishing",
+      "synopsis": "Coco, a humble dressmaker's daughter, has always been fascinated by magic and the witches who cast it, despite the strict precautions they take to hide their methods from the public. However, when Coco takes advantage of a golden chance to spy on the skilled witch Qifrey, she realizes that her favorite picture book was a disguised magic book all along! In her excitement, she immediately starts testing out the various spells.\n\nWhen a spell causes a disaster in her home, Qifrey rescues her just in time and decides to train her, realizing that she is the first lead he has found that could help him track down the Brimmed Caps—a dangerous group of heretics who experiment with forbidden body-altering magic and spread magical artifacts among the commoners. But before Coco and Qifrey can confront the Brimmed Caps, she is going to have to improve her magical skills and learn to get along with Qifrey's other apprentices.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/190005.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 103701,
+      "title": "Beastars",
+      "chapters": 196,
+      "score": 8.32,
+      "title_original": "BEASTARS",
+      "title_alternatives": [],
+      "author": "Itagaki, Paru",
+      "genres": [
+        "Award Winning",
+        "Drama"
+      ],
+      "date": "2016-09-08T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "In a world populated by anthropomorphic animals, there exists a bias: carnivores are just mindless predators in the eyes of many herbivores. However, when an alpaca named Tem is murdered within the walls of Cherryton High School, the fear toward carnivores skyrockets to an all-time high. \n\nLegoshi, a student at this school, is a gray wolf who is quite awkward despite his fearsome appearance. When turmoil affects his school life, he is forced to confront the divide between herbivores and carnivores, as well as his own place in this society. This is further complicated by his supposedly romantic feelings toward a herbivore, which might not be what they seem.\n\nBeastars details Legoshi's struggles against his inner demons while living in a society that is unforgiving toward his kind.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/189832.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 85968,
+      "title": "Golden Kamuy",
+      "chapters": 314,
+      "score": 8.81,
+      "title_original": "ゴールデンカムイ",
+      "title_alternatives": [],
+      "author": "Noda, Satoru",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Award Winning"
+      ],
+      "date": "2014-08-21T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Saichi Sugimoto is feared as the \"Immortal Sugimoto\" for his savagery on the battlefield during the Russo-Japanese war, but he is by no means a war hero. Sugimoto has been left to fend for himself after his release from the army for nearly killing a superior officer. Braving the rough terrain of Hokkaido, Sugimoto is now searching for gold in order to keep a promise to his lost brother-in-arms. His efforts have been fruitless for a long time until a mysterious traveler tells him of an urban legend that would rid him of all his troubles.\n\nAccording to the legend, a criminal stole the gold of the Ainu, the indigenous people of Hokkaido, and hid it away in a location that can only be found when a map—made not from pieces of parchment, but the tattooed skins of escaped convicts—is brought together.\n\nUpon meeting with a young Ainu girl, Asirpa, Sugimoto sets off in search of the tattooed prisoners, but many dangers await as soldiers and mercenaries seek the gold as well. Aided by Asirpa's knowledge of the lands, the two of them depart to find the stolen Ainu gold in a journey of revenge, murder, and greed.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/149257.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 107931,
+      "title": "Blue Period",
+      "chapters": null,
+      "score": 8.48,
+      "title_original": "ブルーピリオド",
+      "title_alternatives": [],
+      "author": "Yamaguchi, Tsubasa",
+      "genres": [
+        "Award Winning",
+        "Drama"
+      ],
+      "date": "2017-06-24T00:00:00+00:00",
+      "status": "Publishing",
+      "synopsis": "Second-year high school student Yatora Yaguchi is bored with his normal life. He studies well and plays around with his friends, but in truth, he does not enjoy either of those activities. Bound by norms, he secretly envies those who do things differently.\n\nThat is until he discovers the joy of drawing. When he sees a painting made by a member of the Art Club, Yatora becomes fascinated with the colors used in it. Later, in an art exercise, he tries to convey his language without words but instead through painting. After that experience, Yatora finds himself so invested in art that he decides that it is what he wants to do for a living. But there stand multiple obstacles in his way: his parents who are hesitant over his unique choices, his more experienced peers, and the study of a subject much deeper than he initially expected.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/204827.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 743,
+      "title": "21st Century Boys",
+      "chapters": 16,
+      "score": 8.2,
+      "title_original": "21世紀少年",
+      "title_alternatives": [
+        "21stCB",
+        "21 Seiki Shounen"
+      ],
+      "author": "Urasawa, Naoki",
+      "genres": [
+        "Award Winning",
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "date": "2006-12-25T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "As the conflict between Kenji Endo, his childhood friends, and cult leader \"Friend\" comes to an end, two mysteries remain—Friend's true identity and whether the threat of an \"anti-photon bomb\" before his death was legitimate. Hoping to find an answer, Kenji, alongside the United Nations, decides to use a virtual reality program created from Friend's childhood memories in this conclusion to a long journey that will span decades.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/263856.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 99007,
+      "title": "Komi-san wa, Comyushou desu.",
+      "chapters": null,
+      "score": 7.98,
+      "title_original": "古見さんは、コミュ症です。",
+      "title_alternatives": [
+        "Komi-san wa, Communication Shougai desu."
+      ],
+      "author": "Oda, Tomohito",
+      "genres": [
+        "Award Winning",
+        "Comedy"
+      ],
+      "date": "2016-05-18T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "It's Shouko Komi's first day at the prestigious Itan Private High School, and she has already risen to the status of the school's Madonna. With long black hair and a tall, graceful appearance, she captures the attention of anyone who comes across her. There's just one problem though—despite her popularity, Shouko is terrible at communicating with others.\n\nHitohito Tadano is your average high school boy. With his life motto of \"read the situation and make sure to stay away from trouble,\" he quickly finds that sitting next to Shouko has made him the enemy of everyone in his class! One day, knocked out by accident, Hitohito later wakes up to the sound of Shouko's \"meow.\" He lies that he heard nothing, causing Shouko to run away. But before she can escape, Hitohito surmises that Shouko is not able to talk to others easily—in fact, she has never been able to make a single friend. Hitohito resolves to help Shouko with her goal of making one hundred friends so that she can overcome her communication disorder.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/188962.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 110737,
+      "title": "Ijiranaide, Nagatoro-san",
+      "chapters": 154,
+      "score": 7.76,
+      "title_original": "イジらないで、長瀞さん",
+      "title_alternatives": [
+        "Please don't bully me, Nagatoro"
+      ],
+      "author": "774",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "date": "2017-11-07T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "High schooler Hayase Nagatoro loves to spend her free time doing one thing, and that is to bully her Senpai! After Nagatoro and her friends stumble upon the aspiring artist's drawings, they find enjoyment in mercilessly bullying the timid Senpai. Nagatoro resolves to continue her cruel game and visits him daily so that she can force Senpai into doing whatever interests her at the time, especially if it makes him uncomfortable.\n\nSlightly aroused by and somewhat fearful of Nagatoro, Senpai is constantly roped into her antics as his interests, hobbies, appearance, and even personality are used against him as she entertains herself at his expense. As time goes on, Senpai realizes that he doesn't dislike Nagatoro's presence, and the two of them develop an uneasy friendship as one patiently puts up with the antics of the other.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/268387.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 112268,
+      "title": "Sono Bisque Doll wa Koi wo Suru",
+      "chapters": null,
+      "score": 8.25,
+      "title_original": "その着せ替え人形〈ビスク・ドール〉は恋をする",
+      "title_alternatives": [
+        "Sono Kisekae Ningyou wa Koi wo Suru",
+        "KiseKoi"
+      ],
+      "author": "Fukuda, Shinichi",
+      "genres": [
+        "Romance"
+      ],
+      "date": "2018-01-19T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Engrossed in the family business of traditional doll making, Wakana Gojou is a reserved high school freshman without friends. Harboring painful memories of a childhood friend's disdain toward his interest, Gojou cannot relate to his classmates and their pastimes, eventually isolating himself.\n\nGojou has yet to perfect his crafting of dolls' faces, but is exceptionally skilled at making their clothes. His finesse with the sewing machine is soon discovered by his beautiful classmate Marin Kitagawa, whose boldness and honesty Gojou both admires and envies. Instantly, she shares with Gojou her own hobby: she likes to cosplay as characters from erotic video games.\n\nHowever, Kitagawa cannot sew her own costumes, leading her to seek Gojou's expertise. Now, as he is dragged along to the charming girl's endless cosplay-related affairs, Kitagawa becomes his first friend who fully accepts him. Thus, although polar opposites, their relationship slowly blossoms through their aptitude in helping each other in the intricate world of cosplay.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/215054.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 42451,
+      "title": "Horimiya",
+      "chapters": 142,
+      "score": 8.44,
+      "title_original": "ホリミヤ",
+      "title_alternatives": [],
+      "author": "Hagiwara, Daisuke",
+      "genres": [
+        "Romance"
+      ],
+      "date": "2011-10-18T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Although admired at school for her amiability and academic prowess, high school student Kyouko Hori has been hiding another side of her. With her parents often away from home due to work, Hori has to look after her younger brother and do the housework, leaving no chance to socialize away from school.\n\nMeanwhile, Izumi Miyamura is seen as a brooding, glasses-wearing otaku. However, in reality, he is a gentle person inept at studying. Furthermore, he has nine piercings hidden behind his long hair and a tattoo along his back and left shoulder.\n\nBy sheer chance, Hori and Miyamura cross paths outside of school—neither looking as the other expects. These seemingly polar opposites become friends, sharing with each other a side they have never shown to anyone else.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/245008.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 89087,
+      "title": "Wotaku ni Koi wa Muzukashii",
+      "chapters": 86,
+      "score": 8.34,
+      "title_original": "ヲタクに恋は難しい",
+      "title_alternatives": [
+        "It's Difficult to Love an Otaku"
+      ],
+      "author": "Fujita",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "date": "2015-04-30T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Narumi Momose is a petite and cute young woman who loves idols, games, and everything anime or manga-related, especially in the boys' love genre. In other words, she is a closet otaku and more specifically, a fujoshi. After a breakup due to these kind of interests, she quits her job and joins a new company. At her new workplace, the only colleagues who know about her secret are her childhood friend Hirotaka Nifuji, a blunt gaming otaku; Hanako Koyanagi, a cool and mature-looking beauty; and Tarou Kabakura, an attractive guy with a scary face who always gets into fights with Hanako.\n\nWhile having drinks to catch up, Hirotaka advises Narumi to date someone who would understand her hobbies. But she is hesitant—otakus are typically perceived as gross, and the only ones who can understand them are otakus themselves. Or could a relationship between two otakus work?\n\nFollowing the relationship of Narumi and Hirotaka as they begin dating, Wotaku ni Koi wa Muzukashii is a light-hearted story about those who try to balance work, relationships, and hobbies.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/155740.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 908,
+      "title": "Soul Eater",
+      "chapters": 117,
+      "score": 8.13,
+      "title_original": "SOUL EATER",
+      "title_alternatives": [],
+      "author": "Ookubo, Atsushi",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "date": "2003-06-24T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Death City is home to the Death Weapon Meister Academy, established by Shinigami—the grim reaper himself. Created to maintain peace, the academy trains Meisters and Demon Weapons—people who take on the form of a weapon—to defend humanity against evil. The ultimate goal of a Meister is to create a \"Death Scythe\" worthy of being wielded by Shinigami. To do this, their weapon partner must consume the souls of 99 wicked humans and one witch.\n \nMaka Albarn and her partner Soul Eater \"Soul\" Evans are two students who hope to make a Death Scythe. They are joined by the boisterous Black☆Star and his partner Tsubaki Nakatsukasa, as well as the perfectionist Death the Kid—simply known as Kid—and his partners, the twins Patricia \"Patty\" and Elizabeth \"Liz\" Thompson. These ambitious students all work towards becoming the ultimate Meister and Demon Weapon team, through misadventures, missions, and many class trials.\n \nHowever, many mysteries surround them, and as new enemies are discovered and secrets are revealed, Maka, Soul, and their friends must fight to protect the academy, Death City, and the world itself from enemies far worse than humans.\n \n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/159808.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 91037,
+      "title": "Fire Force (Enen no Shouboutai)",
+      "chapters": 304,
+      "score": 7.89,
+      "title_original": "炎炎ノ消防隊",
+      "title_alternatives": [
+        "Fire Brigade of Flames"
+      ],
+      "author": "Ookubo, Atsushi",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "date": "2015-09-23T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Still reeling from the childhood trauma of losing his family to a blaze, Shinra Kusakabe endures both the blessing and curse of being a third-generation pyrokinetic: a person gifted with the ability to freely control fire.\n\nMeanwhile, the Infernals—first-generation pyrokinetics who spontaneously combust into flaming, demonic creatures—ravage the streets of Tokyo. After he is recognized for his abilities, Shinra joins Special Fire Force Company 8, one of many fire brigades developed to combat these Infernals.\n\nAlthough working with the Fire Force seems to have fulfilled a calling, Shinra learns that becoming a hero is not as easy as it seems. Infernal sightings are worsening across the country, and his own fellow brigadiers struggle to unite against these threats. To make matters worse, Shinra's past returns to haunt him after he confronts a mysterious cult. As he endeavors to reach the truth, Shinra soon finds himself in the middle of a conspiracy that aims to engulf the world in flames.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/178996.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 124085,
+      "title": "Mashle",
+      "chapters": 162,
+      "score": 7.85,
+      "title_original": "マッシュル-MASHLE-",
+      "title_alternatives": [],
+      "author": "Koumoto, Hajime",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "date": "2020-01-27T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "To everyone else in his magic-dominated world, the young and powerless Mash Burnedead is a threat to the gene pool and must be purged. Living secretly in the forest, he spends every day training his body, building muscles strong enough to compete with magic itself! However, upon having his identity exposed and his peaceful life threatened, Mash begins his journey to becoming a Divine Visionary, a role so powerful that society would have no choice but to accept his existence.\n\nAnd so, in order to maintain his peaceful life, the magicless Mash enrolls in the prestigious Easton Magic Academy, competing against the children of some of the most powerful and elite in the realm. Lacking the very skill needed to survive at Easton, magic, Mash appears to already be at a disadvantage to his fellow classmates. In order to achieve his goals, Mash will have to fight his way through every trial using his fists alone, overcoming magic with muscles, all for the illustrious title of Divine Visionary!\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/230705.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 123956,
+      "title": "Undead Unluck",
+      "chapters": null,
+      "score": 8.18,
+      "title_original": "アンデッドアンラック",
+      "title_alternatives": [],
+      "author": "Tozuka, Yoshifumi",
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "date": "2020-01-20T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "After reading the conclusion of her favorite manga series, Fuuko Izumo finally feels ready to end her existence. For the past 10 years, Fuuko has been afflicted by a condition that brings extreme misfortune to anyone who touches her. This has had a drastic effect on her surroundings, even inadvertently resulting in the deaths of those around her—including her parents.\n\nAs she stands on a bridge above train tracks, Fuuko is touched by a strange man, causing the footing underneath him to break and dropping him in front of an oncoming train. However, when Fuuko finds the man's corpse, she discovers that his body is regenerating and that he is coming back to life.\n\nThe man, whom Fuuko names Andy, is immortal—and like her, he also wishes for death. Initially dismissive, Fuuko eventually decides to team up with Andy to give him the best death possible; but a mysterious organization lurks in the shadows, hoping to take advantage of the duo's bizarre abilities.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/289700.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 112318,
+      "title": "Jigokuraku",
+      "chapters": 127,
+      "score": 8.32,
+      "title_original": "地獄楽",
+      "title_alternatives": [
+        "Paradition",
+        "Heavenhell"
+      ],
+      "author": "Kaku, Yuuji",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "date": "2018-01-22T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Gabimaru the Hollow, a ninja of Iwagakure Village known for being cold and emotionless, was set up by his fellow ninja and is now on death row. Tired of killing and betrayal, he wants to die. However, no method of execution works on him because as much as the seemingly apathetic Gabimaru refuses to admit it, he does have a reason to live. He wants to return to his wife, who was the reason why he softened up and failed to be an effective assassin. Thus, he refuses to die.\n\nAsaemon the Decapitator, a famous executioner, sees this and has a proposal for the ninja. She wants Gabimaru to join an expedition to an island south of Japan in search of the elixir of life in exchange for a full pardon by the Shogunate. However, this island is not a normal island: it is believed to be Paradise.\n\nHowever the island is full of mysteries, and the exploring team—consisting of those marked for death—might not be fully prepared to handle them.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/208522.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 110485,
+      "title": "Record of Ragnarok",
+      "chapters": null,
+      "score": 8.22,
+      "title_original": "終末のワルキューレ",
+      "title_alternatives": [
+        "Shuumatsu no Valkyrie",
+        "Valkyrie of the End"
+      ],
+      "author": "Fukui, Takumi",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "date": "2017-11-25T00:00:00+00:00",
+      "status": "Publishing",
+      "synopsis": "High above the realm of man, the gods of the world have convened to decide on a single matter: the continued existence of mankind. Under the head of Zeus, the deities of Ancient Greece, Norse mythology, and Hinduism, among others, call assembly every one thousand years to decide the fate of humanity. Because of their unrelenting abuse toward each other and the planet, this time the gods vote unanimously in favor of ending the human race.\n\nBut before the mandate passes, Brunhilde, one of the 13 demigod Valkyries, puts forth an alternate proposal: rather than anticlimactically annihilating mankind, why not give them a fighting chance and enact Ragnarök, a one-on-one showdown between man and god? Spurred on by the audacity of the challenge, the divine council quickly accepts, fully confident that this contest will display the utter might of the gods. To stand a chance against the mighty heavens, Brunhilde will need to assemble history's greatest individuals, otherwise the death knell will surely be sounded for mankind.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/209957.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 72025,
+      "title": "Kengan Ashura",
+      "chapters": 237,
+      "score": 8.37,
+      "title_original": "ケンガンアシュラ",
+      "title_alternatives": [],
+      "author": "Daromeon",
+      "genres": [
+        "Action"
+      ],
+      "date": "2012-04-18T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Behind every major business deal in Japan is a fighter left lying on the ground... and another standing over the body. Ever since the Edo period, Japan's most influential companies have settled their conflicts through ruthless unarmed gladiator battles. In order to facilitate these matches, an underground organization, known as the Kengan Association, was created.\n\nOuma Tokita, a man nicknamed \"The Ashura,\" strives to become the strongest martial artist. To do so, he becomes a Kengan fighter for a company called the Nogi Group. Shortly after, Kazuo Yamashita, an employee with a stale job at the Nogi Group, is asked to become Ouma's manager. Now thrown into harrowing arenas, will this duo be able to survive in the brutal world of Kengan?\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/1/210808.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 11425,
+      "title": "Baki the Grappler",
+      "chapters": 371,
+      "score": 7.84,
+      "title_original": "グラップラー刃牙",
+      "title_alternatives": [],
+      "author": "Itagaki, Keisuke",
+      "genres": [
+        "Action"
+      ],
+      "date": "1991-01-01T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Beneath the legendary Tokyo Dome lies an underground fighting arena known as Kourakuen. Here, warriors display their prowess in all manner of martial art disciplines, from the quiet control of kenpo to the heavy hits of boxing. There are only two real rules in this arena: no weapons allowed, and no rewards will be obtained. Fighters here live and die for only their honor and the chance to make their name live on forever.\n\nTeenage grappler Baki Hanma strives to earn a place among Kourakuen's fiercest combatants, utilizing a unique fighting style created through years of harsh training and suffering. Baki is the only known son of the infamous terror Yuujirou Hanma, a violent man known and feared worldwide as the \"Ogre.\" Yuujirou's brutal parenting and savage international crimes have filled Baki with trauma and hatred, fueling him to become as powerful as possible.\n\nIn a quest for revenge against his father, Baki battles the most fearsome men the world has ever birthed. Through bloody victory and crushing loss, will Baki ever be strong enough to stand his ground against Yuujirou?\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/76249.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 24,
+      "title": "D.Gray-man",
+      "chapters": null,
+      "score": 8.28,
+      "title_original": "D.Gray-man",
+      "title_alternatives": [
+        "D.Grey-man",
+        "D. Grayman",
+        "D. Gray-man"
+      ],
+      "author": "Hoshino, Katsura",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "date": "2004-05-31T00:00:00+00:00",
+      "status": "Publishing",
+      "synopsis": "Thousands of years ago, there existed those gifted with the power of God. Their mission: to destroy the ominous evils that lurk in the darkness known as \"Akuma.\" Led by the Milenium Earl, Akuma seek to destroy fragments of \"Innocence,\" the only weapons capable of harming the Earl and his army and bring about the Great Flood from a hundred years ago. \n\nTo prevent this tragedy from happening, the Black Order was formed as an organization dedicated to fighting the Earl. They recruit Exorcists, those with the inherent ability to accomodate Innocence, to fight against the Akuma.\n\nIn the late 19th century, Allen Walker—a white-haired boy armed with Innocence that takes the form of his entire left arm and a cursed eye that can see Akuma—is sent to the Black Order. There, Allen meets various comrades from the Order—the mercurial Yuu Kanda, the kindhearted Lenalee Lee, and the cheerful yet mysterious Lavi. Despite their different personalities, they have one goal in mind: to bring salvation to the souls of Akuma and prevent the Earl from destroying the world.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/240470.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 47,
+      "title": "Katekyou Hitman Reborn!",
+      "chapters": 409,
+      "score": 8.24,
+      "title_original": "家庭教師〈かてきょー〉ヒットマンREBORN!",
+      "title_alternatives": [
+        "Kateikyoushi Hitman Reborn!",
+        "Home Tutor Hitman Reborn!",
+        "Minna no Sasai na Nichijou",
+        "Kaibutsu-Zukai Tsuna!"
+      ],
+      "author": "Amano, Akira",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "date": "2004-05-24T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "The life of Tsunayoshi \"No-Good Tsuna\" Sawada is a complete wreck. Terrible grades, horrible fitness, and a non-existent social life means he has no reason to attend school, especially after discovering that his crush, Kyouko Sasagawa, is already seeing someone. Unbeknownst to him however, the blood of Giotto, the great Vongola the First, runs through his veins.\n\nEnter home tutor Reborn, an infant who claims to be the world's greatest hitman. Under orders from Vongola the Ninth, Reborn has come to train Tsuna to become a worthy successor to the famous Vongola Famiglia name. Tsuna, however, refuses, and claims that he will never become a mafia boss. How will the world's greatest hitman react to such opposition? Will he force Tsuna to adhere? Or will he use this unwillingness to his advantage? This is a story of a reluctant successor as he takes on the responsibilities of becoming the underworld's next ruling mafia leader, with the help of his friends and a one-of-a-kind home tutor.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/2/253085.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 14790,
+      "title": "Magi: The Labyrinth of Magic",
+      "chapters": 369,
+      "score": 8.35,
+      "title_original": "マギ",
+      "title_alternatives": [],
+      "author": "Ohtaka, Shinobu",
+      "genres": [
+        "Adventure",
+        "Award Winning",
+        "Fantasy"
+      ],
+      "date": "2009-06-03T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "Fourteen years ago, mysterious buildings called Dungeons started to rise in various places around the world. Within these dungeons, powerful beings called djinns rule over them. When a person successfully conquers the dungeon, the djinn offers their immense strength in the form of Metal Vessels, recognizing him or her as a worthy king candidate. Adventurers from many empires and kingdoms venture into the dungeons in search of their bountiful treasures and the power of djinns. However, to travel through them is not an easy task, and only Magi—legendary magicians who choose kings and develop countries—can guide people through.\n \nAfter being trapped in a room for most of his life, a young Magi named Aladdin finally sets out on a journey to explore the world along with his friend, a djinn named Ugo, who he can summon from his flute. Through a series of fateful encounters, Aladdin meets new various friends and allies, and together they begin an adventure that will change the fate of the world.\n\n[Written by MAL Rewrite]",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/282487.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 39883,
+      "title": "Ansatsu Kyoushitsu",
+      "chapters": 187,
+      "score": 8.38,
+      "title_original": "暗殺教室",
+      "title_alternatives": [
+        "Tokyo Department Sensou Taikenki",
+        "Tokyo Department Store War Chronicles"
+      ],
+      "author": "Matsui, Yuusei",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "date": "2012-07-02T00:00:00+00:00",
+      "status": "Finished",
+      "synopsis": "In the blink of an eye, the night sky is forever changed when, with a great explosion, the moon is blasted into a permanent crescent. Confronting the governments of the world, a yellow tentacled monster boasts that it was the one responsible for the catastrophe, and in a year's time, it will do the same to Earth. Zooming around at Mach 20, the creature makes a peculiar demand: a teaching position at the prestigious Kunugigaoka Junior High School. Desperate to keep the creature in one place, the government agrees, and so the students of Class 3-E find themselves faced with an impossible task—assassinate the creature responsible for destroying the moon.\n\nAlthough the fate of the world now rests on their shoulders, the class has more personal issues to deal with. Trapped at the bottom of Kunugigaoka's hierarchical education system, they face harsh discrimination from both teachers and students alike. Defeatism abound, they don't believe themselves capable of success in daily life, let alone against a monster that surpasses the abilities of any human. But as the enigmatic creature—whom they dub Koro-sensei—educates them in both assassination and academia, the children slowly find the courage to rise up and take aim at their target: the greatest teacher the world has ever seen.\n\n[Written by MAL Rewrite]\n\nIncluded one-shot:\nVolume 21: Tokyo Department Sensou Taikenki (Tokyo Department Store War Chronicles)",
+      "media": {
+        "cover": "https://cdn.myanimelist.net/images/manga/3/243932.jpg",
+        "trailer": "",
+        "audio": ""
+      },
+      "characters": []
+    }
   ]
 }

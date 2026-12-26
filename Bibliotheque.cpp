@@ -75,10 +75,99 @@ void Bibliotheque::chargermanga() {
 
                 double score = obj.at("score").get<double>();
 
+                // Creation du manga avec les anciennes informations
                 Manga m(id, titre, chapitres, score);
-                liste.push_back(m);
+
+                // Ces informations supplementaires n'ont pas de methode de modification
+
+                // Recuperation du titre original
+                if (obj.contains("titreOriginal") && obj["titreOriginal"].is_string()) {
+                    m.setTitreOriginal(obj["titreOriginal"].get<string>());
+                }
+
+                // Recuperation des titres alternatifs
+                if (obj.contains("titresAlternatifs") && obj["titresAlternatifs"].is_array()) {
+                    m.setTitresAlternatifs(obj["titresAlternatifs"].get<vector<string>>());
+                }
+
+                // Recuperation du synopsis
+                if (obj.contains("synopsis") && obj["synopsis"].is_string()) {
+                    m.setSynopsis(obj["synopsis"].get<string>());
+                }
+
+                // Recuperation des genres
+                if (obj.contains("genres") && obj["genres"].is_array()) {
+                    m.setGenres(obj["genres"].get<vector<string>>());
+                }
+
+                // Recuperation de l'auteur
+                if (obj.contains("author") && obj["author"].is_string()) {
+                    m.setAuteur(obj["author"].get<string>());
+                }
+
+                // Recuperation de la date de publication
+                if (obj.contains("datePublication") && obj["datePublication"].is_string()) {
+                    m.setDatePublication(obj["datePublication"].get<string>());
+                }
+
+                // Recuperation du statut
+                if (obj.contains("status") && obj["status"].is_string()) {
+                    m.setStatut(obj["status"].get<string>());
+                }
+
+                // Recuperation des medias
+                if (obj.contains("media") && obj["media"].is_object()) {
+
+                    Media media;
+
+                    if (obj["media"].contains("cover") && obj["media"]["cover"].is_string()) {
+                        media.cover = obj["media"]["cover"].get<string>();
+                    }
+
+                    if (obj["media"].contains("trailer") && obj["media"]["trailer"].is_string()) {
+                        media.trailer = obj["media"]["trailer"].get<string>();
+                    }
+
+                    if (obj["media"].contains("audio") && obj["media"]["audio"].is_string()) {
+                        media.audio = obj["media"]["audio"].get<string>();
+                    }
+
+                    m.setMedia(media);
+                }
+
+                // Recuperation des personnages
+                if (obj.contains("characters") && obj["characters"].is_array()) {
+
+                    vector<Personnage> personnages;
+
+                    for (const auto& personnageJSON : obj["characters"]) {
+
+                        Personnage p;
+
+                        if (personnageJSON.contains("id") && personnageJSON["id"].is_number_integer()) {
+                            p.id = personnageJSON["id"].get<int>();
+                        }
+
+                        if (personnageJSON.contains("name") && personnageJSON["name"].is_string()) {
+                            p.nom = personnageJSON["name"].get<string>();
+                        }
+
+                        if (personnageJSON.contains("role") && personnageJSON["role"].is_string()) {
+                            p.role = personnageJSON["role"].get<string>();
+                        }
+
+                        personnages.push_back(p);
+                    }
+
+                    m.setPersonnages(personnages);
+                }
 
                 
+                // dans Manga. Elles ne peuvent donc pas etre affectees ici.
+                
+
+                // Ajout du manga dans la liste
+                liste.push_back(m);
 
             }
             catch (const std::exception& e) {
@@ -94,20 +183,60 @@ void Bibliotheque::chargermanga() {
         std::cerr << "Erreur lors de la lecture du JSON : "
                   << e.what() << std::endl;
     }
+    cout << "Nombre de mangas charges : " << liste.size() << endl;
 
     fichier.close();
 }
 
+
 void Bibliotheque::afficher_all_Mangas() {
+   
+
+    
+
     for (const auto& manga : liste) {
-        cout << "Identifiant : " << manga.getID() << endl;
+
+        cout << "\nIdentifiant : " << manga.getID() << endl;
         cout << "Titre : " << manga.getTitre() << endl;
         cout << "Chapitres : " << manga.getChapitres() << endl;
         cout << "Score : " << manga.getScore() << endl;
-        cout << "-------------------------" << endl;
-    }
-}
+        cout << "Titre original : " << manga.getTitreOriginal() << endl;
+        cout << "Synopsis : " << manga.getSynopsis() << endl;
+        cout << "Auteur : " << manga.getAuteur() << endl;
+        cout << "Statut : " << manga.getStatut() << endl;
+        cout << "Date de publication : " << manga.getDatePublication() << endl;
 
+        cout << "Genres : ";
+        for (const auto& genre : manga.getGenres()) {
+            cout << genre << " ";
+        }
+        cout << endl;
+
+        cout << "Titres alternatifs : ";
+        for (const auto& titre : manga.getTitresAlternatifs()) {
+            cout << titre << " ";
+        }
+        cout << endl;
+
+        Media media = manga.getMedia();
+        cout << "Couverture : " << media.cover << endl;
+        cout << "Trailer : " << media.trailer << endl;
+        cout << "Audio : " << media.audio << endl;
+
+        cout << "Personnages :" << endl;
+        for (const auto& p : manga.getPersonnages()) {
+            cout << "ID : " << p.id << endl;
+            cout << "Nom : " << p.nom << endl;
+            cout << "Role : " << p.role << endl;
+        }
+
+        cout << "-----------------------------------" << endl;
+
+        
+    }
+
+    cout << "Nombre de mangas : " << liste.size() << endl;
+}
 void Bibliotheque::ajouterManga() {
     int id;
     string titre;

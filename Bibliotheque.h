@@ -45,7 +45,8 @@ class Bibliotheque {
         void afficher_sans_score();
         
        
-        void filtrer_par_score(double scoreMin);     
+        void filtrer_par_score(double scoreMin); 
+        
 
         const vector<Manga>& getListe() const; // getter : permet l'acces a la  liste sans copier ni modifier
 };
