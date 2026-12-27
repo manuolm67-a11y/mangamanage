@@ -578,7 +578,9 @@ void Bibliotheque::filtrer_par_score(double scoreMin) {
 }
 
 
-
+const std::vector<Manga>& Bibliotheque::getListe() const {
+    return liste;
+}
 
 
 

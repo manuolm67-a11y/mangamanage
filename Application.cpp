@@ -121,7 +121,7 @@ int main()
             case 4:{
                 int choixTri;
                 do {
-                    cout << "Entrez le critère de tri :" << endl;
+                    cout << "Entrez le critere de tri :" << endl;
                     cout << "1 : Par score" << endl;
                     cout << "2 : Par ID" << endl;
                     cout << "3 : Par nombre de chapitres" << endl;
