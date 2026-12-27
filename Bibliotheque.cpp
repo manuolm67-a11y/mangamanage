@@ -1,16 +1,25 @@
+
 #include <iostream>
 #include <iomanip>
 #include <string>
 #include <vector>
 #include <fstream>
-#include <cstdlib>
-#include <limits>
+
 #include <algorithm>
 #include <cctype>
+
 using namespace std;
+
 #include "Bibliotheque.h"
 #include "Manga.h"
+#include "Media.h"
 #include "nlohmann/json.hpp"
+
+
+
+
+
+
 
 string en_minuscul(string texte) {
 
@@ -23,40 +32,11 @@ string en_minuscul(string texte) {
     return texte;
 }
 
-void ouvrir(string chemin) {
-if (chemin.find("https://") == 0) {
-    string lien = "start " + chemin;
-    system(lien.c_str());
-    return;
-}
-ifstream f(chemin);
-if (!f) {
-    cout << "Fichier absent" << endl;
-    return;
-}
-replace(chemin.begin(),
-        chemin.end(), '/', '\\');
-string cmd = "start " + chemin;
-system(cmd.c_str());
-}
 
-void Bibliotheque::voir_couverture() {
-    int id;
-    cout << "ID : ";
-    cin >> id;
-    for (const auto& m : liste)
-        if (m.getID() == id)
-            ouvrir(m.getMedia().cover);
-}
-void Bibliotheque::voir_bande_annonce() {
-    int id;
-    cout << "ID : ";
-    cin >> id;
-    for (const auto& m : liste)
-        if (m.getID() == id)
-            ouvrir(m.getMedia().trailer);
-}
+
+
 void Bibliotheque::chargermanga() {
+
     std::ifstream fichier("mangas.json");
 
     if (!fichier.is_open()) {
@@ -64,6 +44,7 @@ void Bibliotheque::chargermanga() {
                   << std::endl;
         return;
     }
+
     try {
 
         // Lecture du fichier avec parse()
@@ -222,7 +203,7 @@ void Bibliotheque::afficher_all_Mangas() {
         cout << "Chapitres : " << manga.getChapitres() << endl;
         cout << "Score : " << manga.getScore() << endl;
         cout << "Titre original : " << manga.getTitreOriginal() << endl;
-        cout << "Synopsis : " << manga.getSynopsis() << endl;
+        std::cout << "Synopsis : " << manga.getSynopsis() << std::endl;
         cout << "Auteur : " << manga.getAuteur() << endl;
         cout << "Statut : " << manga.getStatut() << endl;
         cout << "Date de publication : " << manga.getDatePublication() << endl;
@@ -452,7 +433,7 @@ void Bibliotheque::consulter_details() {
     bool trouve = false;
 
     cout << "Entrez l'ID du manga : ";
-    cin >> id;
+    std::cin >> id;
 
     for (int i = 0; i < liste.size(); i++) {
 
@@ -597,12 +578,53 @@ void Bibliotheque::filtrer_par_score(double scoreMin) {
         cout << "Aucun manga ne correspond a ce score." << endl;
     }
 }
-const vector<Manga>&
-Bibliotheque::getListe() const {
-    return liste;
+
+
+void Bibliotheque::voir_couverture() {
+    int id;
+    std::cout << "ID du manga : ";
+    if (!(std::cin >> id)) {
+        std::cin.clear();
+        std::cin.ignore(10000, '\n');
+        return;
+    }
+    for (const auto& manga : getListe()) {
+        if (manga.getID() != id) continue;
+
+        const std::string url = manga.getMedia().cover;
+        if (!lienSur(url)) {
+            std::cout << "Couverture indisponible.\n";
+            return;
+        }
+        const std::string commande = "start \"\" \"" + url + "\"";
+        if (std::system(commande.c_str()) != 0)
+            std::cout << "Impossible d'ouvrir le navigateur.\n";
+        return;
+    }
+    std::cout << "Manga introuvable.\n";
+}
+
+void Bibliotheque::voir_bande_annonce() {
+    int id;
+    std::cout << "ID du manga : ";
+    if (!(std::cin >> id)) {
+        std::cin.clear();
+        std::cin.ignore(10000, '\n');
+        return;
+    }
+    for (const auto& manga : getListe()) {
+        if (manga.getID() == id) {
+            ouvrirBandeAnnonce(manga.getTitre(), "");
+            return;
+        }
+    }
+    std::cout << "Manga introuvable.\n";
 }
 
 
+const std::vector<Manga>& Bibliotheque::getListe() const {
+    return liste;
+}
 
 
 

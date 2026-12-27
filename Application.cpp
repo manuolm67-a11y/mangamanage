@@ -1,43 +1,45 @@
 
+
 #include <iostream>
 #include <string>
 #include <limits>
 #include "Manga.h"
+#include "Menu.h"
 #include "Bibliotheque.h"
 
 using namespace std;
 
-
-
-void parametres(Bibliotheque& b) {
+void parametres(Bibliotheque& b, bool& horizontal) {
 
     int choixParametre;
 
     do {
-
         cout << "\n------ PARAMETRES ------" << endl;
         cout << "1 : Afficher les mangas sans leurs scores" << endl;
+        cout << "2 : Changer la disposition du menu" << endl;
         cout << "0 : Retour au menu principal" << endl;
 
         cout << "Votre choix : ";
         cin >> choixParametre;
 
         switch (choixParametre) {
-
             case 1:
                 b.afficher_sans_score();
                 break;
-
+            case 2:
+                horizontal = !horizontal;
+                cout << "Disposition changee." << endl;
+                break;
             case 0:
                 cout << "Retour au menu principal" << endl;
                 break;
-
             default:
                 cout << "Choix invalide" << endl;
         }
-
     } while (choixParametre != 0);
 }
+
+
 
 
 int main()
@@ -47,25 +49,14 @@ int main()
     b.chargermanga();
 
     int choix;
+    bool horizontal = false;
    
 
     do
     {
         cout << "\n----------- MENU ----------" << endl;
-
-        cout << "1  : Afficher tous les mangas" << endl;
-        cout << "2  : Rechercher un manga" << endl;
-        cout << "3  : Top 5 des mangas" << endl;
-        cout << "4  : Trier les mangas" << endl;
-        cout << "5  : Consulter les details" << endl;
-        cout << "6  : Ajouter / Modifier / Supprimer" << endl;
-        cout << "7  : Parametres" << endl;
-        cout << "8  : Filtrer par score" << endl;
-        cout << "9  : Consulter les personnages" << endl;
-        cout << "10 : Voir la couverture" << endl;
-        cout << "11 : Voir la bande-annonce" << endl;
-        cout << "0  : Quitter" << endl;
-
+        effacerEcran();
+        afficherMenu(horizontal);
         cout << "Entrer votre choix : ";
         cin >> choix;
 
@@ -123,7 +114,7 @@ int main()
             case 4:{
                 int choixTri;
                 do {
-                    cout << "Entrez le critère de tri :" << endl;
+                    cout << "Entrez le critere de tri :" << endl;
                     cout << "1 : Par score" << endl;
                     cout << "2 : Par ID" << endl;
                     cout << "3 : Par nombre de chapitres" << endl;
@@ -203,7 +194,7 @@ int main()
             }
 
             case 7:
-                parametres(b);
+                parametres(b, horizontal);
                 break;
              
             case 8:
@@ -239,14 +230,13 @@ int main()
                 }
                 break;
             }
-            case 10:
+              case 10:
                 b.voir_couverture();
                 break; 
             
             case 11:
                 b.voir_bande_annonce();
                 break;
-
             case 0:
                 cout << "Vous avez choisi de quitter le menu " << endl;
                 break;
@@ -255,6 +245,7 @@ int main()
                 cout << "Choix invalide " << endl;
                 break;
         }
+        if (choix != 0) pause();
 
     } while (choix != 0);
 
