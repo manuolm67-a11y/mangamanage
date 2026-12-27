@@ -1,23 +1,16 @@
-
 #include <iostream>
 #include <iomanip>
 #include <string>
 #include <vector>
 #include <fstream>
-
+#include <cstdlib>
+#include <limits>
 #include <algorithm>
 #include <cctype>
-
 using namespace std;
-
 #include "Bibliotheque.h"
 #include "Manga.h"
 #include "nlohmann/json.hpp"
-
-
-
-
-
 
 string en_minuscul(string texte) {
 
@@ -30,11 +23,40 @@ string en_minuscul(string texte) {
     return texte;
 }
 
+void ouvrir(string chemin) {
+if (chemin.find("https://") == 0) {
+    string lien = "start " + chemin;
+    system(lien.c_str());
+    return;
+}
+ifstream f(chemin);
+if (!f) {
+    cout << "Fichier absent" << endl;
+    return;
+}
+replace(chemin.begin(),
+        chemin.end(), '/', '\\');
+string cmd = "start " + chemin;
+system(cmd.c_str());
+}
 
-
-
+void Bibliotheque::voir_couverture() {
+    int id;
+    cout << "ID : ";
+    cin >> id;
+    for (const auto& m : liste)
+        if (m.getID() == id)
+            ouvrir(m.getMedia().cover);
+}
+void Bibliotheque::voir_bande_annonce() {
+    int id;
+    cout << "ID : ";
+    cin >> id;
+    for (const auto& m : liste)
+        if (m.getID() == id)
+            ouvrir(m.getMedia().trailer);
+}
 void Bibliotheque::chargermanga() {
-
     std::ifstream fichier("mangas.json");
 
     if (!fichier.is_open()) {
@@ -42,7 +64,6 @@ void Bibliotheque::chargermanga() {
                   << std::endl;
         return;
     }
-
     try {
 
         // Lecture du fichier avec parse()
@@ -576,11 +597,12 @@ void Bibliotheque::filtrer_par_score(double scoreMin) {
         cout << "Aucun manga ne correspond a ce score." << endl;
     }
 }
-
-
-const std::vector<Manga>& Bibliotheque::getListe() const {
+const vector<Manga>&
+Bibliotheque::getListe() const {
     return liste;
 }
+
+
 
 
 

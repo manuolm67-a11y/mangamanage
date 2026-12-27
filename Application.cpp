@@ -53,16 +53,18 @@ int main()
     {
         cout << "\n----------- MENU ----------" << endl;
 
-        cout << "1 : Afficher tous les mangas" << endl;
-        cout << "2 : Rechercher un manga" << endl;
-        cout << "3 : Top 5 des mangas" << endl;
-        cout << "4 : Trier les mangas" << endl;
-        cout << "5 : Consulter les details" << endl;
-        cout << "6 : Ajouter / Modifier / Supprimer" << endl;
-        cout << "7 : Parametres" << endl;
-        cout << "8 : Filtrer par score" << endl;
-        cout << "9 : Consulter les personnages" << endl;
-        cout << "0 : Quitter" << endl;
+        cout << "1  : Afficher tous les mangas" << endl;
+        cout << "2  : Rechercher un manga" << endl;
+        cout << "3  : Top 5 des mangas" << endl;
+        cout << "4  : Trier les mangas" << endl;
+        cout << "5  : Consulter les details" << endl;
+        cout << "6  : Ajouter / Modifier / Supprimer" << endl;
+        cout << "7  : Parametres" << endl;
+        cout << "8  : Filtrer par score" << endl;
+        cout << "9  : Consulter les personnages" << endl;
+        cout << "10 : Voir la couverture" << endl;
+        cout << "11 : Voir la bande-annonce" << endl;
+        cout << "0  : Quitter" << endl;
 
         cout << "Entrer votre choix : ";
         cin >> choix;
@@ -121,7 +123,7 @@ int main()
             case 4:{
                 int choixTri;
                 do {
-                    cout << "Entrez le critere de tri :" << endl;
+                    cout << "Entrez le critère de tri :" << endl;
                     cout << "1 : Par score" << endl;
                     cout << "2 : Par ID" << endl;
                     cout << "3 : Par nombre de chapitres" << endl;
@@ -237,6 +239,13 @@ int main()
                 }
                 break;
             }
+            case 10:
+                b.voir_couverture();
+                break; 
+            
+            case 11:
+                b.voir_bande_annonce();
+                break;
 
             case 0:
                 cout << "Vous avez choisi de quitter le menu " << endl;

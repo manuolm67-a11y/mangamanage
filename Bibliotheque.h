@@ -40,10 +40,13 @@ class Bibliotheque {
 
         void trier_par_id();
         
-         void trier_par_chapitres();
+        void trier_par_chapitres();
 
         void afficher_sans_score();
         
+        void voir_couverture();
+        
+        void voir_bande_annonce();
        
         void filtrer_par_score(double scoreMin); 
         
