@@ -591,14 +591,16 @@ void Bibliotheque::voir_couverture() {
     for (const auto& manga : getListe()) {
         if (manga.getID() != id) continue;
 
-        const std::string url = manga.getMedia().cover;
-        if (!lienSur(url)) {
+        std::string chemin = manga.getMedia().cover;
+        std::ifstream image(chemin);
+        if (!image) {
             std::cout << "Couverture indisponible.\n";
             return;
         }
-        const std::string commande = "start \"\" \"" + url + "\"";
+        std::replace(chemin.begin(), chemin.end(), '/', '\\');
+        const std::string commande = "start \"\" \"" + chemin + "\"";
         if (std::system(commande.c_str()) != 0)
-            std::cout << "Impossible d'ouvrir le navigateur.\n";
+            std::cout << "Impossible d'ouvrir l'image.\n";
         return;
     }
     std::cout << "Manga introuvable.\n";
@@ -614,7 +616,7 @@ void Bibliotheque::voir_bande_annonce() {
     }
     for (const auto& manga : getListe()) {
         if (manga.getID() == id) {
-            ouvrirBandeAnnonce(manga.getTitre(), "");
+            ouvrirBandeAnnonce(manga.getTitre(), manga.getMedia().trailer);
             return;
         }
     }
