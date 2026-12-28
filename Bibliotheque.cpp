@@ -34,6 +34,7 @@ string en_minuscul(string texte) {
 
 
 
+int lireId(const std::string& question);
 
 void Bibliotheque::chargermanga() {
 
@@ -239,24 +240,18 @@ void Bibliotheque::afficher_all_Mangas() {
 
     cout << "Nombre de mangas : " << liste.size() << endl;
 }
+std::string lireTitre(const std::string& question);
+double lireScore(const std::string& question);
+
 void Bibliotheque::ajouterManga() {
-    int id;
-    string titre;
-    int chapitres;
-    double score;
 
-    cout << "Entrez l'ID du manga : ";
-    cin >> id;
-    cin.ignore(); // Ignore le caractère du retour a la ligne
 
-    cout << "Entrez le titre du manga : ";
-    getline(cin, titre);
+    int id= lireId("Entrez l'identifiant du manga : ");
 
-    cout << "Entrez le nombre de chapitres (ou -1 si inconnu) : ";
-    cin >> chapitres;
+    string titre= lireTitre("Entrez le titre du manga : ");
+    int chapitres= lireId("Entrez le nombre de chapitres du manga : ");
 
-    cout << "Entrez le score du manga : ";
-    cin >> score;
+    double score= lireScore("Entrez le score du manga : ");
 
     Manga m(id, titre, chapitres, score);
     liste.push_back(m);
@@ -267,13 +262,15 @@ void Bibliotheque::ajouterManga() {
     
 }
 
+string en_minuscul(string texte);
+
 void Bibliotheque::rechercher_par_titre(string title) {
 
     bool trouve = false;
 
     for (int 
         i = 0; i < liste.size(); i++) {
-        if (en_minuscul(liste[i].getTitre()) == en_minuscul(title)) {
+        if ( en_minuscul(liste[i].getTitre()).find(en_minuscul(title)) != string::npos) {
             trouve = true;
 
             cout << "Manga trouve !" << endl;
@@ -427,14 +424,13 @@ void Bibliotheque::afficher_top5() {
     }
 
 }
+
 void Bibliotheque::consulter_details() {
 
-    int id;
+    int id= lireId(" Entrez l'ID du manga : ");
     bool trouve = false;
 
-    cout << "Entrez l'ID du manga : ";
-    std::cin >> id;
-
+   
     for (int i = 0; i < liste.size(); i++) {
 
         if (liste[i].getID() == id) {
@@ -466,13 +462,13 @@ void Bibliotheque::consulter_details() {
     }
 
 }
+
+
 void Bibliotheque::modifierManga() {
 
-    int id;
     bool trouve = false;
-
-    cout << "Entrez l'ID du manga à modifier : ";
-    cin >> id;
+    
+    int id = lireId(" Entrez l'ID du manga : ");
 
     for (int i = 0; i < liste.size(); i++) {
 
@@ -480,20 +476,11 @@ void Bibliotheque::modifierManga() {
 
             trouve = true;
 
-            string titre;
-            int chapitres;
-            double score;
+            string titre= lireTitre("Entrez le nouveau titre du manga : ");
+            int chapitres= lireId("Entrez le nouveau nombre de chapitres du manga : ");
+            double score= lireScore("Entrez le nouveau score du manga : ");
 
             cin.ignore(numeric_limits<streamsize>::max(), '\n');
-
-            cout << "Nouveau titre : ";
-            getline(cin, titre);
-
-            cout << "Nouveau nombre de chapitres : ";
-            cin >> chapitres;
-
-            cout << "Nouveau score : ";
-            cin >> score;
 
             liste[i].setTitre(titre);
 
@@ -515,11 +502,9 @@ void Bibliotheque::modifierManga() {
 
 void Bibliotheque::supprimerManga() {
 
-    int id;
+   
     bool trouve = false;
-
-    cout << "Entrez l'ID du manga à supprimer : ";
-    cin >> id;
+    int id = lireId("Entrez l'ID du manga à supprimer : ") ;
 
     for (int i = 0; i < liste.size(); i++) {
 
@@ -581,13 +566,9 @@ void Bibliotheque::filtrer_par_score(double scoreMin) {
 
 
 void Bibliotheque::voir_couverture() {
-    int id;
-    std::cout << "ID du manga : ";
-    if (!(std::cin >> id)) {
-        std::cin.clear();
-        std::cin.ignore(10000, '\n');
-        return;
-    }
+
+    int id = lireId(" Entrez l'ID du manga : ");
+
     for (const auto& manga : getListe()) {
         if (manga.getID() != id) continue;
 
@@ -614,14 +595,23 @@ void Bibliotheque::voir_bande_annonce() {
     }
     for (const auto& manga : getListe()) {
         if (manga.getID() == id) {
-            ouvrirBandeAnnonce(manga.getTitre(), "");
+            std::string video = manga.getMedia().trailer;
+            std::ifstream fichier(video);
+            if (fichier) {
+                // Video locale, ex : assets/videos/berserk.mp4
+                std::replace(video.begin(), video.end(), '/', '\\');
+                const std::string commande = "start \"\" \"" + video + "\"";
+                if (std::system(commande.c_str()) != 0)
+                    std::cout << "Impossible d'ouvrir la video.\n";
+            } else {
+                // Lien internet, ou recherche si absent
+                ouvrirBandeAnnonce(manga.getTitre(), video);
+            }
             return;
         }
     }
     std::cout << "Manga introuvable.\n";
 }
-
-
 const std::vector<Manga>& Bibliotheque::getListe() const {
     return liste;
 }

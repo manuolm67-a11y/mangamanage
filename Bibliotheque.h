@@ -23,6 +23,7 @@ class Bibliotheque {
         void ajouterManga();
 
         void rechercher_par_titre(string title);
+        
         void rechercher_par_id(int id);
 
 

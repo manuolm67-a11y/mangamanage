@@ -9,6 +9,45 @@
 
 using namespace std;
 
+
+ int lireId(const std::string& question) {
+                    std::string saisie;
+                    while (true) {
+                        std::cout << question;
+                        if (!std::getline(std::cin >> std::ws, saisie)) return -1;
+                        if (saisie.size() < 10 &&
+                            saisie.find_first_not_of("0123456789") == std::string::npos)
+                            return std::stoi(saisie);
+                        std::cout << "Erreur : entrez un nombre entier.\n";
+                    }
+                }
+
+// Un titre doit contenir au moins une lettre
+string lireTitre(const std::string& question) {
+    string s;
+    while (true) {
+        std::cout << question;
+        if (!std::getline(std::cin >> std::ws, s)) return "";
+        for (unsigned char c : s)
+            if (std::isalpha(c)) return s;
+        std::cout << "Erreur : le titre doit contenir des lettres.\n";
+    }
+}
+
+// Un score est un nombre entre 0 et 10
+double lireScore(const std::string& question) {
+    string s;
+    while (true) {
+        cout << question;
+        if (!getline(std::cin >> ws, s)) return 0;
+        char* fin = nullptr;
+        const double score = strtod(s.c_str(), &fin);
+        if (fin != s.c_str() && *fin == '\0' && score >= 0 && score <= 10)
+            return score;
+        cout << "Erreur : entrez un nombre entre 0 et 10 (ex : 8.5).\n";
+    }
+}
+
 void parametres(Bibliotheque& b, bool& horizontal) {
 
     int choixParametre;
@@ -81,16 +120,17 @@ int main()
                     switch (choixRecherche)
                     {
                     case 1:
-                        cout << "Entrez le titre du manga : ";
-                        cin.ignore();
-                        getline(cin, title);
+                    {
+                        string title = lireTitre("Entrez le titre du manga : ");
                         b.rechercher_par_titre(title);
                         break;
+                    }
                     case 2:
-                        cout << "Entrez l'ID du manga : ";
-                        cin >> id;
+                    {
+                        int id = lireId("Entrez l'ID du manga : ");
                         b.rechercher_par_id(id);
                         break;
+                    }
                     case 0:
                         cout << "Retour au menu principal" << endl;
                         break;
@@ -103,6 +143,7 @@ int main()
 
 
                 }while (choixRecherche != 0);
+                break;
 
                 
             }
@@ -141,10 +182,10 @@ int main()
                         default:
                             cout << "Choix invalide" << endl;
                             break;
-                    }
+                        }
                 }while (choixTri != 0);
-                break;
-            }
+                    break;
+                }
             case 5:
                 b.consulter_details();
                 break;
@@ -198,10 +239,9 @@ int main()
                 break;
              
             case 8:
-            {
-                double scoreMin;
-                cout << "Entrez le score minimal : ";
-                cin >> scoreMin;
+            {   
+                double scoreMin= lireScore("Entrez le score minimal : ");
+                
                 b.filtrer_par_score(scoreMin);
                 break;
             }  
@@ -230,7 +270,7 @@ int main()
                 }
                 break;
             }
-              case 10:
+            case 10:
                 b.voir_couverture();
                 break; 
             
