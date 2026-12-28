@@ -6,6 +6,8 @@
 #include "Manga.h"
 #include "Menu.h"
 #include "Bibliotheque.h"
+#include "Crud.h"
+
 
 using namespace std;
 
@@ -192,47 +194,8 @@ int main()
 
             // SOUS-MENU GESTION DES MANGAS
             case 6:
-            {
-                int GestionMangas;
-
-                do
-                {
-                    cout << "\n------ GESTION DES MANGAS ------" << endl;
-                    cout << "1 : Ajouter un manga" << endl;
-                    cout << "2 : Modifier un manga" << endl;
-                    cout << "3 : Supprimer un manga" << endl;
-                    cout << "0 : Retour au menu principal" << endl;
-
-                    cout << "Votre choix : ";
-                    cin >> GestionMangas;
-
-                    switch (GestionMangas)
-                    {
-                        case 1:
-                            b.ajouterManga();
-                            break;
-
-                        case 2:
-                            b.modifierManga();
-                            break;
-
-                        case 3:
-                            b.supprimerManga();
-                            break;
-
-                        case 0:
-                            cout << "Retour au menu principal" << endl;
-                            break;
-
-                        default:
-                            cout << "Choix invalide " << endl;
-                            break;
-                    }
-
-                } while (GestionMangas != 0);
-
+                menuCrud("mangas.json");
                 break;
-            }
 
             case 7:
                 parametres(b, horizontal);

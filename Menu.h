@@ -39,7 +39,7 @@ inline void afficherMenu(bool horizontal) {
  
 // Laisse le temps de lire le resultat avant d'effacer
 inline void pause() {
-    char c;
-    std::cout << "\nTapez c puis Entree pour continuer : ";
-    std::cin >> c;
+    char m;
+    std::cout << "\nTapez m puis Entree pour continuer : ";
+    std::cin >> m;
 }
