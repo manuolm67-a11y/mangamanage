@@ -616,7 +616,18 @@ void Bibliotheque::voir_bande_annonce() {
     }
     for (const auto& manga : getListe()) {
         if (manga.getID() == id) {
-            ouvrirBandeAnnonce(manga.getTitre(), manga.getMedia().trailer);
+            std::string video = manga.getMedia().trailer;
+            std::ifstream fichier(video);
+            if (fichier) {
+                // Video locale, ex : assets/videos/berserk.mp4
+                std::replace(video.begin(), video.end(), '/', '\\');
+                const std::string commande = "start \"\" \"" + video + "\"";
+                if (std::system(commande.c_str()) != 0)
+                    std::cout << "Impossible d'ouvrir la video.\n";
+            } else {
+                // Lien internet, ou recherche si absent
+                ouvrirBandeAnnonce(manga.getTitre(), video);
+            }
             return;
         }
     }
