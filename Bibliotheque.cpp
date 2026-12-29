@@ -424,9 +424,21 @@ void Bibliotheque::consulter_details(GestionAudio& audio) {
         cout << "Score : " << manga.getScore() << endl;
         cout << "Synopsis : " << manga.getSynopsis() << endl;
 
-        // Chemin du JSON, sinon assets/audio/<id>.mp3
-        string piste = manga.getMedia().audio;
-        if (piste.empty()) piste = "assets/audio/" + to_string(id) + ".mp3";
+        // Chemin de l'audio lu directement dans mangas.json
+        string piste;
+        ifstream fichierAudio("mangas.json");
+        auto doc = nlohmann::json::parse(fichierAudio);
+        for (const auto& obj : doc["data"]) {
+            if (obj["mal_id"] != id) continue;
+            if (obj.contains("media") && obj["media"].contains("audio")
+                && obj["media"]["audio"].is_object()) {
+                piste = obj["media"]["audio"].value("file", "");
+            }
+        }
+        if (piste.empty()) {
+            cout << "Aucune piste audio disponible pour ce manga." << endl;
+            return;
+        }
 
         int choix;
         do {
@@ -450,7 +462,6 @@ void Bibliotheque::consulter_details(GestionAudio& audio) {
     }
     cout << "Manga introuvable !" << endl;
 }
-
 
 void Bibliotheque::modifierManga() {
 
