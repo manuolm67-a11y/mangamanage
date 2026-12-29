@@ -24,7 +24,13 @@
             "media": {
                 "cover": "assets/images/2.jpg",
                 "trailer": "https://youtu.be/5g5uPsKDGYg",
-                "audio": "assets/audio/berserk.mp3"
+                "audio": {
+                    "artist": "PENPALS",
+                    "enabled": true,
+                    "file": "assets/audio/berserk.mp3",
+                    "title": "Tell Me Why",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -76,7 +82,13 @@
             "media": {
                 "cover": "assets/images/1706.jpg",
                 "trailer": "",
-                "audio": "assets/audio/suspense.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/suspense.mp3",
+                    "title": "Musique d'ambiance (suspense)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -124,7 +136,13 @@
             "media": {
                 "cover": "assets/images/656.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": {
+                    "artist": "",
+                    "enabled": true,
+                    "file": "",
+                    "title": "",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -172,7 +190,13 @@
             "media": {
                 "cover": "assets/images/13.jpg",
                 "trailer": "https://youtu.be/-tviZNY6CSw",
-                "audio": "assets/audio/one_piece.mp3"
+                "audio": {
+                    "artist": "Hiroshi Kitadani",
+                    "enabled": true,
+                    "file": "assets/audio/one_piece.mp3",
+                    "title": "We Are!",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -220,7 +244,13 @@
             "media": {
                 "cover": "assets/images/1.jpg",
                 "trailer": "",
-                "audio": "assets/audio/monster.mp3"
+                "audio": {
+                    "artist": "Kuniaki Haishima",
+                    "enabled": true,
+                    "file": "assets/audio/monster.mp3",
+                    "title": "Grain",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -267,7 +297,13 @@
             "media": {
                 "cover": "assets/images/51.jpg",
                 "trailer": "",
-                "audio": "assets/audio/slam_dunk.mp3"
+                "audio": {
+                    "artist": "BAAD",
+                    "enabled": true,
+                    "file": "assets/audio/slam_dunk.mp3",
+                    "title": "Kimi ga Suki da to Sakebitai",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -323,7 +359,13 @@
             "media": {
                 "cover": "assets/images/642.jpg",
                 "trailer": "https://youtu.be/f8JrZ7Q_p-8",
-                "audio": "assets/audio/vinland_saga.mp3"
+                "audio": {
+                    "artist": "Survive Said The Prophet",
+                    "enabled": true,
+                    "file": "assets/audio/vinland_saga.mp3",
+                    "title": "MUKANJYO",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -379,7 +421,13 @@
             "media": {
                 "cover": "assets/images/25.jpg",
                 "trailer": "",
-                "audio": "assets/audio/aventure.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/aventure.mp3",
+                    "title": "Musique d'ambiance (aventure)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -426,7 +474,13 @@
             "media": {
                 "cover": "assets/images/4632.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": {
+                    "artist": "",
+                    "enabled": true,
+                    "file": "",
+                    "title": "",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -447,7 +501,13 @@
             "media": {
                 "cover": "assets/images/70345.jpg",
                 "trailer": "https://youtu.be/m-nN3SlHwZk",
-                "audio": "assets/audio/comedie.mp3"
+                "audio": {
+                    "artist": "",
+                    "enabled": true,
+                    "file": "",
+                    "title": "",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -469,7 +529,13 @@
             "media": {
                 "cover": "assets/images/16765.jpg",
                 "trailer": "https://youtu.be/eRsUX5ac56g",
-                "audio": "assets/audio/action.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/action.mp3",
+                    "title": "Musique d'ambiance (action)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -498,7 +564,13 @@
             "media": {
                 "cover": "assets/images/3.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": {
+                    "artist": "",
+                    "enabled": true,
+                    "file": "",
+                    "title": "",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -525,7 +597,13 @@
             "media": {
                 "cover": "assets/images/336.jpg",
                 "trailer": "",
-                "audio": "assets/audio/comedie.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/comedie.mp3",
+                    "title": "Musique d'ambiance (comédie)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -548,7 +626,13 @@
             "media": {
                 "cover": "assets/images/657.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": {
+                    "artist": "",
+                    "enabled": true,
+                    "file": "",
+                    "title": "",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -573,7 +657,13 @@
             "media": {
                 "cover": "assets/images/1224.jpg",
                 "trailer": "https://youtu.be/ZL5nnx4vd7k",
-                "audio": "assets/audio/drame.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/romance.mp3",
+                    "title": "Musique d'ambiance (romance)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -598,7 +688,13 @@
             "media": {
                 "cover": "assets/images/104.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": {
+                    "artist": "",
+                    "enabled": true,
+                    "file": "",
+                    "title": "",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -624,7 +720,13 @@
             "media": {
                 "cover": "assets/images/1303.jpg",
                 "trailer": "",
-                "audio": "assets/audio/comedie.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/sport.mp3",
+                    "title": "Musique d'ambiance (sport)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -647,7 +749,13 @@
             "media": {
                 "cover": "assets/images/44489.jpg",
                 "trailer": "https://youtu.be/jL3vytC1140",
-                "audio": "assets/audio/action.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/aventure.mp3",
+                    "title": "Musique d'ambiance (aventure)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -671,7 +779,13 @@
             "media": {
                 "cover": "assets/images/144267.jpg",
                 "trailer": "https://youtu.be/1FcVJxxPWh4",
-                "audio": "assets/audio/drame.mp3"
+                "audio": {
+                    "artist": "",
+                    "enabled": true,
+                    "file": "",
+                    "title": "",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -695,7 +809,13 @@
             "media": {
                 "cover": "assets/images/113138.jpg",
                 "trailer": "https://youtu.be/4A_X-Dvl0ws",
-                "audio": "assets/audio/suspense.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/action.mp3",
+                    "title": "Musique d'ambiance (action)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -743,7 +863,13 @@
             "media": {
                 "cover": "assets/images/116778.jpg",
                 "trailer": "https://youtu.be/jk7QSGwupPA",
-                "audio": "assets/audio/action.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/aventure.mp3",
+                    "title": "Musique d'ambiance (aventure)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -795,7 +921,13 @@
             "media": {
                 "cover": "assets/images/126287.jpg",
                 "trailer": "https://youtu.be/ZEkwCGJ3o7M",
-                "audio": "assets/audio/aventure.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/aventure.mp3",
+                    "title": "Musique d'ambiance (aventure)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -845,7 +977,13 @@
             "media": {
                 "cover": "assets/images/90125.jpg",
                 "trailer": "https://youtu.be/Ti2kJ-GYO68",
-                "audio": "assets/audio/comedie.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/romance.mp3",
+                    "title": "Musique d'ambiance (romance)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -869,7 +1007,13 @@
             "media": {
                 "cover": "assets/images/23390.jpg",
                 "trailer": "https://youtu.be/LHtdKWJdif4",
-                "audio": "assets/audio/snk.mp3"
+                "audio": {
+                    "artist": "Linked Horizon",
+                    "enabled": true,
+                    "file": "assets/audio/snk.mp3",
+                    "title": "Guren no Yumiya",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -916,7 +1060,13 @@
             "media": {
                 "cover": "assets/images/21.jpg",
                 "trailer": "https://youtu.be/Vt_3c8BgxV4",
-                "audio": "assets/audio/suspense.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/suspense.mp3",
+                    "title": "Musique d'ambiance (suspense)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -966,7 +1116,13 @@
             "media": {
                 "cover": "assets/images/26.jpg",
                 "trailer": "https://youtu.be/D9iTQRB4XRk",
-                "audio": "assets/audio/aventure.mp3"
+                "audio": {
+                    "artist": "",
+                    "enabled": true,
+                    "file": "",
+                    "title": "",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -1017,7 +1173,13 @@
             "media": {
                 "cover": "assets/images/44347.jpg",
                 "trailer": "https://youtu.be/ExUMiF1L0HA",
-                "audio": "assets/audio/comedie.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/comedie.mp3",
+                    "title": "Musique d'ambiance (comédie)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -1067,7 +1229,13 @@
             "media": {
                 "cover": "assets/images/33327.jpg",
                 "trailer": "https://youtu.be/vGuQeQsoRgU",
-                "audio": "assets/audio/suspense.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/suspense.mp3",
+                    "title": "Musique d'ambiance (suspense)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -1118,7 +1286,13 @@
             "media": {
                 "cover": "assets/images/35243.jpg",
                 "trailer": "https://youtu.be/9kLRkH9zC5k",
-                "audio": "assets/audio/action.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/sport.mp3",
+                    "title": "Musique d'ambiance (sport)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -1166,7 +1340,13 @@
             "media": {
                 "cover": "assets/images/11.jpg",
                 "trailer": "https://youtu.be/QczGoCmX-pI",
-                "audio": "assets/audio/aventure.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/aventure.mp3",
+                    "title": "Musique d'ambiance (aventure)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -1215,7 +1395,13 @@
             "media": {
                 "cover": "assets/images/12.jpg",
                 "trailer": "https://youtu.be/0yk5H6vvfG4",
-                "audio": "assets/audio/suspense.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/aventure.mp3",
+                    "title": "Musique d'ambiance (aventure)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -1267,7 +1453,13 @@
             "media": {
                 "cover": "assets/images/42.jpg",
                 "trailer": "https://youtu.be/fg_fP7cRJXg",
-                "audio": "assets/audio/aventure.mp3"
+                "audio": {
+                    "artist": "",
+                    "enabled": true,
+                    "file": "",
+                    "title": "",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -1313,7 +1505,13 @@
             "media": {
                 "cover": "assets/images/75989.jpg",
                 "trailer": "https://youtu.be/D5fYOnwYkj4",
-                "audio": "assets/audio/action.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/action.mp3",
+                    "title": "Musique d'ambiance (action)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -1362,7 +1560,13 @@
             "media": {
                 "cover": "assets/images/96792.jpg",
                 "trailer": "https://youtu.be/6vMuWuWlW4I",
-                "audio": "assets/audio/action.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/aventure.mp3",
+                    "title": "Musique d'ambiance (aventure)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -1409,7 +1613,13 @@
             "media": {
                 "cover": "assets/images/86337.jpg",
                 "trailer": "https://youtu.be/vUjAxk1qYzQ",
-                "audio": "assets/audio/action.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/aventure.mp3",
+                    "title": "Musique d'ambiance (aventure)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -1433,7 +1643,13 @@
             "media": {
                 "cover": "assets/images/104565.jpg",
                 "trailer": "https://youtu.be/r9M34VgTfzY",
-                "audio": "assets/audio/action.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/action.mp3",
+                    "title": "Musique d'ambiance (action)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -1456,7 +1672,13 @@
             "media": {
                 "cover": "assets/images/100128.jpg",
                 "trailer": "https://youtu.be/JIcjo7XVlOY",
-                "audio": "assets/audio/suspense.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/suspense.mp3",
+                    "title": "Musique d'ambiance (suspense)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -1483,7 +1705,13 @@
             "media": {
                 "cover": "assets/images/103897.jpg",
                 "trailer": "https://youtu.be/2ei4KpfCOAI",
-                "audio": "assets/audio/suspense.mp3"
+                "audio": {
+                    "artist": "",
+                    "enabled": true,
+                    "file": "",
+                    "title": "",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -1530,7 +1758,13 @@
             "media": {
                 "cover": "assets/images/119161.jpg",
                 "trailer": "https://youtu.be/ofXigq9aIpo",
-                "audio": "assets/audio/comedie.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/comedie.mp3",
+                    "title": "Musique d'ambiance (comédie)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -1581,7 +1815,13 @@
             "media": {
                 "cover": "assets/images/126146.jpg",
                 "trailer": "https://youtu.be/1yXa8MAmocQ",
-                "audio": "assets/audio/drame.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/romance.mp3",
+                    "title": "Musique d'ambiance (romance)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -1604,7 +1844,13 @@
             "media": {
                 "cover": "assets/images/135496.jpg",
                 "trailer": "https://youtu.be/V3xNYDFsnN8",
-                "audio": "assets/audio/comedie.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/comedie.mp3",
+                    "title": "Musique d'ambiance (comédie)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -1630,7 +1876,13 @@
             "media": {
                 "cover": "assets/images/127907.jpg",
                 "trailer": "https://youtu.be/7n_mFVPeApw",
-                "audio": "assets/audio/action.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/aventure.mp3",
+                    "title": "Musique d'ambiance (aventure)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -1652,7 +1904,13 @@
             "media": {
                 "cover": "assets/images/114745.jpg",
                 "trailer": "https://youtu.be/5YBL7fx94RU",
-                "audio": "assets/audio/action.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/sport.mp3",
+                    "title": "Musique d'ambiance (sport)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -1678,7 +1936,13 @@
             "media": {
                 "cover": "assets/images/121496.jpg",
                 "trailer": "https://youtu.be/1kQwjK4rGYg",
-                "audio": "assets/audio/aventure.mp3"
+                "audio": {
+                    "artist": "",
+                    "enabled": true,
+                    "file": "",
+                    "title": "",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -1725,7 +1989,13 @@
             "media": {
                 "cover": "assets/images/103237.jpg",
                 "trailer": "https://youtu.be/k5qM1PoLmUc",
-                "audio": "assets/audio/action.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/sport.mp3",
+                    "title": "Musique d'ambiance (sport)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -1747,7 +2017,13 @@
             "media": {
                 "cover": "assets/images/131334.jpg",
                 "trailer": "https://youtu.be/CdnMoPIgC5s",
-                "audio": "assets/audio/comedie.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/comedie.mp3",
+                    "title": "Musique d'ambiance (comédie)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -1769,7 +2045,13 @@
             "media": {
                 "cover": "assets/images/144180.jpg",
                 "trailer": "https://youtu.be/yeRvDchyo44",
-                "audio": "assets/audio/action.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/aventure.mp3",
+                    "title": "Musique d'ambiance (aventure)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -1791,7 +2073,13 @@
             "media": {
                 "cover": "assets/images/162479.jpg",
                 "trailer": "https://youtu.be/WKxTx5WL7nA",
-                "audio": "assets/audio/action.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/aventure.mp3",
+                    "title": "Musique d'ambiance (aventure)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -1818,7 +2106,13 @@
             "media": {
                 "cover": "assets/images/7.jpg",
                 "trailer": "",
-                "audio": "assets/audio/action.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/sport.mp3",
+                    "title": "Musique d'ambiance (sport)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -1866,7 +2160,13 @@
             "media": {
                 "cover": "assets/images/145.jpg",
                 "trailer": "https://youtu.be/GNgReTHy1EA",
-                "audio": "assets/audio/drame.mp3"
+                "audio": {
+                    "artist": "",
+                    "enabled": true,
+                    "file": "",
+                    "title": "",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -1889,7 +2189,13 @@
             "media": {
                 "cover": "assets/images/28.jpg",
                 "trailer": "https://youtu.be/NtXI90cMN10",
-                "audio": "assets/audio/drame.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/romance.mp3",
+                    "title": "Musique d'ambiance (romance)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -1940,7 +2246,13 @@
             "media": {
                 "cover": "assets/images/102.jpg",
                 "trailer": "",
-                "audio": "assets/audio/suspense.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/romance.mp3",
+                    "title": "Musique d'ambiance (romance)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -1988,7 +2300,13 @@
             "media": {
                 "cover": "assets/images/664.jpg",
                 "trailer": "https://youtu.be/lG2WL9brJr0",
-                "audio": "assets/audio/action.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/action.mp3",
+                    "title": "Musique d'ambiance (action)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -2015,7 +2333,13 @@
             "media": {
                 "cover": "assets/images/401.jpg",
                 "trailer": "",
-                "audio": "assets/audio/suspense.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/suspense.mp3",
+                    "title": "Musique d'ambiance (suspense)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -2064,7 +2388,13 @@
             "media": {
                 "cover": "assets/images/481.jpg",
                 "trailer": "https://youtu.be/IzfiI1jIGi8",
-                "audio": "assets/audio/comedie.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/comedie.mp3",
+                    "title": "Musique d'ambiance (comédie)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -2089,7 +2419,13 @@
             "media": {
                 "cover": "assets/images/21525.jpg",
                 "trailer": "https://youtu.be/mbXTfrDueNw",
-                "audio": "assets/audio/aventure.mp3"
+                "audio": {
+                    "artist": "",
+                    "enabled": true,
+                    "file": "",
+                    "title": "",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -2140,7 +2476,13 @@
             "media": {
                 "cover": "assets/images/24294.jpg",
                 "trailer": "https://youtu.be/lgGUEEaIMaQ",
-                "audio": "assets/audio/drame.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/romance.mp3",
+                    "title": "Musique d'ambiance (romance)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -2166,7 +2508,13 @@
             "media": {
                 "cover": "assets/images/2921.jpg",
                 "trailer": "",
-                "audio": "assets/audio/comedie.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/romance.mp3",
+                    "title": "Musique d'ambiance (romance)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -2194,7 +2542,13 @@
             "media": {
                 "cover": "assets/images/3378.jpg",
                 "trailer": "https://youtu.be/_gJR6gfRYEQ",
-                "audio": "assets/audio/comedie.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/romance.mp3",
+                    "title": "Musique d'ambiance (romance)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -2217,7 +2571,13 @@
             "media": {
                 "cover": "assets/images/7375.jpg",
                 "trailer": "",
-                "audio": "assets/audio/action.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/sport.mp3",
+                    "title": "Musique d'ambiance (sport)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -2240,7 +2600,13 @@
             "media": {
                 "cover": "assets/images/8967.jpg",
                 "trailer": "",
-                "audio": "assets/audio/drame.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/romance.mp3",
+                    "title": "Musique d'ambiance (romance)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -2266,7 +2632,13 @@
             "media": {
                 "cover": "assets/images/418.jpg",
                 "trailer": "https://youtu.be/h371H0KIuPo",
-                "audio": "assets/audio/suspense.mp3"
+                "audio": {
+                    "artist": "",
+                    "enabled": true,
+                    "file": "",
+                    "title": "",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -2294,7 +2666,13 @@
             "media": {
                 "cover": "assets/images/4.jpg",
                 "trailer": "",
-                "audio": "assets/audio/comedie.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/comedie.mp3",
+                    "title": "Musique d'ambiance (comédie)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -2318,7 +2696,13 @@
             "media": {
                 "cover": "assets/images/583.jpg",
                 "trailer": "https://youtu.be/c5DDD0ofspk",
-                "audio": "assets/audio/suspense.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/suspense.mp3",
+                    "title": "Musique d'ambiance (suspense)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -2352,7 +2736,13 @@
             "media": {
                 "cover": "assets/images/14893.jpg",
                 "trailer": "",
-                "audio": "assets/audio/comedie.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/romance.mp3",
+                    "title": "Musique d'ambiance (romance)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -2385,7 +2775,13 @@
             "media": {
                 "cover": "assets/images/44.jpg",
                 "trailer": "https://youtu.be/LOdAAEJiebM",
-                "audio": "assets/audio/comedie.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/comedie.mp3",
+                    "title": "Musique d'ambiance (comédie)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -2438,7 +2834,13 @@
             "media": {
                 "cover": "assets/images/22.jpg",
                 "trailer": "",
-                "audio": "assets/audio/action.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/action.mp3",
+                    "title": "Musique d'ambiance (action)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -2492,7 +2894,13 @@
             "media": {
                 "cover": "assets/images/53.jpg",
                 "trailer": "",
-                "audio": "assets/audio/comedie.mp3"
+                "audio": {
+                    "artist": "",
+                    "enabled": true,
+                    "file": "",
+                    "title": "",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -2545,7 +2953,13 @@
             "media": {
                 "cover": "assets/images/676.jpg",
                 "trailer": "https://youtu.be/UCFBsLagBPk",
-                "audio": "assets/audio/aventure.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/romance.mp3",
+                    "title": "Musique d'ambiance (romance)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -2594,7 +3008,13 @@
             "media": {
                 "cover": "assets/images/598.jpg",
                 "trailer": "https://youtu.be/hRPHiQKJVk0",
-                "audio": "assets/audio/aventure.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/aventure.mp3",
+                    "title": "Musique d'ambiance (aventure)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -2646,7 +3066,13 @@
             "media": {
                 "cover": "assets/images/564.jpg",
                 "trailer": "",
-                "audio": "assets/audio/suspense.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/suspense.mp3",
+                    "title": "Musique d'ambiance (suspense)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -2669,7 +3095,13 @@
             "media": {
                 "cover": "assets/images/9711.jpg",
                 "trailer": "https://youtu.be/KB7QDax8PtY",
-                "audio": "assets/audio/comedie.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/romance.mp3",
+                    "title": "Musique d'ambiance (romance)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -2693,7 +3125,13 @@
             "media": {
                 "cover": "assets/images/24692.jpg",
                 "trailer": "https://youtu.be/IQnnwUXd_0U",
-                "audio": "assets/audio/action.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/aventure.mp3",
+                    "title": "Musique d'ambiance (aventure)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -2717,7 +3155,13 @@
             "media": {
                 "cover": "assets/images/78523.jpg",
                 "trailer": "https://youtu.be/fZCgXuxMAZY",
-                "audio": "assets/audio/comedie.mp3"
+                "audio": {
+                    "artist": "",
+                    "enabled": true,
+                    "file": "",
+                    "title": "",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -2741,7 +3185,13 @@
             "media": {
                 "cover": "assets/images/56805.jpg",
                 "trailer": "https://youtu.be/XBNWo25izJ8",
-                "audio": "assets/audio/drame.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/romance.mp3",
+                    "title": "Musique d'ambiance (romance)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -2792,7 +3242,13 @@
             "media": {
                 "cover": "assets/images/100448.jpg",
                 "trailer": "",
-                "audio": "assets/audio/suspense.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/romance.mp3",
+                    "title": "Musique d'ambiance (romance)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -2819,7 +3275,13 @@
             "media": {
                 "cover": "assets/images/85781.jpg",
                 "trailer": "https://youtu.be/MUJFsL_rE6E",
-                "audio": "assets/audio/comedie.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/comedie.mp3",
+                    "title": "Musique d'ambiance (comédie)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -2868,7 +3330,13 @@
             "media": {
                 "cover": "assets/images/91941.jpg",
                 "trailer": "https://youtu.be/AQbaZeby2zA",
-                "audio": "assets/audio/aventure.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/aventure.mp3",
+                    "title": "Musique d'ambiance (aventure)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -2916,7 +3384,13 @@
             "media": {
                 "cover": "assets/images/100035.jpg",
                 "trailer": "https://youtu.be/d1reryPOMX0",
-                "audio": "assets/audio/drame.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/aventure.mp3",
+                    "title": "Musique d'ambiance (aventure)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -2938,7 +3412,13 @@
             "media": {
                 "cover": "assets/images/103701.jpg",
                 "trailer": "https://youtu.be/bDudMKQBgWc",
-                "audio": "assets/audio/drame.mp3"
+                "audio": {
+                    "artist": "",
+                    "enabled": true,
+                    "file": "",
+                    "title": "",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -2961,7 +3441,13 @@
             "media": {
                 "cover": "assets/images/85968.jpg",
                 "trailer": "https://youtu.be/5olutLS6mdo",
-                "audio": "assets/audio/aventure.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/aventure.mp3",
+                    "title": "Musique d'ambiance (aventure)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -3008,7 +3494,13 @@
             "media": {
                 "cover": "assets/images/107931.jpg",
                 "trailer": "https://youtu.be/m5tER2kO3Ok",
-                "audio": "assets/audio/drame.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/romance.mp3",
+                    "title": "Musique d'ambiance (romance)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -3035,7 +3527,13 @@
             "media": {
                 "cover": "assets/images/743.jpg",
                 "trailer": "",
-                "audio": "assets/audio/suspense.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/suspense.mp3",
+                    "title": "Musique d'ambiance (suspense)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -3059,7 +3557,13 @@
             "media": {
                 "cover": "assets/images/99007.jpg",
                 "trailer": "https://youtu.be/3snByVaQUF0",
-                "audio": "assets/audio/comedie.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/comedie.mp3",
+                    "title": "Musique d'ambiance (comédie)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -3083,7 +3587,13 @@
             "media": {
                 "cover": "assets/images/110737.jpg",
                 "trailer": "https://youtu.be/Bw5jwgdbqKc",
-                "audio": "assets/audio/comedie.mp3"
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/romance.mp3",
+                    "title": "Musique d'ambiance (romance)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -3107,7 +3617,13 @@
             "media": {
                 "cover": "assets/images/112268.jpg",
                 "trailer": "https://youtu.be/tFKDKd8z-NU",
-                "audio": ""
+                "audio": {
+                    "artist": "",
+                    "enabled": true,
+                    "file": "",
+                    "title": "",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -3128,7 +3644,13 @@
             "media": {
                 "cover": "assets/images/42451.jpg",
                 "trailer": "https://youtu.be/42LiC4xY8YE",
-                "audio": ""
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/romance.mp3",
+                    "title": "Musique d'ambiance (romance)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -3152,7 +3674,13 @@
             "media": {
                 "cover": "assets/images/89087.jpg",
                 "trailer": "https://youtu.be/Tcdi6w_I0cE",
-                "audio": ""
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/romance.mp3",
+                    "title": "Musique d'ambiance (romance)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -3175,7 +3703,13 @@
             "media": {
                 "cover": "assets/images/908.jpg",
                 "trailer": "https://youtu.be/ZJyKOEabFdo",
-                "audio": ""
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/comedie.mp3",
+                    "title": "Musique d'ambiance (comédie)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -3225,7 +3759,13 @@
             "media": {
                 "cover": "assets/images/91037.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/aventure.mp3",
+                    "title": "Musique d'ambiance (aventure)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -3248,7 +3788,13 @@
             "media": {
                 "cover": "assets/images/124085.jpg",
                 "trailer": "https://youtu.be/Hbz4shbCPCA",
-                "audio": ""
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/comedie.mp3",
+                    "title": "Musique d'ambiance (comédie)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -3270,7 +3816,13 @@
             "media": {
                 "cover": "assets/images/123956.jpg",
                 "trailer": "https://youtu.be/bZGXu-Ts_o4",
-                "audio": ""
+                "audio": {
+                    "artist": "",
+                    "enabled": true,
+                    "file": "",
+                    "title": "",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -3295,7 +3847,13 @@
             "media": {
                 "cover": "assets/images/112318.jpg",
                 "trailer": "https://youtu.be/fsW0fU1hobQ",
-                "audio": ""
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/aventure.mp3",
+                    "title": "Musique d'ambiance (aventure)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -3320,7 +3878,13 @@
             "media": {
                 "cover": "assets/images/110485.jpg",
                 "trailer": "https://youtu.be/qaOVEnq379A",
-                "audio": ""
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/aventure.mp3",
+                    "title": "Musique d'ambiance (aventure)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -3341,7 +3905,13 @@
             "media": {
                 "cover": "assets/images/72025.jpg",
                 "trailer": "https://youtu.be/i21krzslpP0",
-                "audio": ""
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/action.mp3",
+                    "title": "Musique d'ambiance (action)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -3387,7 +3957,13 @@
             "media": {
                 "cover": "assets/images/11425.jpg",
                 "trailer": "https://youtu.be/Wnj13t7zi-I",
-                "audio": ""
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/action.mp3",
+                    "title": "Musique d'ambiance (action)",
+                    "volume": 70
+                }
             },
             "characters": []
         },
@@ -3414,7 +3990,13 @@
             "media": {
                 "cover": "assets/images/24.jpg",
                 "trailer": "https://youtu.be/GIOe6KZrHBA",
-                "audio": ""
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/aventure.mp3",
+                    "title": "Musique d'ambiance (aventure)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -3466,7 +4048,13 @@
             "media": {
                 "cover": "assets/images/47.jpg",
                 "trailer": "https://youtu.be/hOgAuJgKZuc",
-                "audio": ""
+                "audio": {
+                    "artist": "",
+                    "enabled": true,
+                    "file": "",
+                    "title": "",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -3514,7 +4102,13 @@
             "media": {
                 "cover": "assets/images/14790.jpg",
                 "trailer": "https://youtu.be/2E7o26G1T0c",
-                "audio": ""
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/aventure.mp3",
+                    "title": "Musique d'ambiance (aventure)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {
@@ -3564,7 +4158,13 @@
             "media": {
                 "cover": "assets/images/39883.jpg",
                 "trailer": "https://youtu.be/kgNkGohA20k",
-                "audio": ""
+                "audio": {
+                    "artist": "Pixabay",
+                    "enabled": true,
+                    "file": "assets/audio/comedie.mp3",
+                    "title": "Musique d'ambiance (comédie)",
+                    "volume": 70
+                }
             },
             "characters": [
                 {

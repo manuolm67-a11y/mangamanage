@@ -1,16 +1,24 @@
 #ifndef PERSONNAGE_H
 #define PERSONNAGE_H
+
+#include <optional>
+#include <string>
+#include <vector>
 #include "nlohmann/json.hpp"
-using namespace std;
 
+class Personnage {
+public:
+    int id = 0;
+    std::string nom;
+    std::string role;
+    std::optional<int> age;       // vide = inconnu
+    std::optional<int> taille;    // en cm, vide = inconnue
+    std::string description;
+    std::vector<std::string> capacites;
+    std::string image;
 
-
-class Personnage {                                   // classe : mot-clé "class"
-    // attributs et méthodes
+    static Personnage depuisJson(const nlohmann::json& j);
+    void afficherFiche() const;
 };
-
-void menuPersonnages(const nlohmann::json& data) {   // fonction : type de retour + nom
-    // instructions
-}
 
 #endif

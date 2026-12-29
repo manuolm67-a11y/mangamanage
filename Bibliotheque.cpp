@@ -143,22 +143,7 @@ void Bibliotheque::chargermanga() {
                     vector<Personnage> personnages;
 
                     for (const auto& personnageJSON : obj["characters"]) {
-
-                        Personnage p;
-
-                        if (personnageJSON.contains("id") && personnageJSON["id"].is_number_integer()) {
-                            p.id = personnageJSON["id"].get<int>();
-                        }
-
-                        if (personnageJSON.contains("name") && personnageJSON["name"].is_string()) {
-                            p.nom = personnageJSON["name"].get<string>();
-                        }
-
-                        if (personnageJSON.contains("role") && personnageJSON["role"].is_string()) {
-                            p.role = personnageJSON["role"].get<string>();
-                        }
-
-                        personnages.push_back(p);
+                        personnages.push_back(Personnage::depuisJson(personnageJSON));
                     }
 
                     m.setPersonnages(personnages);
@@ -620,33 +605,3 @@ void Bibliotheque::voir_bande_annonce() {
 const std::vector<Manga>& Bibliotheque::getListe() const {
     return liste;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

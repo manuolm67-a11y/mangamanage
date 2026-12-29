@@ -88,6 +88,51 @@ void parametres(Bibliotheque& b, bool& horizontal, GestionAudio& audio) {
 
 
 
+string en_minuscul(string texte);
+
+// Etape 9 : liste des personnages d'un manga, fiche et recherche globale
+void menuPersonnages(const Bibliotheque& b) {
+    int choix;
+    do {
+        cout << "\n------ PERSONNAGES ------" << endl;
+        cout << "1:Personnages d'un manga  2:Rechercher un personnage  0:Retour" << endl;
+        choix = lireId("Votre choix : ");
+
+        if (choix == 1) {
+            const int idManga = lireId("ID du manga : ");
+            bool trouve = false;
+            for (const Manga& manga : b.getListe()) {
+                if (manga.getID() != idManga) continue;
+                trouve = true;
+                const vector<Personnage> persos = manga.getPersonnages();
+                if (persos.empty()) { cout << "Aucun personnage disponible." << endl; break; }
+
+                cout << "Personnages de " << manga.getTitre() << " :" << endl;
+                for (const Personnage& p : persos) cout << "  " << p.id << ". " << p.nom << endl;
+
+                const int idPerso = lireId("ID du personnage (0 = retour) : ");
+                bool affiche = false;
+                for (const Personnage& p : persos)
+                    if (p.id == idPerso) { p.afficherFiche(); affiche = true; }
+                if (!affiche && idPerso != 0) cout << "Personnage introuvable." << endl;
+            }
+            if (!trouve) cout << "Manga introuvable." << endl;
+        }
+        else if (choix == 2) {
+            const string nom = en_minuscul(lireTitre("Nom (ou une partie) : "));
+            bool trouve = false;
+            for (const Manga& manga : b.getListe())
+                for (const Personnage& p : manga.getPersonnages())
+                    if (en_minuscul(p.nom).find(nom) != string::npos) {
+                        p.afficherFiche();
+                        cout << "Manga       : " << manga.getTitre() << endl;
+                        trouve = true;
+                    }
+            if (!trouve) cout << "Aucun personnage trouve." << endl;
+        }
+    } while (choix > 0);
+}
+
 int main()
 {
     Bibliotheque b;
@@ -216,30 +261,8 @@ int main()
                 break;
             }  
             case 9:
-            {
-                cout << "\n------ PERSONNAGES ------" << endl;
-                for (const Manga& manga : b.getListe())
-                {
-                    cout << "\nManga : " << manga.getTitre() << endl;
-                    const vector<Personnage>& personnages = manga.getPersonnages();
-
-                    if (personnages.empty())
-                    {
-                        cout << "Aucun personnage disponible." << endl;
-                    }
-                    else
-                    {
-                        for (const Personnage& personnage : personnages)
-                        {
-                            cout << "- " << personnage.nom;
-                            if (!personnage.role.empty())
-                                cout << " (" << personnage.role << ")";
-                            cout << endl;
-                        }
-                    }
-                }
+                menuPersonnages(b);
                 break;
-            }
             case 10:
                 b.voir_couverture();
                 break; 
@@ -261,160 +284,3 @@ int main()
 
     return 0;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

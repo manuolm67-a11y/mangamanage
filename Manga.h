@@ -1,10 +1,10 @@
-
 #ifndef MANGA_H
 #define MANGA_H
 
 #include <iostream>
 #include <string>
 #include <vector>
+#include "Personnage.h"
 
 using namespace std;
 
@@ -13,13 +13,6 @@ struct Media {
     string cover;
     string trailer;
     string audio;
-};
-
-// Structure pour les personnages
-struct Personnage {
-    int id;
-    string nom;
-    string role;
 };
 
 class Manga {
