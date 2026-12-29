@@ -23,7 +23,7 @@ using namespace std;
                     }
                 }
 
-// Un titre doit contenir au moins une lettre
+
 string lireTitre(const std::string& question) {
     string s;
     while (true) {
@@ -35,7 +35,7 @@ string lireTitre(const std::string& question) {
     }
 }
 
-// Un score est un nombre entre 0 et 10
+
 double lireScore(const std::string& question) {
     string s;
     while (true) {
