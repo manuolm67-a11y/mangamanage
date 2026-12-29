@@ -1,3 +1,11 @@
 *.exe
 
 *_sauvegarde.json
+
+assets/audio/berserk.mp3
+assets/audio/one_piece.mp3
+assets/audio/monster.mp3
+assets/audio/slam_dunk.mp3
+assets/audio/vinland_saga.mp3
+assets/audio/snk.mp3
+*.exe

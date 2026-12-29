@@ -1,4 +1,3 @@
-
 #include <iostream>
 #include <iomanip>
 #include <string>
@@ -84,13 +83,13 @@ void Bibliotheque::chargermanga() {
                 // Ces informations supplementaires n'ont pas de methode de modification
 
                 // Recuperation du titre original
-                if (obj.contains("titreOriginal") && obj["titreOriginal"].is_string()) {
-                    m.setTitreOriginal(obj["titreOriginal"].get<string>());
+                if (obj.contains("title_original") && obj["title_original"].is_string()) {
+                    m.setTitreOriginal(obj["title_original"].get<string>());
                 }
 
                 // Recuperation des titres alternatifs
-                if (obj.contains("titresAlternatifs") && obj["titresAlternatifs"].is_array()) {
-                    m.setTitresAlternatifs(obj["titresAlternatifs"].get<vector<string>>());
+                if (obj.contains("title_alternatives") && obj["title_alternatives"].is_array()) {
+                    m.setTitresAlternatifs(obj["title_alternatives"].get<vector<string>>());
                 }
 
                 // Recuperation du synopsis
@@ -109,8 +108,8 @@ void Bibliotheque::chargermanga() {
                 }
 
                 // Recuperation de la date de publication
-                if (obj.contains("datePublication") && obj["datePublication"].is_string()) {
-                    m.setDatePublication(obj["datePublication"].get<string>());
+                if (obj.contains("date") && obj["date"].is_string()) {
+                    m.setDatePublication(obj["date"].get<string>());
                 }
 
                 // Recuperation du statut
@@ -425,42 +424,46 @@ void Bibliotheque::afficher_top5() {
 
 }
 
-void Bibliotheque::consulter_details() {
+void Bibliotheque::consulter_details(GestionAudio& audio) {
 
-    int id= lireId(" Entrez l'ID du manga : ");
-    bool trouve = false;
+    int id = lireId("Entrez l'ID du manga : ");
 
-   
-    for (int i = 0; i < liste.size(); i++) {
+    for (const auto& manga : liste) {
+        if (manga.getID() != id) continue;
 
-        if (liste[i].getID() == id) {
+        cout << "\n===== DETAILS DU MANGA =====" << endl;
+        cout << "ID : " << manga.getID() << endl;
+        cout << "Titre : " << manga.getTitre() << endl;
+        if (manga.getChapitres() == -1) cout << "Chapitres : Inconnu" << endl;
+        else cout << "Chapitres : " << manga.getChapitres() << endl;
+        cout << "Score : " << manga.getScore() << endl;
+        cout << "Synopsis : " << manga.getSynopsis() << endl;
 
-            trouve = true;
+        // Chemin du JSON, sinon assets/audio/<id>.mp3
+        string piste = manga.getMedia().audio;
+        if (piste.empty()) piste = "assets/audio/" + to_string(id) + ".mp3";
 
-            cout << "\n===== DETAILS DU MANGA =====" << endl;
-
-            cout << "ID : " << liste[i].getID() << endl;
-
-            cout << "Titre : " << liste[i].getTitre() << endl;
-
-            if (liste[i].getChapitres() == -1) {
-                cout << "Chapitres : Inconnu" << endl;
+        int choix;
+        do {
+            cout << "\n------ AUDIO ------" << endl;
+            cout << "1:Lecture  2:Pause  3:Reprise  4:Arret" << endl;
+            cout << "5:Volume de la piste  6:Activer  7:Desactiver  0:Retour" << endl;
+            choix = lireId("Votre choix : ");
+            switch (choix) {
+                case 1: audio.lire(piste); break;
+                case 2: audio.mettreEnPause(); break;
+                case 3: audio.reprendre(); break;
+                case 4: audio.arreter(); break;
+                case 5: audio.reglerVolume(lireId("Volume (0 a 100) : ")); break;
+                case 6: audio.activerAudio(true); break;
+                case 7: audio.activerAudio(false); break;
+                case 0: case -1: break;
+                default: cout << "Choix invalide" << endl;
             }
-            else {
-                cout << "Chapitres : "
-                     << liste[i].getChapitres() << endl;
-            }
-
-            cout << "Score : " << liste[i].getScore() << endl;
-
-            break;
-        }
+        } while (choix > 0);
+        return;
     }
-
-    if (trouve == false) {
-        cout << "Manga introuvable !" << endl;
-    }
-
+    cout << "Manga introuvable !" << endl;
 }
 
 

@@ -1,6 +1,7 @@
 #ifndef Bibliotheque_H
 #define Bibliotheque_H
 #include "Manga.h"
+#include "GestionAudio.h"
 #include <vector>
 #include <string>
 
@@ -29,7 +30,7 @@ class Bibliotheque {
 
         void afficher_top5();
 
-        void consulter_details();
+        void consulter_details(GestionAudio& audio);
 
         void modifierManga();
 

@@ -1,5 +1,3 @@
-
-
 #include <iostream>
 #include <string>
 #include <limits>
@@ -7,6 +5,7 @@
 #include "Menu.h"
 #include "Bibliotheque.h"
 #include "Crud.h"
+#include "GestionAudio.h"   
 
 
 using namespace std;
@@ -50,7 +49,7 @@ double lireScore(const std::string& question) {
     }
 }
 
-void parametres(Bibliotheque& b, bool& horizontal) {
+void parametres(Bibliotheque& b, bool& horizontal, GestionAudio& audio) {
 
     int choixParametre;
 
@@ -58,6 +57,7 @@ void parametres(Bibliotheque& b, bool& horizontal) {
         cout << "\n------ PARAMETRES ------" << endl;
         cout << "1 : Afficher les mangas sans leurs scores" << endl;
         cout << "2 : Changer la disposition du menu" << endl;
+        cout << "3 : Regler le volume global (actuel : " << audio.getVolumeGlobal() << "%)" << endl;
         cout << "0 : Retour au menu principal" << endl;
 
         cout << "Votre choix : ";
@@ -71,6 +71,11 @@ void parametres(Bibliotheque& b, bool& horizontal) {
                 horizontal = !horizontal;
                 cout << "Disposition changee." << endl;
                 break;
+            case 3: {   // etape 8
+                int volume = lireId("Volume global (0 a 100) : ");
+                audio.reglerVolumeGlobal(volume);
+                break;
+            }
             case 0:
                 cout << "Retour au menu principal" << endl;
                 break;
@@ -86,6 +91,8 @@ void parametres(Bibliotheque& b, bool& horizontal) {
 int main()
 {
     Bibliotheque b;
+
+    GestionAudio audio;                  // etape 8
 
     b.chargermanga();
 
@@ -189,7 +196,7 @@ int main()
                     break;
                 }
             case 5:
-                b.consulter_details();
+                b.consulter_details(audio);
                 break;
 
             // SOUS-MENU GESTION DES MANGAS
@@ -198,7 +205,7 @@ int main()
                 break;
 
             case 7:
-                parametres(b, horizontal);
+                parametres(b, horizontal, audio);
                 break;
              
             case 8:
@@ -254,11 +261,6 @@ int main()
 
     return 0;
 }
-
-
-
-
-
 
 
 

@@ -24,7 +24,7 @@
             "media": {
                 "cover": "assets/images/2.jpg",
                 "trailer": "https://youtu.be/5g5uPsKDGYg",
-                "audio": ""
+                "audio": "assets/audio/berserk.mp3"
             },
             "characters": [
                 {
@@ -76,7 +76,7 @@
             "media": {
                 "cover": "assets/images/1706.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": "assets/audio/suspense.mp3"
             },
             "characters": [
                 {
@@ -172,7 +172,7 @@
             "media": {
                 "cover": "assets/images/13.jpg",
                 "trailer": "https://youtu.be/-tviZNY6CSw",
-                "audio": ""
+                "audio": "assets/audio/one_piece.mp3"
             },
             "characters": [
                 {
@@ -220,7 +220,7 @@
             "media": {
                 "cover": "assets/images/1.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": "assets/audio/monster.mp3"
             },
             "characters": [
                 {
@@ -267,7 +267,7 @@
             "media": {
                 "cover": "assets/images/51.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": "assets/audio/slam_dunk.mp3"
             },
             "characters": [
                 {
@@ -323,7 +323,7 @@
             "media": {
                 "cover": "assets/images/642.jpg",
                 "trailer": "https://youtu.be/f8JrZ7Q_p-8",
-                "audio": ""
+                "audio": "assets/audio/vinland_saga.mp3"
             },
             "characters": [
                 {
@@ -379,7 +379,7 @@
             "media": {
                 "cover": "assets/images/25.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": "assets/audio/aventure.mp3"
             },
             "characters": [
                 {
@@ -447,7 +447,7 @@
             "media": {
                 "cover": "assets/images/70345.jpg",
                 "trailer": "https://youtu.be/m-nN3SlHwZk",
-                "audio": ""
+                "audio": "assets/audio/comedie.mp3"
             },
             "characters": []
         },
@@ -469,7 +469,7 @@
             "media": {
                 "cover": "assets/images/16765.jpg",
                 "trailer": "https://youtu.be/eRsUX5ac56g",
-                "audio": ""
+                "audio": "assets/audio/action.mp3"
             },
             "characters": []
         },
@@ -525,7 +525,7 @@
             "media": {
                 "cover": "assets/images/336.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": "assets/audio/comedie.mp3"
             },
             "characters": []
         },
@@ -573,7 +573,7 @@
             "media": {
                 "cover": "assets/images/1224.jpg",
                 "trailer": "https://youtu.be/ZL5nnx4vd7k",
-                "audio": ""
+                "audio": "assets/audio/drame.mp3"
             },
             "characters": []
         },
@@ -624,7 +624,7 @@
             "media": {
                 "cover": "assets/images/1303.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": "assets/audio/comedie.mp3"
             },
             "characters": []
         },
@@ -647,7 +647,7 @@
             "media": {
                 "cover": "assets/images/44489.jpg",
                 "trailer": "https://youtu.be/jL3vytC1140",
-                "audio": ""
+                "audio": "assets/audio/action.mp3"
             },
             "characters": []
         },
@@ -671,7 +671,7 @@
             "media": {
                 "cover": "assets/images/144267.jpg",
                 "trailer": "https://youtu.be/1FcVJxxPWh4",
-                "audio": ""
+                "audio": "assets/audio/drame.mp3"
             },
             "characters": []
         },
@@ -695,7 +695,7 @@
             "media": {
                 "cover": "assets/images/113138.jpg",
                 "trailer": "https://youtu.be/4A_X-Dvl0ws",
-                "audio": ""
+                "audio": "assets/audio/suspense.mp3"
             },
             "characters": [
                 {
@@ -743,7 +743,7 @@
             "media": {
                 "cover": "assets/images/116778.jpg",
                 "trailer": "https://youtu.be/jk7QSGwupPA",
-                "audio": ""
+                "audio": "assets/audio/action.mp3"
             },
             "characters": [
                 {
@@ -795,7 +795,7 @@
             "media": {
                 "cover": "assets/images/126287.jpg",
                 "trailer": "https://youtu.be/ZEkwCGJ3o7M",
-                "audio": ""
+                "audio": "assets/audio/aventure.mp3"
             },
             "characters": [
                 {
@@ -845,7 +845,7 @@
             "media": {
                 "cover": "assets/images/90125.jpg",
                 "trailer": "https://youtu.be/Ti2kJ-GYO68",
-                "audio": ""
+                "audio": "assets/audio/comedie.mp3"
             },
             "characters": []
         },
@@ -869,7 +869,7 @@
             "media": {
                 "cover": "assets/images/23390.jpg",
                 "trailer": "https://youtu.be/LHtdKWJdif4",
-                "audio": ""
+                "audio": "assets/audio/snk.mp3"
             },
             "characters": [
                 {
@@ -916,7 +916,7 @@
             "media": {
                 "cover": "assets/images/21.jpg",
                 "trailer": "https://youtu.be/Vt_3c8BgxV4",
-                "audio": ""
+                "audio": "assets/audio/suspense.mp3"
             },
             "characters": [
                 {
@@ -966,7 +966,7 @@
             "media": {
                 "cover": "assets/images/26.jpg",
                 "trailer": "https://youtu.be/D9iTQRB4XRk",
-                "audio": ""
+                "audio": "assets/audio/aventure.mp3"
             },
             "characters": [
                 {
@@ -1017,7 +1017,7 @@
             "media": {
                 "cover": "assets/images/44347.jpg",
                 "trailer": "https://youtu.be/ExUMiF1L0HA",
-                "audio": ""
+                "audio": "assets/audio/comedie.mp3"
             },
             "characters": [
                 {
@@ -1067,7 +1067,7 @@
             "media": {
                 "cover": "assets/images/33327.jpg",
                 "trailer": "https://youtu.be/vGuQeQsoRgU",
-                "audio": ""
+                "audio": "assets/audio/suspense.mp3"
             },
             "characters": [
                 {
@@ -1118,7 +1118,7 @@
             "media": {
                 "cover": "assets/images/35243.jpg",
                 "trailer": "https://youtu.be/9kLRkH9zC5k",
-                "audio": ""
+                "audio": "assets/audio/action.mp3"
             },
             "characters": [
                 {
@@ -1166,7 +1166,7 @@
             "media": {
                 "cover": "assets/images/11.jpg",
                 "trailer": "https://youtu.be/QczGoCmX-pI",
-                "audio": ""
+                "audio": "assets/audio/aventure.mp3"
             },
             "characters": [
                 {
@@ -1215,7 +1215,7 @@
             "media": {
                 "cover": "assets/images/12.jpg",
                 "trailer": "https://youtu.be/0yk5H6vvfG4",
-                "audio": ""
+                "audio": "assets/audio/suspense.mp3"
             },
             "characters": [
                 {
@@ -1267,7 +1267,7 @@
             "media": {
                 "cover": "assets/images/42.jpg",
                 "trailer": "https://youtu.be/fg_fP7cRJXg",
-                "audio": ""
+                "audio": "assets/audio/aventure.mp3"
             },
             "characters": [
                 {
@@ -1313,7 +1313,7 @@
             "media": {
                 "cover": "assets/images/75989.jpg",
                 "trailer": "https://youtu.be/D5fYOnwYkj4",
-                "audio": ""
+                "audio": "assets/audio/action.mp3"
             },
             "characters": [
                 {
@@ -1362,7 +1362,7 @@
             "media": {
                 "cover": "assets/images/96792.jpg",
                 "trailer": "https://youtu.be/6vMuWuWlW4I",
-                "audio": ""
+                "audio": "assets/audio/action.mp3"
             },
             "characters": [
                 {
@@ -1409,7 +1409,7 @@
             "media": {
                 "cover": "assets/images/86337.jpg",
                 "trailer": "https://youtu.be/vUjAxk1qYzQ",
-                "audio": ""
+                "audio": "assets/audio/action.mp3"
             },
             "characters": []
         },
@@ -1433,7 +1433,7 @@
             "media": {
                 "cover": "assets/images/104565.jpg",
                 "trailer": "https://youtu.be/r9M34VgTfzY",
-                "audio": ""
+                "audio": "assets/audio/action.mp3"
             },
             "characters": []
         },
@@ -1456,7 +1456,7 @@
             "media": {
                 "cover": "assets/images/100128.jpg",
                 "trailer": "https://youtu.be/JIcjo7XVlOY",
-                "audio": ""
+                "audio": "assets/audio/suspense.mp3"
             },
             "characters": []
         },
@@ -1483,7 +1483,7 @@
             "media": {
                 "cover": "assets/images/103897.jpg",
                 "trailer": "https://youtu.be/2ei4KpfCOAI",
-                "audio": ""
+                "audio": "assets/audio/suspense.mp3"
             },
             "characters": [
                 {
@@ -1530,7 +1530,7 @@
             "media": {
                 "cover": "assets/images/119161.jpg",
                 "trailer": "https://youtu.be/ofXigq9aIpo",
-                "audio": ""
+                "audio": "assets/audio/comedie.mp3"
             },
             "characters": [
                 {
@@ -1581,7 +1581,7 @@
             "media": {
                 "cover": "assets/images/126146.jpg",
                 "trailer": "https://youtu.be/1yXa8MAmocQ",
-                "audio": ""
+                "audio": "assets/audio/drame.mp3"
             },
             "characters": []
         },
@@ -1604,7 +1604,7 @@
             "media": {
                 "cover": "assets/images/135496.jpg",
                 "trailer": "https://youtu.be/V3xNYDFsnN8",
-                "audio": ""
+                "audio": "assets/audio/comedie.mp3"
             },
             "characters": []
         },
@@ -1630,7 +1630,7 @@
             "media": {
                 "cover": "assets/images/127907.jpg",
                 "trailer": "https://youtu.be/7n_mFVPeApw",
-                "audio": ""
+                "audio": "assets/audio/action.mp3"
             },
             "characters": []
         },
@@ -1652,7 +1652,7 @@
             "media": {
                 "cover": "assets/images/114745.jpg",
                 "trailer": "https://youtu.be/5YBL7fx94RU",
-                "audio": ""
+                "audio": "assets/audio/action.mp3"
             },
             "characters": []
         },
@@ -1678,7 +1678,7 @@
             "media": {
                 "cover": "assets/images/121496.jpg",
                 "trailer": "https://youtu.be/1kQwjK4rGYg",
-                "audio": ""
+                "audio": "assets/audio/aventure.mp3"
             },
             "characters": [
                 {
@@ -1725,7 +1725,7 @@
             "media": {
                 "cover": "assets/images/103237.jpg",
                 "trailer": "https://youtu.be/k5qM1PoLmUc",
-                "audio": ""
+                "audio": "assets/audio/action.mp3"
             },
             "characters": []
         },
@@ -1747,7 +1747,7 @@
             "media": {
                 "cover": "assets/images/131334.jpg",
                 "trailer": "https://youtu.be/CdnMoPIgC5s",
-                "audio": ""
+                "audio": "assets/audio/comedie.mp3"
             },
             "characters": []
         },
@@ -1769,7 +1769,7 @@
             "media": {
                 "cover": "assets/images/144180.jpg",
                 "trailer": "https://youtu.be/yeRvDchyo44",
-                "audio": ""
+                "audio": "assets/audio/action.mp3"
             },
             "characters": []
         },
@@ -1791,7 +1791,7 @@
             "media": {
                 "cover": "assets/images/162479.jpg",
                 "trailer": "https://youtu.be/WKxTx5WL7nA",
-                "audio": ""
+                "audio": "assets/audio/action.mp3"
             },
             "characters": []
         },
@@ -1818,7 +1818,7 @@
             "media": {
                 "cover": "assets/images/7.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": "assets/audio/action.mp3"
             },
             "characters": [
                 {
@@ -1866,7 +1866,7 @@
             "media": {
                 "cover": "assets/images/145.jpg",
                 "trailer": "https://youtu.be/GNgReTHy1EA",
-                "audio": ""
+                "audio": "assets/audio/drame.mp3"
             },
             "characters": []
         },
@@ -1889,7 +1889,7 @@
             "media": {
                 "cover": "assets/images/28.jpg",
                 "trailer": "https://youtu.be/NtXI90cMN10",
-                "audio": ""
+                "audio": "assets/audio/drame.mp3"
             },
             "characters": [
                 {
@@ -1940,7 +1940,7 @@
             "media": {
                 "cover": "assets/images/102.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": "assets/audio/suspense.mp3"
             },
             "characters": [
                 {
@@ -1988,7 +1988,7 @@
             "media": {
                 "cover": "assets/images/664.jpg",
                 "trailer": "https://youtu.be/lG2WL9brJr0",
-                "audio": ""
+                "audio": "assets/audio/action.mp3"
             },
             "characters": []
         },
@@ -2015,7 +2015,7 @@
             "media": {
                 "cover": "assets/images/401.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": "assets/audio/suspense.mp3"
             },
             "characters": [
                 {
@@ -2064,7 +2064,7 @@
             "media": {
                 "cover": "assets/images/481.jpg",
                 "trailer": "https://youtu.be/IzfiI1jIGi8",
-                "audio": ""
+                "audio": "assets/audio/comedie.mp3"
             },
             "characters": []
         },
@@ -2089,7 +2089,7 @@
             "media": {
                 "cover": "assets/images/21525.jpg",
                 "trailer": "https://youtu.be/mbXTfrDueNw",
-                "audio": ""
+                "audio": "assets/audio/aventure.mp3"
             },
             "characters": [
                 {
@@ -2140,7 +2140,7 @@
             "media": {
                 "cover": "assets/images/24294.jpg",
                 "trailer": "https://youtu.be/lgGUEEaIMaQ",
-                "audio": ""
+                "audio": "assets/audio/drame.mp3"
             },
             "characters": []
         },
@@ -2166,7 +2166,7 @@
             "media": {
                 "cover": "assets/images/2921.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": "assets/audio/comedie.mp3"
             },
             "characters": []
         },
@@ -2194,7 +2194,7 @@
             "media": {
                 "cover": "assets/images/3378.jpg",
                 "trailer": "https://youtu.be/_gJR6gfRYEQ",
-                "audio": ""
+                "audio": "assets/audio/comedie.mp3"
             },
             "characters": []
         },
@@ -2217,7 +2217,7 @@
             "media": {
                 "cover": "assets/images/7375.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": "assets/audio/action.mp3"
             },
             "characters": []
         },
@@ -2240,7 +2240,7 @@
             "media": {
                 "cover": "assets/images/8967.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": "assets/audio/drame.mp3"
             },
             "characters": []
         },
@@ -2266,7 +2266,7 @@
             "media": {
                 "cover": "assets/images/418.jpg",
                 "trailer": "https://youtu.be/h371H0KIuPo",
-                "audio": ""
+                "audio": "assets/audio/suspense.mp3"
             },
             "characters": []
         },
@@ -2294,7 +2294,7 @@
             "media": {
                 "cover": "assets/images/4.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": "assets/audio/comedie.mp3"
             },
             "characters": []
         },
@@ -2318,7 +2318,7 @@
             "media": {
                 "cover": "assets/images/583.jpg",
                 "trailer": "https://youtu.be/c5DDD0ofspk",
-                "audio": ""
+                "audio": "assets/audio/suspense.mp3"
             },
             "characters": []
         },
@@ -2352,7 +2352,7 @@
             "media": {
                 "cover": "assets/images/14893.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": "assets/audio/comedie.mp3"
             },
             "characters": []
         },
@@ -2385,7 +2385,7 @@
             "media": {
                 "cover": "assets/images/44.jpg",
                 "trailer": "https://youtu.be/LOdAAEJiebM",
-                "audio": ""
+                "audio": "assets/audio/comedie.mp3"
             },
             "characters": [
                 {
@@ -2438,7 +2438,7 @@
             "media": {
                 "cover": "assets/images/22.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": "assets/audio/action.mp3"
             },
             "characters": [
                 {
@@ -2492,7 +2492,7 @@
             "media": {
                 "cover": "assets/images/53.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": "assets/audio/comedie.mp3"
             },
             "characters": [
                 {
@@ -2545,7 +2545,7 @@
             "media": {
                 "cover": "assets/images/676.jpg",
                 "trailer": "https://youtu.be/UCFBsLagBPk",
-                "audio": ""
+                "audio": "assets/audio/aventure.mp3"
             },
             "characters": [
                 {
@@ -2594,7 +2594,7 @@
             "media": {
                 "cover": "assets/images/598.jpg",
                 "trailer": "https://youtu.be/hRPHiQKJVk0",
-                "audio": ""
+                "audio": "assets/audio/aventure.mp3"
             },
             "characters": [
                 {
@@ -2646,7 +2646,7 @@
             "media": {
                 "cover": "assets/images/564.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": "assets/audio/suspense.mp3"
             },
             "characters": []
         },
@@ -2669,7 +2669,7 @@
             "media": {
                 "cover": "assets/images/9711.jpg",
                 "trailer": "https://youtu.be/KB7QDax8PtY",
-                "audio": ""
+                "audio": "assets/audio/comedie.mp3"
             },
             "characters": []
         },
@@ -2693,7 +2693,7 @@
             "media": {
                 "cover": "assets/images/24692.jpg",
                 "trailer": "https://youtu.be/IQnnwUXd_0U",
-                "audio": ""
+                "audio": "assets/audio/action.mp3"
             },
             "characters": []
         },
@@ -2717,7 +2717,7 @@
             "media": {
                 "cover": "assets/images/78523.jpg",
                 "trailer": "https://youtu.be/fZCgXuxMAZY",
-                "audio": ""
+                "audio": "assets/audio/comedie.mp3"
             },
             "characters": []
         },
@@ -2741,7 +2741,7 @@
             "media": {
                 "cover": "assets/images/56805.jpg",
                 "trailer": "https://youtu.be/XBNWo25izJ8",
-                "audio": ""
+                "audio": "assets/audio/drame.mp3"
             },
             "characters": [
                 {
@@ -2792,7 +2792,7 @@
             "media": {
                 "cover": "assets/images/100448.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": "assets/audio/suspense.mp3"
             },
             "characters": []
         },
@@ -2819,7 +2819,7 @@
             "media": {
                 "cover": "assets/images/85781.jpg",
                 "trailer": "https://youtu.be/MUJFsL_rE6E",
-                "audio": ""
+                "audio": "assets/audio/comedie.mp3"
             },
             "characters": [
                 {
@@ -2868,7 +2868,7 @@
             "media": {
                 "cover": "assets/images/91941.jpg",
                 "trailer": "https://youtu.be/AQbaZeby2zA",
-                "audio": ""
+                "audio": "assets/audio/aventure.mp3"
             },
             "characters": [
                 {
@@ -2916,7 +2916,7 @@
             "media": {
                 "cover": "assets/images/100035.jpg",
                 "trailer": "https://youtu.be/d1reryPOMX0",
-                "audio": ""
+                "audio": "assets/audio/drame.mp3"
             },
             "characters": []
         },
@@ -2938,7 +2938,7 @@
             "media": {
                 "cover": "assets/images/103701.jpg",
                 "trailer": "https://youtu.be/bDudMKQBgWc",
-                "audio": ""
+                "audio": "assets/audio/drame.mp3"
             },
             "characters": []
         },
@@ -2961,7 +2961,7 @@
             "media": {
                 "cover": "assets/images/85968.jpg",
                 "trailer": "https://youtu.be/5olutLS6mdo",
-                "audio": ""
+                "audio": "assets/audio/aventure.mp3"
             },
             "characters": [
                 {
@@ -3008,7 +3008,7 @@
             "media": {
                 "cover": "assets/images/107931.jpg",
                 "trailer": "https://youtu.be/m5tER2kO3Ok",
-                "audio": ""
+                "audio": "assets/audio/drame.mp3"
             },
             "characters": []
         },
@@ -3035,7 +3035,7 @@
             "media": {
                 "cover": "assets/images/743.jpg",
                 "trailer": "",
-                "audio": ""
+                "audio": "assets/audio/suspense.mp3"
             },
             "characters": []
         },
@@ -3059,7 +3059,7 @@
             "media": {
                 "cover": "assets/images/99007.jpg",
                 "trailer": "https://youtu.be/3snByVaQUF0",
-                "audio": ""
+                "audio": "assets/audio/comedie.mp3"
             },
             "characters": []
         },
@@ -3083,7 +3083,7 @@
             "media": {
                 "cover": "assets/images/110737.jpg",
                 "trailer": "https://youtu.be/Bw5jwgdbqKc",
-                "audio": ""
+                "audio": "assets/audio/comedie.mp3"
             },
             "characters": []
         },
