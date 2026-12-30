@@ -44,3 +44,9 @@ par l'application : dans les sous-menus, on revient en arrière avec l'option 0.
 - Données : MyAnimeList ; 
 Les musiques d'ambiance: télécharger dépuis Pixabay
 On associer 80 mangas avec des musiques d'ambiance classer selon leurs genre  parce qu' on a pas pu mettre les opening   et 20 mangas sont sans musique
+## Interface graphique (Qt 6)
+Paquet : mingw-w64-ucrt-x86_64-qt6-base
+
+    C:/msys64/ucrt64/share/qt6/bin/uic.exe fenetre.ui -o ui_fenetre.h
+    g++ fenetre2.cpp Bibliotheque.cpp Manga.cpp Personnage.cpp GestionAudio.cpp -o MangaManager -I C:/msys64/ucrt64/include/qt6 -lQt6Widgets -lQt6Gui -lQt6Core -lsfml-audio -lsfml-system
+    .\MangaManager
