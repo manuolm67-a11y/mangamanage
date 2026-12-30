@@ -43,3 +43,4 @@ par l'application : dans les sous-menus, on revient en arrière avec l'option 0.
 - VS Code, Git, GitHub
 - Données : MyAnimeList ; 
 Les musiques d'ambiance: télécharger dépuis Pixabay
+On associer 80 mangas avec des musiques d'ambiance classer selon leurs genre  parce qu' on a pas pu mettre les opening   et 20 mangas sont sans musique
